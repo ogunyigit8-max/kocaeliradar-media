@@ -22,3 +22,13 @@ Büyüme analizi görevi her gece buraya tarihli kısa kayıt ekler (metrikler, 
 - Kural ihlali: Beşiktaş tebrik Reels 23.20 ve sonuç Reels 23.29 (9 dk arayla, aynı maç) → growth.md "Paylaşım aralığı"na "aynı olay/maç için tek Reels" kuralı eklendi. Açıklayıcı video kuralı: yalnızca caption'dan kontrol edilebildi; videolar karelerden incelenmedi.
 - 3b bulguları: Mosseri'ye göre şu an erişimi en çok "gönderilme (sends)" ve karuseller artırıyor (https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri) → bizde karusel takip etmeyene hiç gitmiyor (yeni hesap); "birine gönder" çağrısı korunur. Edits'e ses linki ve referans Reels özelliği geldi (https://socialmediatoday.com/news/meta-adds-audio-links-and-reference-reels-to-edits/833192); API'den kullanılamıyor, uygulanmadı. Rakip sayfalar bu gece yeniden ölçülmedi.
 - growth.md: Durum/projeksiyon (2 gün), tek-Reels kuralı, 3 yeni gözlem. Kod değişikliği yok. Bildirim yok.
+
+## 01.12.2026 (27-30.11 gece analizleri yapılamadı; bu kayıt hepsini kapsar)
+- KRİTİK: 27.11 10.53'ten (son medya: Kasımpaşa maç önü Reels) beri HİÇ paylaşım yok; main'de son commit 27.11 13.47. Zamanlanmış görevlerin çalışmaları 27.11'den beri API/kullanım limiti hatasıyla kesiliyor (çok sayıda "limit_wake" yeniden deneme görevi birikmiş). Büyüme görevi de 27-30.11 gecelerinde tamamlanamadı.
+- Hesap: 112 takipçi (26.11: 106; 6 günde +6). Günlük erişim 26.11 2.855 → 27.11 281 → 28.11 18 → 29.11 11 → 30.11 9. Paylaşım durunca öneri erişimi sıfıra indi. Takip etmeyen erişim payı paylaşım varken %99+.
+- 25-26.11 kesinleşen: 25.11 erişim 12.500, 26.11 2.855 (önceki gece gün içi 744 görünüyordu).
+- Medya güncel: Eskişehir şehit 1.643; Beşiktaş tebrik 1.120 (atlama %52); İstiklal Mah. elektrik 829; Kasımpaşa elektrik (27.11) 412, 4 paylaşım; FB sonuç 353 (%44, 17,3 sn); Taksim yollar 348; Beşiktaş sonuç 320 (%47, 9,5 sn); Trabzonspor sonuç 314 (%42, 9,3 sn); metro 302; maç önü videoları 129-185 (%65-69); Tersane 165 (%72); karuseller 7-38.
+- [VERİ, n=3] Maç SONUCU Reels'leri en iyi tutmayı veriyor (atlama %42-47, 9-17 sn); maç ÖNÜ videoları en kötü (%65-69). Kesinti Reels'leri sabah erken saatte 412-829 erişim → kesinti Reels'i günün en güçlü yerel formatı.
+- Kural uyumu: 26.11 Beşiktaş tebrik (20.20 UTC) ve sonuç (20.29 UTC) 9 dk arayla; 26.11 gece kaydedildi.
+- Bu çalıştırmada rakip/teknoloji taraması limit riski nedeniyle yapılmadı; kod değişikliği yok.
+- Bildirim: görevlerin limit nedeniyle çalışmadığı ve paylaşımın 4,5 gündür durduğu kullanıcıya bildirildi.
