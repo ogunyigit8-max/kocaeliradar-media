@@ -87,4 +87,4 @@ Yeni bölüm yazmadan önce bu dosyanın tamamı okunur. Tutarlılık şart: isi
 - Soru: Paketi saklayacak mısın, yakacak mısın? SAKLA / YAK.
 - Reels: https://www.instagram.com/reel/DgNfAj1KKEP/ (hikaye de paylaşıldı). Tahmin ustası: yok (7. bölüme tahmin gelmedi).
 - Açık sırlar: paketin içinde ne/kim var, neden Emre'nin sesiyle konuşuyor, "bu sefer erken geldin" ne demek (önceki döngülerde geç mi kaldı), paket yakılırsa döngü kırılır mı, yaşlı Emre neden paketi gönderdi.
-- Sonuç: (bekleniyor)
+- Sonuç: SAKLA kazandı (SAKLA 1, YAK 0; 2.12 17:00 itibarıyla, kişi başı tek oy). Emre paketi çantasına sakladı. (27.11-1.12 arası bölüm çıkmadı, 9. bölüm 2.12'de geldi.)
