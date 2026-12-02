@@ -132,7 +132,18 @@
   },
   "2026-12-02 BEDAŞ planlı kesinti Yahya Kahya, Bostan, Bülbül 09.00-17.00",
   "2026-12-02 Lang Lang & Genç Müzisyenler AKM (ÇEV Sanat İpek Yolu Konseri)",
-  "2026-12-02 Bu akşam Beyoğlu konserleri karuseli (AKM Lang Lang, Nardis Önder Focan Trio)"
+  "2026-12-02 Bu akşam Beyoğlu konserleri karuseli (AKM Lang Lang, Nardis Önder Focan Trio)",
+  {
+   "date": "2026-12-02",
+   "time": "08:11",
+   "topic": "BEDAŞ planlı kesinti Yahya Kahya, Bostan, Bülbül 09.00-17.00 (sabah 1. video)",
+   "level": "B",
+   "voice": "emre",
+   "sim": true,
+   "file": "beyoglu/v/2026-12-02-beyoglu-elektrik.mp4",
+   "reel_posted_at": "2026-12-02T08:11:00+03:00",
+   "reel_media_id": "18198061621405397"
+  }
  ],
  "reel_posted_at": [
   "2026-11-25T10:38:00+03:00",
