@@ -973,6 +973,13 @@
       "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/resmi aramalar: can kayıplı kaza/yangın, M4+ deprem, TEM/D-100 kapanması yok; Valilik 3 Aralık okul tatili kararı yok (haberler.com 17:08/17:58, 20:31'de kontrol); haberler.com/kocaeli 20:01 listesinde yeni olay yok (Çinli fabrika, Darıca festivali sıradan)). Spor: bugün takip edilen takım Süper Lig/UEFA maçı yok; Kocaelispor 5-0 Serikspor (Türkiye Kupası, kapsam dışı). 0b/0c/0d yok, 0e kapalı. Video yapılmadı",
       "level": null,
       "reel_posted_at": null
+    },
+    {
+      "date": "2026-12-02",
+      "time": "21:35",
+      "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/resmi aramalar: can kayıplı kaza/yangın/patlama, M4+ deprem, TEM/D-100 kapanması yok; Valilik 3 Aralık okul tatili kararı yok (haberler.com 17:58, 21:33'te kontrol); sendikacının evinde silahla vurulmuş bulunması (seskocaeli/kocaelihalk) asayiş/kişi haberi, A/B kapsamı dışı; istekocaeli yangın başlıkları okunamadı (client_error), tarihsiz, başka kaynakta bugün karşılığı yok). Spor: bugün takip edilen takım Süper Lig/UEFA maçı yok. 0b/0c (bugün scheduled batch yok)/0d yok, 0e kapalı. Video yapılmadı",
+      "level": null,
+      "reel_posted_at": null
     }
   ]
 }
