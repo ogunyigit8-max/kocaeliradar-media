@@ -325,11 +325,11 @@
           }
         ],
         "post_after": "16:00",
-        "story_done": false,
-        "post_done": false,
-        "posted_at": null,
-        "media_id": null,
-        "posting_lock": "2026-12-02T16:50:00+03:00 sondakika 16:46"
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-02T16:52:00+03:00",
+        "media_id": "18134255299802684",
+        "story_media_id": "18053918903824740"
       }
     }
   ]
