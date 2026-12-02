@@ -48,3 +48,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 02.12.2026 19:35: okunabildi → haberler.com haber sayfası (okul tatili 17:08). Bayat → haberler.com/kocaeli (27.10 önbellek). Okunamadı (PROVENANCE_REQUIRED) → yerel-haberler.haberturk.com/kocaeli-haberleri.
 - 02.12.2026 20:35: okunabildi → haberler.com haber sayfaları (okul tatili 17:08/17:58) ve haberler.com/kocaeli (güncel, 20:01).
 - 02.12.2026 21:35: okunabildi → haberler.com haber sayfası (okul tatili 17:58). Okunamadı (client_error) → istekocaeli.com, seskocaeli.com.
+- 02.12 22:35: okunabildi → gzt.com, yenisafak.com (okul tatili haberleri); okunamadı (client_error) → sanayigazetesi.com.tr.
