@@ -35,8 +35,6 @@ Beyoğlu Belediyesi resmi hesabı, İstanbul son dakika ve trafik sayfaları. Ku
 growth.md'deki kurala uy: siyasi haberden Reels yok; büyük gelişmede en fazla bir sade hikâye/karusel.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 26.11.2026 23:47: Grup 1-3 + deprem araması yeni Beyoğlu olayı göstermedi (Taksim kapanış/yol haberleri 25.11, eski). CSKA Sofya-Trabzonspor sürüyor; sonuç 00:55 uyanmasında takipte.
-- 27.11.2026 00:47: Grup 1-3 + deprem araması yeni Beyoğlu olayı göstermedi (DHA/İHA yangın sonuçları eski, metro.istanbul kapanış duyuruları eski tarihli). CSKA Sofya-Trabzonspor ilk yarı 1-0 (Habertürk); sonuç 00:55 uyanmasında takipte, bu çalışma üretmedi (çift video riski).
 - 27.11.2026 03:47: Grup 1-3 + deprem/genel aramalar yeni Beyoğlu olayı göstermedi (İHA/DHA yangın sonuçları eski; depremler Kaş ve Sındırgı, İstanbul'da hissedilen yok). Takip edilen maç yok.
 - 27.11.2026 04:47: Grup 1-3 + deprem/valilik/metro aramaları yeni Beyoğlu A olayı göstermedi (çıkan yangın/patlama sonuçları eski tarihli). Takip edilen maç yok.
 - 27.11.2026 05:48: Grup 1-3 + deprem/valilik/metro aramaları yeni Beyoğlu A olayı göstermedi (İHA/DHA yangın sonuçları eski; depremler Antalya/Kaş ve Sındırgı, İstanbul'da hissedilen yok). Takip edilen maç yok.
@@ -50,4 +48,8 @@ growth.md'deki kurala uy: siyasi haberden Reels yok; büyük gelişmede en fazla
 - 27.11.2026 12:47: Grup 1-3 + deprem/kaza/ulaşım aramaları yeni Beyoğlu olayı göstermedi (İstiklal patlaması, Karaköy taksi yangını, Taksim metro/füniküler kapanışı eski tarihli). Rizespor-Kasımpaşa 20.00 değişmedi (A Spor, Fanatik, Fotomaç); sonuç 21:46/22:46 çalışmasında.
 - 27.11.2026 13:47: Grup 1-3 + deprem/yangın/ulaşım aramaları yeni Beyoğlu olayı göstermedi (İstiklal 5 katlı bina yangını, Taksim metro kapanışı eski; Halk TV gözaltıları siyasi/ilçe dışı). İstanbul'da hissedilen deprem yok. Rizespor-Kasımpaşa 20.00 değişmedi (Fanatik, A Spor, Fotomaç).
 - 01.12.2026 22:05: Grup 1-3 + deprem/spor aramaları yeni A/B olayı göstermedi. Gümüşsuyu/Kazancı Yokuşu metruk bina yangını 30.11 ~22.30, yaralı yok (İHA/sondakika, DHA/cumhuriyet okundu; 24 saate yakın, Reels yapılmadı). MGM sarı uyarı 1.12 sabah (hurriyet). Takip edilen takımların bugün maçı yok (Habertürk). NOT: breaking.json'da 27.11 13:47 sonrası kayıt yok; 27-30.11 arası çalışmalar repoya yazmamış.
+<<<<<<< HEAD
 - 02.12.2026 03:05: Gece taraması A seviyesi olay göstermedi. İstanbul'da sarı kodlu yağış uyarısı (Valilik, 1.12 18:39; gzt), okul tatili kararı yok (yenisafak, gzt). sanayigazetesi.com.tr okunamıyor (client_error).
+=======
+- 02.12.2026 03:05: Grup 1 + deprem/valilik aramaları yeni A olayı göstermedi. İstanbul'da 2.12 için okul tatili kararı yok (haberler.com, gzt, milligazete, yenisafak okundu; son durum 01.12 20:32); Valilik sarı kodlu uyarı (gzt). Karaköy taksi yangını yaralısız (A değil). Gece: takip edilen maç yok.
+>>>>>>> 3db888b (Beyoğlu son dakika 02.12 03:05: yeni A olayı yok)
