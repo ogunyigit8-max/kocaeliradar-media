@@ -938,6 +938,13 @@
    "topic": "Tarama: yeni A/B/C olayı yok. Kuzey Marmara Otoyolu Kocaeli geçişi T2 Tüneli çıkışında 13.30'da seyir halindeki TIR yandı, itfaiye söndürdü; yaralı yok, yol kapanması bilgisi yok (DHA/sondakika 14:51) — A/B değil. Kocaelispor'da oyuncu sözleşme feshi (büyük transfer değil). Okul tatili/yeni Valilik uyarısı yok. Spor: bugün takip edilen takım Süper Lig/UEFA maçı yok. 0b/0c (bugün scheduled batch yok)/0d yok, 0e kapalı. Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-02",
+   "time": "16:35",
+   "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/resmi aramalar: can kayıplı kaza/yangın, M4+ deprem, yol kapanması, okul tatili yok; AA 13:34 Kartepe/Başiskele yüksek kesimler karla kaplandı, Kuzuyayla 30 cm, yol kapanması yok (A/B değil); Çağdaş Kocaeli '3-7 Aralık sarı kodlu uyarı' haberi okunamadı (client_error), resmi kaynaktan doğrulanamadı, süregelen uyarı; UEFA'dan Fenerbahçe'ye para cezası (rutin, video değil)). Spor: bugün takip edilen takım Süper Lig/UEFA maçı yok. 0b/0c/0d yok, 0e kapalı. Video yapılmadı",
+   "level": null,
+   "reel_posted_at": null
   }
  ]
 }
