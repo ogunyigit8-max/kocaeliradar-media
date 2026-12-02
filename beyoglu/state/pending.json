@@ -248,6 +248,83 @@
     "posted_at": null,
     "media_id": null
    }
+  },
+  {
+   "date": "2026-12-02",
+   "created_at": "2026-12-02T08:30:00+03:00",
+   "status": "scheduled",
+   "videos": [
+    {
+     "file": "beyoglu/v/2026-12-02-beyoglu-elektrik.mp4",
+     "title": "Beyoğlu'nda 3 mahallede 8 saat elektrik kesintisi (2 Aralık)",
+     "caption": "⚡ Beyoğlu elektrik kesintisi 2 Aralık: 3 mahallede 8 saat\nBEDAŞ'ın planlı kesinti listesine göre Yahya Kahya, Bostan ve Bülbül mahallelerinde 2 Aralık Çarşamba 09.00-17.00 arasında elektrik kesintisi var. Listede Orta Mektep, Pirinççi Kahya, Sipahi Fırını, Kavuncu Hasan ve Vişneci gibi sokaklar bulunuyor.\nTüm sokak listesi profilimizde (kaydırmalı liste).\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete) · 2 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #kasımpaşa",
+     "voice": "emre",
+     "sim": true,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
+    },
+    {
+     "file": "beyoglu/v/2026-12-02-akm-lang-lang.mp4",
+     "title": "Lang Lang 2 Aralık akşamı AKM'de",
+     "caption": "🎹 Lang Lang 2 Aralık akşamı Taksim AKM'de\nDünyaca ünlü piyanist Lang Lang, ÇEV Sanat İpek Yolu Konseri'nde 2 Aralık Çarşamba akşamı AKM Türk Telekom Opera Salonu'nda sahnede. Konserde genç müzisyenler Arya Su Gülenç, Bade Daştan ve Damla Ece Karataş da yer alıyor. Konser 90 dakika sürüyor.\nSaat ve bilet bilgisini @akmistanbul duyurusundan teyit edin.\nBu akşam AKM'ye gidecek misiniz?\nKlasik müzik seven birine gönder.\nKaynak: akmistanbul.gov.tr · 2 Aralık 2026\nReklam değildir.\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #taksim",
+     "voice": "aylin",
+     "sim": false,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null,
+     "user_tags": [
+      {
+       "username": "akmistanbul"
+      }
+     ]
+    }
+   ],
+   "carousel": {
+    "dir": "beyoglu/c/2026-12-02-elektrik",
+    "slides": [
+     "beyoglu/c/2026-12-02-elektrik/01.jpg",
+     "beyoglu/c/2026-12-02-elektrik/02.jpg",
+     "beyoglu/c/2026-12-02-elektrik/03.jpg"
+    ],
+    "caption": "⚡ Beyoğlu elektrik kesintisi 2 Aralık: 3 mahalle, sokak sokak liste\nYahya Kahya Mahallesi: Işık, Orta Mektep, Pirinççi Kahya, Piyade Çıkmazı, Sipahi Fırını (09.00-17.00)\nBülbül Mahallesi: Kavuncu Hasan, Turan, Vişneci (09.00-17.00)\nBostan Mahallesi: Yaya Köprüsü (09.00-17.00)\nSokağınız listede mi?\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete) · 2 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #kasımpaşa",
+    "alt_texts": [
+     "Beyoğlu 2 Aralık 2026 elektrik kesintisi: Yahya Kahya, Bostan ve Bülbül mahalleleri, 09.00-17.00",
+     "Beyoğlu 2 Aralık elektrik kesintisi: Yahya Kahya Mahallesi (Işık, Orta Mektep, Pirinççi Kahya, Piyade Çıkmazı, Sipahi Fırını), Bülbül Mahallesi (Kavuncu Hasan, Turan, Vişneci), Bostan Mahallesi (Yaya Köprüsü), 09.00-17.00",
+     "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186."
+    ],
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   },
+   "weekend_carousel": null,
+   "concert_carousel": {
+    "dir": "beyoglu/c/2026-12-02-konser",
+    "slides": [
+     "beyoglu/c/2026-12-02-konser/01.jpg",
+     "beyoglu/c/2026-12-02-konser/02.jpg",
+     "beyoglu/c/2026-12-02-konser/03.jpg"
+    ],
+    "caption": "🎶 Bu akşam Beyoğlu'nda 2 konser: Lang Lang ve Önder Focan Trio\nAKM Türk Telekom Opera Salonu (Taksim): Lang Lang & Genç Müzisyenler\nNardis Jazz Club (Galata): Önder Focan Trio, 21.30\nHangisine gidiyorsunuz?\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynaklar: akmistanbul.gov.tr, nardisjazz.com · 2 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #konser #galata",
+    "alt_texts": [
+     "Bu akşam Beyoğlu'nda 2 konser, 2 Aralık 2026: AKM'de Lang Lang & Genç Müzisyenler",
+     "AKM Türk Telekom Opera Salonu: Lang Lang & Genç Müzisyenler. Nardis Jazz Club: Önder Focan Trio 21.30",
+     "Gönder, kaydet, takip et. Saat ve bileti mekandan teyit edin."
+    ],
+    "user_tags": [
+     {
+      "username": "akmistanbul",
+      "x": 0.5,
+      "y": 0.5
+     }
+    ],
+    "post_after": "16:00",
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   }
   }
  ]
 }
