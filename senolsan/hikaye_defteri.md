@@ -88,3 +88,14 @@ Yeni bölüm yazmadan önce bu dosyanın tamamı okunur. Tutarlılık şart: isi
 - Reels: https://www.instagram.com/reel/DgNfAj1KKEP/ (hikaye de paylaşıldı). Tahmin ustası: yok (7. bölüme tahmin gelmedi).
 - Açık sırlar: paketin içinde ne/kim var, neden Emre'nin sesiyle konuşuyor, "bu sefer erken geldin" ne demek (önceki döngülerde geç mi kaldı), paket yakılırsa döngü kırılır mı, yaşlı Emre neden paketi gönderdi.
 - Sonuç: SAKLA kazandı (SAKLA 1, YAK 0; 2.12 17:00 itibarıyla, kişi başı tek oy). Emre paketi çantasına sakladı. (27.11-1.12 arası bölüm çıkmadı, 9. bölüm 2.12'de geldi.)
+
+## Bölüm 9 (2.12.2026 19:01)
+- Emre paketi turuncu çantasına sakladı; çanta kalp gibi atmaya başladı.
+- Öteki Emre geri çekildi: "Yanlış seçim. Gece yine başlıyor." Köprünün lambaları birer birer söndü.
+- Telefona mesaj: "Paketi bana getir." Gönderen yaşlı Emre.
+- Çantanın kapağında yeni bir çentik belirdi: altıncı (kasktaki beş çentiğin devamı, altıncı tekrar).
+- Ters köşe: Emre'nin motoru kendi kendine çalıştı; sürücü kaskını kaldırdı: yaşlı Emre. "Bin, vakit yok."
+- Soru: Motora binecek misin, kaçacak mısın? BİN / KAÇ.
+- Reels: https://www.instagram.com/reel/Dgc7zBATZP8/ (hikaye de paylaşıldı). Tahmin ustası: yok (8. bölüme tahmin gelmedi).
+- Açık sırlar: paket neden kalp gibi atıyor, altıncı çentik döngünün yeniden başladığı anlamına mı geliyor, yaşlı Emre paketi neden istiyor, öteki Emre nereye kayboldu.
+- Sonuç: (bekleniyor)
