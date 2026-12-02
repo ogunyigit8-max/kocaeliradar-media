@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 26.11.2026 23:35: okunamadı → sondakika.com/kocaeli (PROVENANCE_REQUIRED), istekocaeli.com (client_error).
 - 27.11.2026 01:35: okunabildi → sondakika.com/kocaeli (01:33 damgalı, en yeni 27.11 01:30), ntv.com.tr deprem listesi. Okunamadı (client_error) → istekocaeli.com, seskocaeli.com.
 - 27.11.2026 02:35: okunabildi → sondakika.com/kocaeli (footer 02:33, en yeni 27.11 01:30).
 - 27.11.2026 03:35: okunabildi → sondakika.com/kocaeli (footer 03:34, en yeni 27.11 01:30).
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 27.11 11:35: okunabildi → sondakika.com/kocaeli (11:34), kocaelimeydan.com. Okunamadı (client_error) → bugunkocaeli.com.tr, gundemkocaeli.com.tr.
 - 27.11 12:35: okunabildi → sondakika.com/kocaeli-izmit (footer 12:35, en yeni 23.11), haberler.com/kocaeli (en yeni '10 saat önce').
 - 02.12.2026 08:35: okunabildi → haberler.com, sondakika.com, haberturk.com, kocaelikentgazetesi.com, sporx.com/tvdebugun. Okunamadı (client_error) → cagdaskocaeli.com.tr, kocaeligazetesi.com.tr, kocaelitv.com.tr, noktagazetesi.com.tr; fanatik maç listesi JS.
+- 02.12.2026 13:35: okunabildi → haberturk.com, sondakika.com/kocaeli-izmit (en yeni 24.11, bayat), haberler.com. Okunamadı (client_error) → kocaeligazetesi.com.tr, ozgurkocaeli.com.tr, kocaelihalkgazetesi.com, kocaelitv.com.tr, noktagazetesi.com.tr, collector.com.tr.
