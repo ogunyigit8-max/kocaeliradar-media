@@ -32,3 +32,13 @@ Büyüme analizi görevi her gece buraya tarihli kısa kayıt ekler (metrikler, 
 - Kural uyumu: 26.11 Beşiktaş tebrik (20.20 UTC) ve sonuç (20.29 UTC) 9 dk arayla; 26.11 gece kaydedildi.
 - Bu çalıştırmada rakip/teknoloji taraması limit riski nedeniyle yapılmadı; kod değişikliği yok.
 - Bildirim: görevlerin limit nedeniyle çalışmadığı ve paylaşımın 4,5 gündür durduğu kullanıcıya bildirildi.
+
+## 02.12.2026 gece
+- Hesap: 128 takipçi (01.12: 112; +16). 02.12 erişim 6.438 (takip etmeyen 6.407, %99,5), görüntülenme 8.096, paylaşım 45, kayıt 10, etkileşen 85. 01.12: 141 erişim (paylaşım yoktu). Kocaeli aynı hafta: 1.109 → 1.122 takipçi; 02.12 erişim 2.249.
+- 02.12 medya: fırtına Reels'leri 2.768 / 1.830 / 1.820 / 283 erişim (atlama %61-66, ort. 5,8-7,2 sn; en iyisi 25 paylaşım, 7 kayıt); Lang Lang AKM Reels 101 erişim, atlama %88 (hesabın en kötüsü); elektrik kesintisi Reels 135 (atlama %58, 5,0 sn; Yahya Kahya/Bülbül/Bostan, tanınan semt adı yok); kesinti karuseli 9, konser karuseli 4. 27.11 Kasımpaşa elektrik Reels kesin 413 (4 paylaşım).
+- KURAL İHLALİ (ciddi): aynı fırtına haberi 4 ayrı Reels olarak 10.04, 10.05, 10.06, 10.06 UTC'de paylaşıldı (13.04-13.06 TSİ). 60 dk ve tek-Reels kuralı ihlali; sebep eşzamanlı son dakika çalışmaları. Kopyalar ilginç şekilde erişim aldı (toplam ~6.700) ama Meta'nın kopya içerik tespiti (https://www.mediapost.com/publications/article/419511) ve özgünlük politikası (https://creators.instagram.com/blog/rewarding-original-creators-on-instagram) nedeniyle risk. growth.md'ye "aynı haber tek Reels" gözlemi eklendi. sondakika.md'ye paylaşım öncesi kilit eklenmesi kullanıcıya önerildi (görev akışı değişikliği, uygulanmadı).
+- Hikâyeler (son kayıtlı 9): 15-38 erişim, çıkış 1-9, paylaşım 0.
+- Yorumlar (7 gün): 1 — fırtına Reels'inde "Arnavutköy'de kar var mı" sorusu (Beyoğlu dışı; otomatik cevap yok). Hava videolarında kar/yağış sorusu bekle.
+- 3b: Instagram Ekim 2026'da 90 dakikaya kadar yatay uzun video testini başlattı (https://www.thenationalnews.com/future/technology/2026/10/26/instagram-video-length-adam-mosseri/); haber formatımız için uygulanmaz. Windsor yazma işlemleri bu gece yeniden listelenmedi. Rakip sayfalar bu gece ölçülmedi.
+- Açıklayıcı video kontrolü: videolar karelerden incelenmedi (yalnızca caption); fırtına ve kesinti caption'larında "ne yapmalı" bilgisi (BEDAŞ 186, vapur kontrolü) var.
+- Kod değişikliği yok. Bildirim: kopya Reels kilidi önerisi.

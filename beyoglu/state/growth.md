@@ -1,5 +1,5 @@
 # Beyoğlu Radar — Büyüme Kuralları (güncel)
-Son güncelleme: 2026-12-01 (27.11-01.12 paylaşım durdu; bkz. growth-log). Diğer görevler bu dosyayı okuyup uygular.
+Son güncelleme: 2026-12-02 (02.12 paylaşım yeniden başladı; bkz. growth-log). Diğer görevler bu dosyayı okuyup uygular.
 Etiketler: [VERİ-K] Kocaeli Radar'da doğrulandı · [VERİ] Beyoğlu metrikleri · [META] Meta/Instagram kaynaklı · [ÖNERİ] test edilecek.
 Kocaeli'nin genel kuralları (state/growth.md) burada özetlendi; Beyoğlu'na özel rakamlar ilk 2 haftada Beyoğlu verisiyle öğrenilecek.
 
@@ -7,8 +7,8 @@ Kocaeli'nin genel kuralları (state/growth.md) burada özetlendi; Beyoğlu'na ö
 - Hesap: Instagram @beyogluradar34 (25.11.2026 açıldı). İlk 14 gün öğrenme dönemi: her gece metrikleri oku, bu dosyayı güncelle.
 - İlk gün (25.11): 77 takipçi; hesap erişimi 8.856, görüntülenme 10.034, erişimin %99,9'u takip etmeyen (Keşfet/öneri), 32 paylaşım, 10 kayıt, 119 etkileşen hesap. Kocaeli aynı gün 9.555 erişim / 1.056 takipçi. [VERİ, n=1 gün]
 - 25.11 kesin veri: erişim 12.500 (%99,96 takip etmeyen), görüntülenme 14.304, 43 paylaşım, 13 kayıt, 146 etkileşen. 26.11 sonu: 106 takipçi (2 günde +106). 26.11 gün içi hesap erişimi yalnızca 744 (önbellek, eksik olabilir); ilk gün öneri patlaması 2. gün sürmedi. [VERİ, n=2 gün]
-- 01.12: 112 takipçi. 27.11 10.53'ten beri paylaşım yok (görevler limit hatasıyla kesildi); erişim günde 9-18'e düştü. Büyüme tamamen düzenli Reels'e bağlı. [VERİ]
-- Projeksiyon (tahmin, 2 güne dayanıyor, 7 günde yenilenecek): ilk gün hızı yarıya inerse 1. haftada 200-300, 1. ayda 600-1.000 takipçi. Büyüme Reels'in takip etmeyene önerilmesine bağlı; ilk 3 sn tutma (atlama oranı) en büyük kaldıraç.
+- 27.11-01.12 paylaşım yok (görevler limit hatasıyla kesildi): erişim günde 9-18'e düştü, 6 günde +6 takipçi. 02.12 paylaşım dönünce erişim 6.438 (%99,5 takip etmeyen), 45 paylaşım, 128 takipçi (+16). Büyüme tamamen düzenli Reels'e bağlı. [VERİ]
+- Projeksiyon (tahmin, 8 güne dayanıyor): paylaşım olan günlerde ortalama ~+15-40 takipçi; kesintisiz paylaşımla 1. ayda (25.12) 400-700, 1.000'e Ocak sonu-Şubat. İlk tahmin (1. ayda 600-1.000) paylaşım kesintisi nedeniyle düşürüldü. Kocaeli aynı hafta 1.109→1.122. İlk 3 sn tutma (atlama oranı) en büyük kaldıraç.
 - Haber hacmi (19–21.11 taraması): 3 günde ~7 video adayı (günde 2–3), çoğu asayiş; 1 tane A seviyesi (İstiklal yangını, tramvay durdu). [VERİ, n=3 gün]
 - Başlangıç temposu (kullanıcı 25.11.2026: "gerekirse günlük haber yayınını çoğalt"): günde en fazla 5 sabah Reels'i (yeterli doğrulanmış haber yoksa daha az) + varsa kesinti karuseli + 4 günlük hikâye (hava, altın, dolar, euro). Son dakika ayrıca. [ÖNERİ]
 
@@ -64,6 +64,8 @@ Son: EN FAZLA 5 hashtag.
 - Maç sonucu Reels'i en iyi tutma (n=3: FB, BJK, TS atlama %42-47, 9-17 sn; maç önü %65-69). Maç önü videosunu kısalt/azalt, sonuç videosunu koru. FB 1-0 atlama %44, ort. 17,4 sn (diğerleri %57-73, 3,7-7,2 sn). Skor ilk karede, kısa video tutuyor. "Bugün maç var" ön videoları zayıf (126-182 erişim, atlama %65-69). [VERİ, n=2]
 - Konser/etkinlik Reels'i (Tersane, 134 erişim, atlama %73) ve karuseller (3-34 erişim) şu an en zayıf. Karusel yalnızca takipçiye gidiyor; konser karuselini hikâyeyle destekle, Reels kotasını haber/ulaşıma ayır. [VERİ, n=2]
 - Hikâyeler takipçilerin ~%35'ine ulaşıyor (22-29); konser hikâyesinde çıkış 13/22 (en yüksek). Konser hikâyesinde tek öne çıkan konser + saat göster, liste değil. [ÖNERİ]
+- 02.12 fırtına/sarı kod Reels'i hesabın en iyi yerel haberi (1.830-2.768 erişim, 5-25 paylaşım, 7 kayıt, ort. 5,8-7,2 sn): HAVA UYARISI (sarı/turuncu kod, fırtına, kar) A seviyesi gibi hızla verilir; ilk cümlede etki (vapur iptali, rüzgâr km/sa). Lang Lang konser Reels'i atlama %88, 101 erişim (en kötü). Konser/etkinlik Reels'i n=2'de zayıf. [VERİ, n=1-2]
+- AYNI HABER TEK REELS: 02.12 13.04-13.06 arası aynı fırtına haberi 4 kez paylaşıldı (eşzamanlı görev çalışmaları). Meta kopya/özgün olmayan içerik tespiti hesabın önerilmesini düşürebilir; paylaşmadan hemen önce git fetch + breaking.json'ı yeniden oku, aynı topic varsa PAYLAŞMA. [VERİ]
 
 ## Formatlar
 - Son dakika Reels (yangın, kaza, olay, ulaşım durması).
