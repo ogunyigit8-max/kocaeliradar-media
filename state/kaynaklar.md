@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 27.11 05:35: seskocaeli.com/kocaeli-son-dakika-haberler client_error; haberler.com/kocaeli okunuyor (tarihler "Dün/3 saat önce" biçiminde).
 - 27.11 06:35: okunabildi → haberler.com/kocaeli (en yeni '5 saat önce' Dilovası), ntv.com.tr/haberleri/kocaeli (zaman damgası yok).
 - 27.11 07:35: okunamadı (PROVENANCE_REQUIRED) → sondakika.com/kocaeli, haberler.com/kocaeli.
 - 27.11 08:15 (sabah): okunabildi → ozgunkocaeli.com.tr (kesinti haberi), pozitifkocaeli.com, yerel-haberler.haberturk.com/kocaeli-haberleri (liste + haber). Okunamadı (client_error) → kocaelikentgazetesi.com, cagdaskocaeli.com.tr, kocaeligazetesi.com.tr, kocaelitv.com.tr, ozgurkocaeli.com.tr, bugunkocaeli.com.tr, seskocaeli.com; ana sayfadan türetilen URL'ler PROVENANCE_REQUIRED.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 02.12.2026 15:35: okunabildi → sondakika.com/guncel haber sayfası (DHA, T2 Tüneli TIR yangını).
 - 02.12.2026 16:35: okunabildi → sondakika.com/guncel haber sayfası (AA). Okunamadı → cagdaskocaeli.com.tr (client_error), haberler.com/kocaeli ve sondakika.com/kocaeli (PROVENANCE_REQUIRED).
 - 02.12.2026 17:35: okunabildi → haberler.com haber sayfası, sondakika.com/guncel (AA), sozcu.com.tr. Okunamadı (client_error) → demokratkocaeli.com, cagdaskocaeli.com.tr, noktagazetesi.com.tr.
+- 02.12.2026 18:35: okunabildi → haberler.com haber sayfaları (okul tatili, 17:08/17:58).
