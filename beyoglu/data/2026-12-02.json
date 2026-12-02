@@ -1,0 +1,7 @@
+{"date":"2026-12-02",
+ "weather":{"location":"İstanbul · Beyoğlu","high":8.0,"low":6.0,"condition":"Yağmurlu","icon":"rain","rain":100,
+  "next":[{"day":"Perşembe","high":9.0,"low":8.0,"icon":"rain"},{"day":"Cuma","high":8.0,"low":7.0,"icon":"rain"},{"day":"Cumartesi","high":7.0,"low":6.0,"icon":"rain"}],
+  "source":"Hava tahmin servisi"},
+ "gold":{"gram_buy":5921.08,"gram_sell":5922.11,"quarter_buy":9825.0,"quarter_sell":9933.0,"prev_gram_sell":null,"time":"11:45","source":"Truncgil Finans"},
+ "usd":{"buy":50.8578,"sell":50.8678,"prev_sell":null,"time":"11:45","source":"Truncgil Finans"},
+ "eur":{"buy":55.2985,"sell":55.3074,"prev_sell":null,"time":"11:45","source":"Truncgil Finans"}}
