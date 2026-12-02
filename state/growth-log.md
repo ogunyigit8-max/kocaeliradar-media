@@ -234,3 +234,25 @@
 - Algoritma: doğrulanmış yeni sıralama değişikliği bulunamadı (son bilinen: Nis 2026 yeniden yükleme politikası, Haz 2026 Your Algorithm ana akışta).
 **Kaynaklar:** https://petapixel.com/2026-04-30/new-instagram-policies-target-reposted-content/ · https://www.socialmediatoday.com/news/instagram-extends-your-algorithm-to-the-main-feed/822576/
 **Bildirilen (tekrar bildirme):** 26.11 erişim düşüşü + Hesap Durumu kontrolü önerisi.
+
+## 2026-12-02 (Çar, ~23:30 TSİ) — günlük analiz (27.11–01.12 analizleri çalışmadı)
+**Hesap (Windsor.ai):** 1.122 takipçi (26.11 gece 1.109 → +13 / 6 gün). Yeni takipçi 26.11 +6 · 27.11 +3 · 28.11 +2 · 29.11 +2 · 30.11 0 · 01.12 0. Günlük erişim 26.11 4.211 · 27.11 1.499 · 28.11 202 · 29.11 259 · 30.11 258 · 01.12 119 · 02.12 2.222 (takip etmeyen %85).
+- ÜRETİM KESİNTİSİ: 27.11 12:34 su zammı Reels'inden sonra 02.12 14:39'a kadar Kocaeli'de hiç Reels yok; git'te 27.11 13:47 – 01.12 22:05 arası hiç görev commit'i yok. 02.12 Kocaeli sabah görevi 07:52'de USAGE_LIMIT_REACHED ile düştü (Beyoğlu sabah görevi 07:37'de çalıştı). Büyümenin durmasının nedeni bu.
+| Saat (TSİ) | İçerik | Erişim | Atlama | Ort. izl. | Payl.+Kayıt/Erişim |
+|---|---|---|---|---|---|
+| 26.11 08:07 | Kesinti Reels 6 ilçe (güncel) | 356 | %57,6 | 7,4 | %0 |
+| 26.11 08:39 | Kesinti karuseli (güncel) | 175 | – | – | %0,6 |
+| 26.11 10:39 | Bugün maç var (güncel) | 1.256 | %56,4 | 7,6 | %0,1 |
+| 26.11 21:38 | Beşiktaş destek (güncel) | 198 | %69,8 | 4,3 | %0 |
+| 26.11 23:30 | BJK 2-1 Hapoel | 1.170 | %46,7 | 8,4 | %0,1 |
+| 27.11 01:16 | CSKA 1-2 Trabzonspor | 1.169 | %40,1 | 8,1 | %0 |
+| 27.11 08:07 | Kesinti Reels 8 ilçe (Gebze Osman Yılmaz) | 292 | %65,4 | 5,6 | %0,3 |
+| 27.11 08:39 | Kesinti karuseli | 233 | – | – | %1,3 (3 payl.) |
+| 27.11 12:34 | Suya %25 zam (1 Ocak) | 1.386 | %60,4 | 5,6 | %1,7 (21 payl.) |
+| 02.12 14:39 | SON DAKİKA Gebze D-100 tır kazası, 1 ölü | 2.033 | %49,7 | 8,3 | %0,7 (11 payl.) |
+- Bulgular: paylaşımsız günlerde erişim ~200'e ve büyüme 0'a iniyor; tek son dakika Reels'i 2 bin erişim aldı → hesap öneri dışı değil, sorun üretim sürekliliği. Su zammı (hane faturası) düşük erişim döneminde bile 21 paylaşım. Karusel/kesinti kıyası genel çöküşle karışık; sonuç çıkarılmadı. Spor sonuçları sabit ~1,2 bin, 0 paylaşım.
+- Yorum/hikâye/kitle verisi çekilmedi (kota tasarrufu; Pazar değil).
+- Kod değişikliği yok: kalite sinyali yok, ayrıca kullanım limiti baskısı altında test videosu üretimi kotayı daha da tüketirdi.
+- Algoritma: 20.11 sonrası doğrulanmış sıralama değişikliği yok (keywordseverywhere son güncelleme 27.11, kontrol 01.12: "No confirmed ranking change"). Buffer (2,1 mn gönderi): haftada 3–5 gönderi 1–2'ye göre takipçi büyümesini ~2 kat; gönderisiz haftalar hesabın ortalamasının altında.
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://buffer.com/resources/how-often-to-post-on-instagram/
+**Bildirilen (tekrar bildirme):** 5 günlük üretim kesintisi + 02.12 sabah görevinin kullanım limitiyle düşmesi; öneri: Kocaeli sabah görevini Beyoğlu görevlerinden önceye almak ve Beyoğlu saatlik taramasını seyreltmek (kota önceliği Kocaeli'ye).

@@ -1,15 +1,15 @@
 # Kocaeli Radar — Büyüme Kuralları (güncel)
-Son güncelleme: 2026-11-26 (Perşembe) gece. Diğer görevler bu dosyayı okuyup uygular.
+Son güncelleme: 2026-12-02 (Çarşamba) gece. Diğer görevler bu dosyayı okuyup uygular.
 Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KAYNAK] 3. taraf veri · [ÖNERİ] test edilecek.
 
 ## Durum ve hedef
-- 26.11 gece: 1.109 takipçi. Yeni takipçi 22.11 +53 · 23.11 +27 · 24.11 +40 · 25.11 +183 (erişim 14,7 bin; 1.000 kutlaması + gece maç sonucu günü). 22.11 gece 846 → 26.11 gece 1.109 (4 günde +263, ~+66/gün). Seyir: 15.11 ~107 → 18.11 511 → 21.11 790 → 25.11 1.052. [VERİ]
-- 26.11 ALARM [VERİ]: günlük erişim 1,8 bin (25.11 14,7 bin). Sabah kesinti Reels'i 300 erişim (25.11 aynı saatte 1,9 bin), motorin 166, otobüs güzergahı 232, Beşiktaş destek 148; yalnız 'bugün maç var' Reels'i 1,2 bin. Tek gün; 27.11'de sabah Reels'i < 500 kalırsa Hesap Durumu'na (öneri uygunluğu) bakılmalı. Spor programı videoları her gün ~1,1–1,2 bin ile sabit ama 0–1 paylaşım.
-- Hafta (16–22.11): ~+740 takipçi, ~95 bin toplam günlük erişim, erişimin %95–99'u takip etmeyen. 7 günlük ort. ~+125/gün; lansman günleri (16–17.11) hariç son 5 gün ort. ~+77/gün. [VERİ]
-- Takipçi dönüşümü (yeni takipçi/günlük erişim) ~%0,6–1,5; büyüme viral Reels'e bağlı: 20 bin+ erişimli gün +150–270, olmayan gün +30–80. [VERİ]
-- En iyi video: 21.11 08:01 hibrit kesinti Reels'i (Emre) 28,7 bin erişim, 459 paylaşım, 47 kayıt, atlama %44, 10,3 sn. [VERİ]
-- Projeksiyon (TAHMİN, 26.11; viral olmayan gün ~+30–55, ort. ~+55–70/gün): 2.000 takipçi ≈ 10–18.12 (26.11 düşüşü sürerse kayar); Aralık sonu viral yoksa ~2,5–3 bin, haftada 1 viral günle ~3,5–4 bin. En büyük riskler: üretim kesintisi (24.11 30 sa boşluk) ve kesinti Reels'inin yorulması (25.11). 29.11'de yeniden hesapla. [VERİ+TAHMİN]
-- Hedef metrikler: ilk 3 sn atlama < %40 (17–18.11 ort. ~%46; 19.11 ort. %53,6 — kötüleşiyor), ort. izlenme ≥ 10 sn (19.11 ort. 7,1 sn), paylaşım+kayıt / erişim ≥ %1. Instagram'ın evrensel atlama eşiği yok; kendi son 10–20 Reels medyanımızla kıyasla. [VERİ + KAYNAK: TrueFuture Media]
+- 02.12 gece: 1.122 takipçi (26.11 gece 1.109 → 6 günde yalnız +13). Yeni takipçi 26.11 +6 · 27.11 +3 · 28–29.11 +2 · 30.11–01.12 0. [VERİ]
+- NEDEN: ÜRETİM DURDU. 27.11 12:34'ten 02.12 14:39'a kadar (~5 gün) hiç Kocaeli Reels'i yok (görevler kullanım limitine takıldı; 02.12 sabah görevi de USAGE_LIMIT ile düştü). Paylaşımsız günlerde günlük erişim 119–259, takip etmeyen payı %50–75'e indi (aktif günlerde %90+). Paylaşım olmayınca büyüme SIFIR. [VERİ]
+- Tek paylaşımla toparlanma: 02.12 Gebze D-100 tır kazası (son dakika) 2.033 erişim, 11 paylaşım, atlama %49,7, 8,3 sn → hesap öneriden düşmemiş; dağıtım için düzenli üretim yeterli. [VERİ]
+- Seyir: 15.11 ~107 → 18.11 511 → 22.11 846 → 25.11 1.052 → 26.11 1.109 → 02.12 1.122. Viral gün (20 bin+ erişim) +150–270; normal aktif gün +30–80; paylaşımsız gün ~0. [VERİ]
+- Düzenli paylaşım ana kaldıraç: 2,1 mn gönderi analizinde haftada 3–5 gönderi 1–2'ye göre takipçi büyüme hızını ~2 kat, 10+ ~5 kat; gönderisiz haftalar hesabın kendi ortalamasının altında büyüyor (korelasyon). [KAYNAK: Buffer 2025]
+- Projeksiyon (TAHMİN, 02.12): üretim günde 3–4 Reels'e dönerse ~+30–60/gün → 2.000 ≈ 18.12–05.01; Aralık sonu ~2–2,5 bin (viral günle ~3 bin). Üretim aksamaya devam ederse 1.200–1.400'de kalır. 06.12'de yeniden hesapla. [VERİ+TAHMİN]
+- En iyi video: 21.11 08:01 kesinti Reels'i 28,7 bin erişim, 459 paylaşım. Hedefler: ilk 3 sn atlama < %40, ort. izlenme ≥ 10 sn, paylaşım+kayıt/erişim ≥ %1. [VERİ]
 
 ## Kitle (Instagram Insights, 22.11, 664 takipçi kırılımı) [VERİ]
 - Cinsiyet: erkek %53, kadın %27, belirsiz %20 (19.11 ile aynı). Yaş: 35–44 %27, 45–54 %25, 25–34 %17, 55–64 %16, 65+ %7, 18–24 %7.
@@ -20,6 +20,7 @@ Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KA
 - Yorumlar: kesinti videolarında "Derince'de kesilecek mi?", "kesilmedi?" soruları → kişiye özel bilgi talebi (karusel bunu çözer). Kaza/uyarı haberlerinde doğruluk itirazları ("1 ölü var", "yalan sıkmayın") → rakamı "ilk bilgilere göre" ve saatle ver, gelişince güncelle.
 
 ## Karusel + kesinti Reels (HİBRİT — 20.11 kullanıcı onayı, veriye göre)
+- 26–27.11 [VERİ]: kesinti Reels 356 / 292 erişim (atlama %58 / %65), karuseller 175 / 233 (27.11: 3 paylaşım, takip yok). Eski tam liste Reels (17–19.11) 9,4 / 2,4 / 1,9 bin; kıyas genel erişim çöküşüyle karışık, üretim normale dönünce tekrar bak.
 - 26.11 [VERİ]: (c) açısı "sabah 9'dan akşam 5'e" denendi: Reels 300 erişim, atlama %57, 0 paylaşım; karusel 143 (gün genelindeki düşüşle birlikte, ayrıştırılamıyor). Karusel 6 adet (20–26.11): 0 takip.
 - 25.11 [VERİ]: 8 ilçe kesinti Reels'i yalnız 1,7 bin erişim, atlama %59,8 (serinin en kötüsü), 10 paylaşım; karusel 291 erişim, 7 paylaşım, 0 takip, 2 profil. Başlık 23.11 ile neredeyse aynıydı ("8 ilçede, en uzun … 8 saat") → AYNI ŞABLON YORULUYOR. Kural: ilk sahne/başlık "N ilçede, en uzun X 8 saat" kalıbını iki gün üst üste KULLANMA; dönüşümlü açılar: (a) en kalabalık ilçe+mahalle sayısı "Darıca'da 10 mahallede elektrik yok", (b) mahalle adı önde "Nenehatun ve Kazımkarabekir 09.30-17.00", (c) saat/etki "Sabah 9'dan akşam 5'e: Gebze Muallimköy". Karusel toplamı (20–25.11, 5 adet): 0 takip.
 - Kesinti günlerinde sabah 1. video KISA KESİNTİ REELS'i (18–25 sn, 3–4 sahne, outage sim): ilk sahnede ilçe sayısı + en uzun/en kalabalık kesinti, her gün FARKLI açı (dünkü başlığı tekrarlama), son sahne "Tüm mahalle listesi profilimizde". Keşfet erişimi buradan gelir.
@@ -108,6 +109,7 @@ Son: hashtag seti (EN FAZLA 5 etiket — Instagram Aralık 2025'ten beri gönder
 - Aynı gün aynı konuyu iki kez Reels yapma (19.11 iki fırtına videosu); ikinci kez yalnızca yeni gelişme varsa. [VERİ + ÖNERİ]
 - Kocaeli dışı ulusal/spor içerik (25.11) [VERİ]: Eskişehir şehit haberi 1,3 bin erişim, atlama %74,6, 0 paylaşım; GS–Aston Villa sonucu 1,2 bin / 0 paylaşım; FB maç programı 1,1 bin / 1 paylaşım. Aynı akşam Kocaeli'ye özgü İzmit kurşunlama/tutuklama 2,0 bin, 27 paylaşım (2 dk önce atılan öğretmen konutu 212'de kaldı). Kocaeli'ye özgü haber her zaman önce; ulusal haber yalnızca kullanıcı isteğiyle ve Kocaeli açısıyla.
 - Körfez spor salonu inşaat %48 (25.11): 213 erişim, atlama %69,9 → "inşaat ilerleme" haberi zayıf; yalnızca açılış/tarih netleşince ver. Kutlama Reels'i (1.000) 164 erişim, atlama %84 → teşekkür içeriği takip etmeyene gitmez, hikâyede yeterli. [VERİ]
+- Fatura/zam (hane bütçesi): 27.11 'suya %25 zam, 1 Ocak'ta' 1.386 erişim, 21 paylaşım (%1,5) — erişimin çöktüğü günde bile paylaşım aldı; atlama %60 → ilk sahnede kişisel etkiyi ver ('faturanız ne kadar artacak'). [VERİ n=1]
 - Düşük öncelik: salt fiyat listesi, genel hava, kurumsal vizyon (COP31 tipi), siyasi demeçler.
 
 ## Büyüme taktikleri (sırasıyla)
