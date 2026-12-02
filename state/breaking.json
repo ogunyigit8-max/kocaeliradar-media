@@ -919,6 +919,16 @@
    "topic": "Tarama: yeni doğrulanmış A/B/C olayı yok. İzmit D-100'de gece 21 yaşındaki motokurye ölümlü kaza haberi (kocaeligazetesi/ozgurkocaeli/kocaelihalk/kocaelitv/nokta/collector) 6 kaynakta okunamadı (client_error), tarih/saat doğrulanamadı, haber ID'lerine göre büyük olasılıkla dün geceye ait; paylaşılmadı. Kuzey Marmara Otoyolu İzmit'te ters yönde giden alkollü çekici sürücüsü durduruldu (Habertürk 11:35, yaralı/kapanma yok, A/B değil). Okul tatili kararı yok. Spor: bugün takip edilen takım maçı yok (08:35 doğrulandı). 0b/0c/0d yok, 0e kapalı. Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-02",
+   "time": "14:50",
+   "topic": "Gebze Barış Mahallesi D-100 yan yolda 07.20'de tırın dorsesi altında kalan 55 yaşındaki kişi öldü; kaçan tır sürücüsü ~4 saat sonra gözaltına alındı (İHA; sondakika.com 13:43, iscihaber 14:07, haberler.com). Ayrıca 14:35 taraması: başka yeni A/B/C yok, bugün takip edilen takım maçı yok",
+   "level": "A",
+   "voice": "emre",
+   "sim": true,
+   "file": "v/2026-12-02-sondakika-gebze-tir-kazasi.mp4",
+   "reel_posted_at": null
   }
  ]
 }
