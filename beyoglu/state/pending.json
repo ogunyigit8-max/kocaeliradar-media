@@ -252,7 +252,7 @@
   {
    "date": "2026-12-02",
    "created_at": "2026-12-02T08:30:00+03:00",
-   "status": "scheduled",
+   "status": "published",
    "videos": [
     {
      "file": "beyoglu/v/2026-12-02-beyoglu-elektrik.mp4",
@@ -272,15 +272,16 @@
      "caption": "🎹 Lang Lang 2 Aralık akşamı Taksim AKM'de\nDünyaca ünlü piyanist Lang Lang, ÇEV Sanat İpek Yolu Konseri'nde 2 Aralık Çarşamba akşamı AKM Türk Telekom Opera Salonu'nda sahnede. Konserde genç müzisyenler Arya Su Gülenç, Bade Daştan ve Damla Ece Karataş da yer alıyor. Konser 90 dakika sürüyor.\nSaat ve bilet bilgisini @akmistanbul duyurusundan teyit edin.\nBu akşam AKM'ye gidecek misiniz?\nKlasik müzik seven birine gönder.\nKaynak: akmistanbul.gov.tr · 2 Aralık 2026\nReklam değildir.\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #taksim",
      "voice": "aylin",
      "sim": false,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null,
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-02T15:52:00+03:00",
      "user_tags": [
       {
        "username": "akmistanbul"
       }
      ],
-     "publishing_lock": "sondakika 2026-12-02T15:50+03:00"
+     "story_media_id": "18161899366509056",
+     "reel_media_id": "18120632327119595"
     }
    ],
    "carousel": {
