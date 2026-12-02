@@ -1,335 +1,336 @@
 {
- "batches": [
-  {
-   "date": "2026-11-25",
-   "created_at": "2026-11-25T10:48:00+03:00",
-   "status": "scheduled",
-   "videos": [
+  "batches": [
     {
-     "file": "beyoglu/v/2026-11-25-elektrik-kesintisi.mp4",
-     "title": "Beyoğlu'nda 2 mahallede elektrik kesintisi",
-     "caption": "⚡ Beyoğlu elektrik kesintisi 25 Kasım: 2 mahallede, en uzun Kaptanpaşa 8 saat\nKaptanpaşa (Sinan Paşa Yumak) ve Tarlabaşı'ndaki Şehit Muhtar mahallelerinde 09.00-17.00 arasında planlı elektrik kesintisi var.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete, Manşet Haber) · 25 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #tarlabaşı",
-     "voice": "emre",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-11-25T10:38:00+03:00",
-     "media_id": "17959839339277112"
-    },
-    {
-     "file": "beyoglu/v/2026-11-25-taksim-yollar-kapali.mp4",
-     "title": "Taksim'de yollar 14.00'ten itibaren kapanıyor",
-     "caption": "🚧 Taksim ve İstiklal'de yollar 25 Kasım saat 14.00'ten itibaren kapalı\nİstanbul Emniyet Müdürlüğü, 25 Kasım programı nedeniyle Beyoğlu'nda bazı yolların saat 14.00'ten program bitimine kadar trafiğe kapatılacağını duyurdu.\nKapanacak yollar arasında Sıraselviler Caddesi (Hocazade Sokak'tan Taksim yönü), Tak-ı Zafer Caddesi, Mete Caddesi (İnönü Caddesi kesişiminden itibaren) ve Tünel girişi, Yeni Çarşı Caddesi, Kumbaracı Yokuşu'ndan İstiklal yönüne giden yollar var.\nAlternatif güzergâhlar: İnönü Caddesi, Tarlabaşı Bulvarı, Refik Saydam Caddesi ve Meclis-i Mebusan Caddesi.\nBugün Taksim'e araçla mı gideceksiniz? Bu yolu kullanan birine gönder.\nGörseller temsilidir.\nKaynak: İstanbul Emniyet Müdürlüğü (AA, İHA) · 25 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #taksim #istiklalcaddesi",
-     "voice": "aylin",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-11-25T10:40:00+03:00",
-     "slot": "12:46",
-     "story_media_id": "17958426852322772",
-     "reel_media_id": "18350886601255020",
-     "note": "İlk hali (M2/F1 kapanışı yok) kullanıcının 'hızlıca yayınla' isteğiyle paylaşıldı; yeniden paylaşma"
-    },
-    {
-     "file": "beyoglu/v/2026-11-25-taksim-metro-kapali.mp4",
-     "title": "Taksim metrosu ve F1 füniküler 15.00'ten itibaren kapalı",
-     "caption": "🚇 Taksim metrosu ve F1 füniküler 25 Kasım 15.00'ten itibaren kapalı\nMetro İstanbul, İstanbul Valiliği kararı doğrultusunda M2 Taksim istasyonunun ve F1 Taksim-Kabataş füniküler hattının saat 15.00'ten itibaren ikinci bir duyuruya kadar hizmet vermeyeceğini açıkladı. Seferler sürecek ancak trenler Taksim'de durmayacak.\nŞişhane istasyonunun İstiklal Caddesi ve Beyoğlu Belediyesi çıkışları da kullanıma kapatılacak.\nTaksim'e metroyla mı gidecektiniz? Bu hattı kullanan birine gönder.\nGörseller temsilidir.\nKaynak: Metro İstanbul / İstanbul Valiliği kararı (İHA, Karar) · 25 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #taksim #şişhane",
-     "voice": "aylin",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-11-25T13:33:00+03:00",
-     "slot": "12:46",
-     "media_id": "17995080936097050",
-     "note": "12:46 slotu kaçtı (saatlik görev paylaşmadı); 15.00 kapanışından önce sabah görevi 13:33'te paylaştı"
-    },
-    {
-     "file": "beyoglu/v/2026-11-25-eskisehir-5-sehit.mp4",
-     "title": "Eskişehir'de helikopter kazası: 5 şehit",
-     "caption": "🕊️ Eskişehir'de askeri helikopter kazası: 5 şehidimiz var\nHava Kuvvetleri Komutanlığına ait helikopter, 24 Kasım'da eğitim uçuşu sırasında Eskişehir-Kütahya yolu üzerindeki Yörükakçayır Mahallesi'ne düştü. Helikopterdeki 5 askeri personelin tamamı şehit oldu.\nŞehitlerimiz: Hv. Plt. Albay Mehmet Çöl, Hv. Plt. Üsteğmen Halil Karabulut, Astsb. Bçvş. Volkan Demirhan, Astsb. Bçvş. Muhammed Nurullah Erarslan, Astsb. Kd. Çvş. Mehmet Alp Gürdağ.\nNaaşları Ankara'ya gönderildi; cenazeleri memleketlerinde toprağa verilecek.\nAllah rahmet eylesin, ailelerine ve milletimize başsağlığı diliyoruz.\nKaynak: MSB (NTV), Sonhaber · 25 Kasım 2026\n#şehitlerimiz #eskişehir #beyogluradar #beyoğlu #istanbul",
-     "voice": "emre",
-     "sim": false,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-11-25T14:41:00+03:00",
-     "slot": "14:40",
-     "note": "Ana thread 14:40'ta paylaşır (son Reels 13:33). Paylaşılmamışsa saatlik görev 15:46'da 0c ile paylaşır.",
-     "story_media_id": "17922034953531510",
-     "reel_media_id": "18142761256681251"
-    }
-   ],
-   "carousel": {
-    "dir": "beyoglu/c/2026-11-25-elektrik",
-    "slides": [
-     "beyoglu/c/2026-11-25-elektrik/01.jpg",
-     "beyoglu/c/2026-11-25-elektrik/03.jpg",
-     "beyoglu/c/2026-11-25-elektrik/04.jpg"
-    ],
-    "caption": "⚡ Beyoğlu elektrik kesintisi 25 Kasım: Kaptanpaşa ve Şehit Muhtar'da 09.00-17.00\nBEDAŞ'ın planlı kesinti listesine göre Beyoğlu'nda 2 mahallede 8 saatlik kesinti var. Mahalle ve saatler kaydırmalı listede.\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; arıza için BEDAŞ 186.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete, Manşet Haber) · 25 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #tarlabaşı",
-    "alt_texts": [
-     "Beyoğlu 25 Kasım 2026 elektrik kesintisi: Kaptanpaşa ve Şehit Muhtar mahalleleri, 09.00-17.00",
-     "Beyoğlu 25 Kasım 2026 elektrik kesintisi: Kaptanpaşa Mahallesi (Sinan Paşa Yumak) 09.00-17.00; Şehit Muhtar Mahallesi (Tarlabaşı) 09.00-17.00",
-     "Beyoğlu 25 Kasım 2026 elektrik kesintisi: arıza bildirimi BEDAŞ 186"
-    ],
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-11-25T11:10:00+03:00",
-    "media_id": "18124311773318909"
-   },
-   "weekend_carousel": null,
-   "concert_carousel": {
-    "dir": "beyoglu/c/2026-11-25-konser",
-    "slides": [
-     "beyoglu/c/2026-11-25-konser/01.jpg",
-     "beyoglu/c/2026-11-25-konser/02.jpg",
-     "beyoglu/c/2026-11-25-konser/03.jpg"
-    ],
-    "caption": "🎶 Bu akşam Beyoğlu'nda 4 konser: TRT Hafif Müzik ve Caz Orkestrası, Flapper Swing, Cingi Performs Queen\nAKM Tiyatro Salonu: TRT İstanbul Radyosu Hafif Müzik ve Caz Orkestrası (konuk: Bora Çeliker) · 20.00\nNardis Jazz Club: Flapper Swing · 21.30\nBlind İstanbul: Cingi Performs Queen – Greatest Hits · 21.00\nPera 77: Ali Deniz Kardelen Trio · 21.00\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin.\nBu akşam çıkacak birine gönder.\nKaynaklar: bizimcaz.com (Nardis), İndigo Dergisi, Haber Gazetesi · 25 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #konser #taksim",
-    "alt_texts": [
-     "Bu akşam Beyoğlu'nda 4 konser, 25 Kasım 2026: AKM'de TRT Hafif Müzik ve Caz Orkestrası 20.00",
-     "25 Kasım 2026 Beyoğlu konserleri: AKM Tiyatro Salonu TRT İstanbul Radyosu Hafif Müzik ve Caz Orkestrası 20.00; Nardis Jazz Club Flapper Swing 21.30; Blind İstanbul Cingi Performs Queen 21.00; Pera 77 Ali Deniz Kardelen Trio 21.00",
-     "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin."
-    ],
-    "post_after": "16:00",
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-11-25T16:49:02+03:00",
-    "media_id": "18124366489949383",
-    "story_media_id": "18117157241135803"
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "created_at": "2026-11-26T07:48+03:00",
-   "status": "published",
-   "videos": [
-    {
-     "file": "beyoglu/v/2026-11-26-istiklal-mahallesi-elektrik.mp4",
-     "title": "İstiklal Mahallesi'nde 8 saat elektrik kesintisi (26 Kasım)",
-     "caption": "⚡ Beyoğlu elektrik kesintisi 26 Kasım: İstiklal Mahallesi'nde 8 saat\nBEDAŞ'ın planlı kesinti listesine göre İstiklal Mahallesi'nde (Paşalı Hasan) 26 Kasım'da 09.00-17.00 arasında elektrik kesintisi var. Kesinti İstiklal Caddesi'ni değil, İstiklal Mahallesi'ni kapsıyor; listede Beyoğlu'ndan başka bölge yok.\nBu bölgede oturan ya da çalışan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Yeni Şafak, Genç Gazete, Manşet Haber) · 26 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi",
-     "voice": "aylin",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-11-26T07:52:00+03:00",
-     "story_media_id": "17978078859152873",
-     "reel_media_id": "17960628411263816"
-    },
-    {
-     "file": "beyoglu/v/2026-11-26-tersane-ucretsiz-konser.mp4",
-     "title": "Tersane İstanbul'da hafta sonu 2 ücretsiz akustik konser",
-     "caption": "🎶 Tersane İstanbul'da hafta sonu 2 ücretsiz akustik konser\nKasımpaşa'daki Tersane İstanbul'un Winter Town sahnesinde 27 Kasım Cuma 19.00'da Melis Karaduman, 28 Kasım Cumartesi 19.00'da Deniz Sipahi sahne alıyor. Tersane'nin duyurusuna göre konserler ücretsiz; Winter Town 10 Ocak'a kadar açık.\nHangisine gitmeyi düşünüyorsunuz?\nHafta sonu planı yapan birine gönder.\n@tersaneistanbul\nKaynak: tersaneistanbul.com.tr · 26 Kasım 2026\nReklam değildir.\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #kasımpaşa",
-     "voice": "emre",
-     "sim": false,
-     "user_tags": [
-      {
-       "username": "tersaneistanbul"
+      "date": "2026-11-25",
+      "created_at": "2026-11-25T10:48:00+03:00",
+      "status": "scheduled",
+      "videos": [
+        {
+          "file": "beyoglu/v/2026-11-25-elektrik-kesintisi.mp4",
+          "title": "Beyoğlu'nda 2 mahallede elektrik kesintisi",
+          "caption": "⚡ Beyoğlu elektrik kesintisi 25 Kasım: 2 mahallede, en uzun Kaptanpaşa 8 saat\nKaptanpaşa (Sinan Paşa Yumak) ve Tarlabaşı'ndaki Şehit Muhtar mahallelerinde 09.00-17.00 arasında planlı elektrik kesintisi var.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete, Manşet Haber) · 25 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #tarlabaşı",
+          "voice": "emre",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-11-25T10:38:00+03:00",
+          "media_id": "17959839339277112"
+        },
+        {
+          "file": "beyoglu/v/2026-11-25-taksim-yollar-kapali.mp4",
+          "title": "Taksim'de yollar 14.00'ten itibaren kapanıyor",
+          "caption": "🚧 Taksim ve İstiklal'de yollar 25 Kasım saat 14.00'ten itibaren kapalı\nİstanbul Emniyet Müdürlüğü, 25 Kasım programı nedeniyle Beyoğlu'nda bazı yolların saat 14.00'ten program bitimine kadar trafiğe kapatılacağını duyurdu.\nKapanacak yollar arasında Sıraselviler Caddesi (Hocazade Sokak'tan Taksim yönü), Tak-ı Zafer Caddesi, Mete Caddesi (İnönü Caddesi kesişiminden itibaren) ve Tünel girişi, Yeni Çarşı Caddesi, Kumbaracı Yokuşu'ndan İstiklal yönüne giden yollar var.\nAlternatif güzergâhlar: İnönü Caddesi, Tarlabaşı Bulvarı, Refik Saydam Caddesi ve Meclis-i Mebusan Caddesi.\nBugün Taksim'e araçla mı gideceksiniz? Bu yolu kullanan birine gönder.\nGörseller temsilidir.\nKaynak: İstanbul Emniyet Müdürlüğü (AA, İHA) · 25 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #taksim #istiklalcaddesi",
+          "voice": "aylin",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-11-25T10:40:00+03:00",
+          "slot": "12:46",
+          "story_media_id": "17958426852322772",
+          "reel_media_id": "18350886601255020",
+          "note": "İlk hali (M2/F1 kapanışı yok) kullanıcının 'hızlıca yayınla' isteğiyle paylaşıldı; yeniden paylaşma"
+        },
+        {
+          "file": "beyoglu/v/2026-11-25-taksim-metro-kapali.mp4",
+          "title": "Taksim metrosu ve F1 füniküler 15.00'ten itibaren kapalı",
+          "caption": "🚇 Taksim metrosu ve F1 füniküler 25 Kasım 15.00'ten itibaren kapalı\nMetro İstanbul, İstanbul Valiliği kararı doğrultusunda M2 Taksim istasyonunun ve F1 Taksim-Kabataş füniküler hattının saat 15.00'ten itibaren ikinci bir duyuruya kadar hizmet vermeyeceğini açıkladı. Seferler sürecek ancak trenler Taksim'de durmayacak.\nŞişhane istasyonunun İstiklal Caddesi ve Beyoğlu Belediyesi çıkışları da kullanıma kapatılacak.\nTaksim'e metroyla mı gidecektiniz? Bu hattı kullanan birine gönder.\nGörseller temsilidir.\nKaynak: Metro İstanbul / İstanbul Valiliği kararı (İHA, Karar) · 25 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #taksim #şişhane",
+          "voice": "aylin",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-11-25T13:33:00+03:00",
+          "slot": "12:46",
+          "media_id": "17995080936097050",
+          "note": "12:46 slotu kaçtı (saatlik görev paylaşmadı); 15.00 kapanışından önce sabah görevi 13:33'te paylaştı"
+        },
+        {
+          "file": "beyoglu/v/2026-11-25-eskisehir-5-sehit.mp4",
+          "title": "Eskişehir'de helikopter kazası: 5 şehit",
+          "caption": "🕊️ Eskişehir'de askeri helikopter kazası: 5 şehidimiz var\nHava Kuvvetleri Komutanlığına ait helikopter, 24 Kasım'da eğitim uçuşu sırasında Eskişehir-Kütahya yolu üzerindeki Yörükakçayır Mahallesi'ne düştü. Helikopterdeki 5 askeri personelin tamamı şehit oldu.\nŞehitlerimiz: Hv. Plt. Albay Mehmet Çöl, Hv. Plt. Üsteğmen Halil Karabulut, Astsb. Bçvş. Volkan Demirhan, Astsb. Bçvş. Muhammed Nurullah Erarslan, Astsb. Kd. Çvş. Mehmet Alp Gürdağ.\nNaaşları Ankara'ya gönderildi; cenazeleri memleketlerinde toprağa verilecek.\nAllah rahmet eylesin, ailelerine ve milletimize başsağlığı diliyoruz.\nKaynak: MSB (NTV), Sonhaber · 25 Kasım 2026\n#şehitlerimiz #eskişehir #beyogluradar #beyoğlu #istanbul",
+          "voice": "emre",
+          "sim": false,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-11-25T14:41:00+03:00",
+          "slot": "14:40",
+          "note": "Ana thread 14:40'ta paylaşır (son Reels 13:33). Paylaşılmamışsa saatlik görev 15:46'da 0c ile paylaşır.",
+          "story_media_id": "17922034953531510",
+          "reel_media_id": "18142761256681251"
+        }
+      ],
+      "carousel": {
+        "dir": "beyoglu/c/2026-11-25-elektrik",
+        "slides": [
+          "beyoglu/c/2026-11-25-elektrik/01.jpg",
+          "beyoglu/c/2026-11-25-elektrik/03.jpg",
+          "beyoglu/c/2026-11-25-elektrik/04.jpg"
+        ],
+        "caption": "⚡ Beyoğlu elektrik kesintisi 25 Kasım: Kaptanpaşa ve Şehit Muhtar'da 09.00-17.00\nBEDAŞ'ın planlı kesinti listesine göre Beyoğlu'nda 2 mahallede 8 saatlik kesinti var. Mahalle ve saatler kaydırmalı listede.\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; arıza için BEDAŞ 186.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete, Manşet Haber) · 25 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #tarlabaşı",
+        "alt_texts": [
+          "Beyoğlu 25 Kasım 2026 elektrik kesintisi: Kaptanpaşa ve Şehit Muhtar mahalleleri, 09.00-17.00",
+          "Beyoğlu 25 Kasım 2026 elektrik kesintisi: Kaptanpaşa Mahallesi (Sinan Paşa Yumak) 09.00-17.00; Şehit Muhtar Mahallesi (Tarlabaşı) 09.00-17.00",
+          "Beyoğlu 25 Kasım 2026 elektrik kesintisi: arıza bildirimi BEDAŞ 186"
+        ],
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-11-25T11:10:00+03:00",
+        "media_id": "18124311773318909"
+      },
+      "weekend_carousel": null,
+      "concert_carousel": {
+        "dir": "beyoglu/c/2026-11-25-konser",
+        "slides": [
+          "beyoglu/c/2026-11-25-konser/01.jpg",
+          "beyoglu/c/2026-11-25-konser/02.jpg",
+          "beyoglu/c/2026-11-25-konser/03.jpg"
+        ],
+        "caption": "🎶 Bu akşam Beyoğlu'nda 4 konser: TRT Hafif Müzik ve Caz Orkestrası, Flapper Swing, Cingi Performs Queen\nAKM Tiyatro Salonu: TRT İstanbul Radyosu Hafif Müzik ve Caz Orkestrası (konuk: Bora Çeliker) · 20.00\nNardis Jazz Club: Flapper Swing · 21.30\nBlind İstanbul: Cingi Performs Queen – Greatest Hits · 21.00\nPera 77: Ali Deniz Kardelen Trio · 21.00\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin.\nBu akşam çıkacak birine gönder.\nKaynaklar: bizimcaz.com (Nardis), İndigo Dergisi, Haber Gazetesi · 25 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #konser #taksim",
+        "alt_texts": [
+          "Bu akşam Beyoğlu'nda 4 konser, 25 Kasım 2026: AKM'de TRT Hafif Müzik ve Caz Orkestrası 20.00",
+          "25 Kasım 2026 Beyoğlu konserleri: AKM Tiyatro Salonu TRT İstanbul Radyosu Hafif Müzik ve Caz Orkestrası 20.00; Nardis Jazz Club Flapper Swing 21.30; Blind İstanbul Cingi Performs Queen 21.00; Pera 77 Ali Deniz Kardelen Trio 21.00",
+          "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin."
+        ],
+        "post_after": "16:00",
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-11-25T16:49:02+03:00",
+        "media_id": "18124366489949383",
+        "story_media_id": "18117157241135803"
       }
-     ],
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-11-26T12:59:00+03:00",
-     "slot": "12:46",
-     "reel_media_id": "17959723620033263",
-     "story_media_id": null,
-     "note": "Hikâye çağrısı zaman aşımına uğradı (sonucu bilinmiyor), çift hikâye riski nedeniyle tekrar gönderilmedi"
-    }
-   ],
-   "carousel": null,
-   "carousel_note": "Beyoğlu'nda kesinti listesinde tek bölge var (İstiklal Mahallesi, Paşalı Hasan); tam bilgi Reels caption'ında, ayrı liste karuseli yapılmadı.",
-   "concert_carousel": {
-    "dir": "beyoglu/c/2026-11-26-konser",
-    "slides": [
-     "beyoglu/c/2026-11-26-konser/01.jpg",
-     "beyoglu/c/2026-11-26-konser/02.jpg",
-     "beyoglu/c/2026-11-26-konser/03.jpg"
-    ],
-    "caption": "🎶 Bu akşam Beyoğlu'nda 2 konser: Berna Çiçeksever Quartet ve Cardinals\nNardis Jazz Club (Galata): Berna Çiçeksever Quartet \"Essence of Funk\", 21.30\nBlind İstanbul: Cardinals\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynaklar: nardisjazz.com, konserlist.com, biletinial.com · 26 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #konser #galata",
-    "alt_texts": [
-     "Bu akşam Beyoğlu'nda 2 konser, 26 Kasım 2026: Nardis Jazz Club'da Berna Çiçeksever Quartet 21.30, Blind İstanbul'da Cardinals",
-     "Nardis Jazz Club (Galata): Berna Çiçeksever Quartet, 21.30. Blind İstanbul: Cardinals",
-     "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin."
-    ],
-    "post_after": "16:00",
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-11-26T17:52:00+03:00",
-    "media_id": "18159255748514898",
-    "story_media_id": "18163388872499821",
-    "note": "16:xx çalışmasında paylaşılmamıştı; 17:xx telafi penceresinde paylaşıldı"
-   },
-   "weekend_carousel": {
-    "dir": "beyoglu/c/2026-11-26-haftasonu",
-    "slides": [
-     "beyoglu/c/2026-11-26-haftasonu/01.jpg",
-     "beyoglu/c/2026-11-26-haftasonu/02.jpg",
-     "beyoglu/c/2026-11-26-haftasonu/03.jpg"
-    ],
-    "caption": "🎭 Beyoğlu'nda bu hafta sonu: Tersane'de ücretsiz akustik konserler, AKM'de Edusa operası\nCuma 27 Kasım: Melis Karaduman, Tersane Winter Town, 19.00 (ücretsiz)\nCumartesi 28 Kasım: Deniz Sipahi, Tersane Winter Town, 19.00 (ücretsiz) · Edusa – Bir Anadolu Hikayesi, AKM Türk Telekom Opera Salonu, 15.00 · Bu Benim Çantam, Bu Benim, Salon Tersane · İpek Dinç Band, Nardis Jazz Club\nPazar 29 Kasım: Frank Bowling: Yaratım ve Yıkım sergisi, Pera Müzesi · Winter Town, Tersane İstanbul\nHafta sonu planı yapan birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynaklar: tersaneistanbul.com.tr, nardisjazz.com, oggusto.com, diken.com.tr · 26 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #kasımpaşa",
-    "alt_texts": [
-     "Beyoğlu'nda bu hafta sonu, 27-29 Kasım 2026: Tersane İstanbul'da 2 ücretsiz akustik konser",
-     "Cuma 27 Kasım: Melis Karaduman, Tersane, 19.00, ücretsiz. Cumartesi 28 Kasım: Deniz Sipahi, Tersane, 19.00, ücretsiz; Edusa operası, AKM, 15.00; Bu Benim Çantam, Salon Tersane; İpek Dinç Band, Nardis Jazz. Pazar 29 Kasım: Frank Bowling sergisi, Pera Müzesi; Winter Town, Tersane",
-     "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin."
-    ],
-    "post_after": "19:00",
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-11-26T19:50:00+03:00",
-    "media_id": "17920841193266024",
-    "story_media_id": "18649747138030582"
-   }
-  },
-  {
-   "date": "2026-11-27",
-   "created_at": "2026-11-27T08:10:00+03:00",
-   "status": "scheduled",
-   "videos": [
-    {
-     "file": "beyoglu/v/2026-11-27-kasimpasa-elektrik.mp4",
-     "title": "Kasımpaşa'da 2 mahallede 8 saat elektrik kesintisi (27 Kasım)",
-     "caption": "⚡ Kasımpaşa elektrik kesintisi 27 Kasım: 2 mahallede 8 saat\nBEDAŞ'ın planlı kesinti listesine göre Beyoğlu'nda Camiikebir ve Kadımehmet Efendi mahallelerinde 27 Kasım'da 09.00-17.00 arasında elektrik kesintisi var. Listede Bahriye Hastanesi Yokuşu, Tabakhane Yokuşu ve Paşa Çeşmesi Yokuşu gibi sokaklar bulunuyor.\nTüm sokak listesi profilimizde (kaydırmalı liste).\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete, Manşet Haber) · 27 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #kasımpaşa",
-     "voice": "emre",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-11-27T07:49:00+03:00",
-     "story_media_id": "18189644488424899",
-     "reel_media_id": "17978343291139308"
-    }
-   ],
-   "carousel": {
-    "dir": "beyoglu/c/2026-11-27-elektrik",
-    "slides": [
-     "beyoglu/c/2026-11-27-elektrik/01.jpg",
-     "beyoglu/c/2026-11-27-elektrik/02.jpg",
-     "beyoglu/c/2026-11-27-elektrik/03.jpg"
-    ],
-    "caption": "⚡ Beyoğlu elektrik kesintisi 27 Kasım: Kasımpaşa'da 2 mahalle, sokak sokak liste\nCamiikebir Mahallesi: Kasımpaşa Salhanesi, Mutfak Kapısı, Tabakhane Yokuşu, Turşucu Bayram (09.00-17.00)\nKadımehmet Efendi Mahallesi: Bahriye Hastanesi Yokuşu, Mutfak Kapısı, Paşa Çeşmesi, Paşa Çeşmesi Yokuşu, Serin, Toprak Yokuşu (09.00-17.00)\nSokağınız listede mi?\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete, Manşet Haber) · 27 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #kasımpaşa",
-    "alt_texts": [
-     "Beyoğlu 27 Kasım 2026 elektrik kesintisi: Kasımpaşa'da Camiikebir ve Kadımehmet Efendi mahalleleri, 09.00-17.00",
-     "Beyoğlu 27 Kasım elektrik kesintisi: Camiikebir Mahallesi (Kasımpaşa Salhanesi, Mutfak Kapısı, Tabakhane Yokuşu, Turşucu Bayram) ve Kadımehmet Efendi Mahallesi (Bahriye Hastanesi Yokuşu, Mutfak Kapısı, Paşa Çeşmesi, Paşa Çeşmesi Yokuşu, Serin, Toprak Yokuşu), 09.00-17.00",
-     "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186."
-    ],
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-11-27T08:22:00+03:00",
-    "media_id": "18160179640516928",
-    "story_media_id": "18130978729856767"
-   },
-   "weekend_carousel": null,
-   "concert_carousel": {
-    "dir": "beyoglu/c/2026-11-27-konser",
-    "slides": [
-     "beyoglu/c/2026-11-27-konser/01.jpg",
-     "beyoglu/c/2026-11-27-konser/02.jpg",
-     "beyoglu/c/2026-11-27-konser/03.jpg"
-    ],
-    "caption": "🎶 Bu akşam Beyoğlu'nda 5 konser: İDSO, Melis Karaduman, Duygu Soylu Quintet\nAKM Türk Telekom Opera Salonu: İDSO Öğretmenler Günü Konseri, 20.00\nTersane İstanbul Winter Town: Melis Karaduman, 19.00 (ücretsiz)\nNardis Jazz Club (Galata): Duygu Soylu Quintet, 21.30\nFiba Salon İKSV (Şişhane): Ferit Odman Quartet Jam Session, 22.00\nBlind İstanbul: 2MUCH!, 23.59\nHangisine gidiyorsunuz?\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynaklar: Haber Gazetesi, nardisjazz.com, tersaneistanbul.com.tr · 27 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #konser #galata",
-    "alt_texts": [
-     "Bu akşam Beyoğlu'nda 5 konser, 27 Kasım 2026: AKM'de İDSO Öğretmenler Günü Konseri 20.00",
-     "AKM: İDSO Öğretmenler Günü Konseri 20.00. Tersane İstanbul Winter Town: Melis Karaduman 19.00 (ücretsiz). Nardis Jazz Club: Duygu Soylu Quintet 21.30. Fiba Salon İKSV: Ferit Odman Quartet Jam Session 22.00. Blind İstanbul: 2MUCH! 23.59",
-     "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin."
-    ],
-    "user_tags": [
-     {
-      "username": "akmistanbul",
-      "x": 0.5,
-      "y": 0.5
-     },
-     {
-      "username": "tersaneistanbul",
-      "x": 0.3,
-      "y": 0.4
-     }
-    ],
-    "post_after": "16:00",
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
-   }
-  },
-  {
-   "date": "2026-12-02",
-   "created_at": "2026-12-02T08:30:00+03:00",
-   "status": "published",
-   "videos": [
-    {
-     "file": "beyoglu/v/2026-12-02-beyoglu-elektrik.mp4",
-     "title": "Beyoğlu'nda 3 mahallede 8 saat elektrik kesintisi (2 Aralık)",
-     "caption": "⚡ Beyoğlu elektrik kesintisi 2 Aralık: 3 mahallede 8 saat\nBEDAŞ'ın planlı kesinti listesine göre Yahya Kahya, Bostan ve Bülbül mahallelerinde 2 Aralık Çarşamba 09.00-17.00 arasında elektrik kesintisi var. Listede Orta Mektep, Pirinççi Kahya, Sipahi Fırını, Kavuncu Hasan ve Vişneci gibi sokaklar bulunuyor.\nTüm sokak listesi profilimizde (kaydırmalı liste).\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete) · 2 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #kasımpaşa",
-     "voice": "emre",
-     "sim": true,
-     "story_done": null,
-     "reel_done": true,
-     "posted_at": "2026-12-02T08:11:00+03:00",
-     "reel_media_id": "18198061621405397",
-     "note": "create_story 60 sn zaman aşımı; sonucu bilinmiyor, tekrar gönderilmedi"
     },
     {
-     "file": "beyoglu/v/2026-12-02-akm-lang-lang.mp4",
-     "title": "Lang Lang 2 Aralık akşamı AKM'de",
-     "caption": "🎹 Lang Lang 2 Aralık akşamı Taksim AKM'de\nDünyaca ünlü piyanist Lang Lang, ÇEV Sanat İpek Yolu Konseri'nde 2 Aralık Çarşamba akşamı AKM Türk Telekom Opera Salonu'nda sahnede. Konserde genç müzisyenler Arya Su Gülenç, Bade Daştan ve Damla Ece Karataş da yer alıyor. Konser 90 dakika sürüyor.\nSaat ve bilet bilgisini @akmistanbul duyurusundan teyit edin.\nBu akşam AKM'ye gidecek misiniz?\nKlasik müzik seven birine gönder.\nKaynak: akmistanbul.gov.tr · 2 Aralık 2026\nReklam değildir.\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #taksim",
-     "voice": "aylin",
-     "sim": false,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-02T15:52:00+03:00",
-     "user_tags": [
-      {
-       "username": "akmistanbul"
+      "date": "2026-11-26",
+      "created_at": "2026-11-26T07:48+03:00",
+      "status": "published",
+      "videos": [
+        {
+          "file": "beyoglu/v/2026-11-26-istiklal-mahallesi-elektrik.mp4",
+          "title": "İstiklal Mahallesi'nde 8 saat elektrik kesintisi (26 Kasım)",
+          "caption": "⚡ Beyoğlu elektrik kesintisi 26 Kasım: İstiklal Mahallesi'nde 8 saat\nBEDAŞ'ın planlı kesinti listesine göre İstiklal Mahallesi'nde (Paşalı Hasan) 26 Kasım'da 09.00-17.00 arasında elektrik kesintisi var. Kesinti İstiklal Caddesi'ni değil, İstiklal Mahallesi'ni kapsıyor; listede Beyoğlu'ndan başka bölge yok.\nBu bölgede oturan ya da çalışan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Yeni Şafak, Genç Gazete, Manşet Haber) · 26 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi",
+          "voice": "aylin",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-11-26T07:52:00+03:00",
+          "story_media_id": "17978078859152873",
+          "reel_media_id": "17960628411263816"
+        },
+        {
+          "file": "beyoglu/v/2026-11-26-tersane-ucretsiz-konser.mp4",
+          "title": "Tersane İstanbul'da hafta sonu 2 ücretsiz akustik konser",
+          "caption": "🎶 Tersane İstanbul'da hafta sonu 2 ücretsiz akustik konser\nKasımpaşa'daki Tersane İstanbul'un Winter Town sahnesinde 27 Kasım Cuma 19.00'da Melis Karaduman, 28 Kasım Cumartesi 19.00'da Deniz Sipahi sahne alıyor. Tersane'nin duyurusuna göre konserler ücretsiz; Winter Town 10 Ocak'a kadar açık.\nHangisine gitmeyi düşünüyorsunuz?\nHafta sonu planı yapan birine gönder.\n@tersaneistanbul\nKaynak: tersaneistanbul.com.tr · 26 Kasım 2026\nReklam değildir.\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #kasımpaşa",
+          "voice": "emre",
+          "sim": false,
+          "user_tags": [
+            {
+              "username": "tersaneistanbul"
+            }
+          ],
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-11-26T12:59:00+03:00",
+          "slot": "12:46",
+          "reel_media_id": "17959723620033263",
+          "story_media_id": null,
+          "note": "Hikâye çağrısı zaman aşımına uğradı (sonucu bilinmiyor), çift hikâye riski nedeniyle tekrar gönderilmedi"
+        }
+      ],
+      "carousel": null,
+      "carousel_note": "Beyoğlu'nda kesinti listesinde tek bölge var (İstiklal Mahallesi, Paşalı Hasan); tam bilgi Reels caption'ında, ayrı liste karuseli yapılmadı.",
+      "concert_carousel": {
+        "dir": "beyoglu/c/2026-11-26-konser",
+        "slides": [
+          "beyoglu/c/2026-11-26-konser/01.jpg",
+          "beyoglu/c/2026-11-26-konser/02.jpg",
+          "beyoglu/c/2026-11-26-konser/03.jpg"
+        ],
+        "caption": "🎶 Bu akşam Beyoğlu'nda 2 konser: Berna Çiçeksever Quartet ve Cardinals\nNardis Jazz Club (Galata): Berna Çiçeksever Quartet \"Essence of Funk\", 21.30\nBlind İstanbul: Cardinals\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynaklar: nardisjazz.com, konserlist.com, biletinial.com · 26 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #konser #galata",
+        "alt_texts": [
+          "Bu akşam Beyoğlu'nda 2 konser, 26 Kasım 2026: Nardis Jazz Club'da Berna Çiçeksever Quartet 21.30, Blind İstanbul'da Cardinals",
+          "Nardis Jazz Club (Galata): Berna Çiçeksever Quartet, 21.30. Blind İstanbul: Cardinals",
+          "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin."
+        ],
+        "post_after": "16:00",
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-11-26T17:52:00+03:00",
+        "media_id": "18159255748514898",
+        "story_media_id": "18163388872499821",
+        "note": "16:xx çalışmasında paylaşılmamıştı; 17:xx telafi penceresinde paylaşıldı"
+      },
+      "weekend_carousel": {
+        "dir": "beyoglu/c/2026-11-26-haftasonu",
+        "slides": [
+          "beyoglu/c/2026-11-26-haftasonu/01.jpg",
+          "beyoglu/c/2026-11-26-haftasonu/02.jpg",
+          "beyoglu/c/2026-11-26-haftasonu/03.jpg"
+        ],
+        "caption": "🎭 Beyoğlu'nda bu hafta sonu: Tersane'de ücretsiz akustik konserler, AKM'de Edusa operası\nCuma 27 Kasım: Melis Karaduman, Tersane Winter Town, 19.00 (ücretsiz)\nCumartesi 28 Kasım: Deniz Sipahi, Tersane Winter Town, 19.00 (ücretsiz) · Edusa – Bir Anadolu Hikayesi, AKM Türk Telekom Opera Salonu, 15.00 · Bu Benim Çantam, Bu Benim, Salon Tersane · İpek Dinç Band, Nardis Jazz Club\nPazar 29 Kasım: Frank Bowling: Yaratım ve Yıkım sergisi, Pera Müzesi · Winter Town, Tersane İstanbul\nHafta sonu planı yapan birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynaklar: tersaneistanbul.com.tr, nardisjazz.com, oggusto.com, diken.com.tr · 26 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #kasımpaşa",
+        "alt_texts": [
+          "Beyoğlu'nda bu hafta sonu, 27-29 Kasım 2026: Tersane İstanbul'da 2 ücretsiz akustik konser",
+          "Cuma 27 Kasım: Melis Karaduman, Tersane, 19.00, ücretsiz. Cumartesi 28 Kasım: Deniz Sipahi, Tersane, 19.00, ücretsiz; Edusa operası, AKM, 15.00; Bu Benim Çantam, Salon Tersane; İpek Dinç Band, Nardis Jazz. Pazar 29 Kasım: Frank Bowling sergisi, Pera Müzesi; Winter Town, Tersane",
+          "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin."
+        ],
+        "post_after": "19:00",
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-11-26T19:50:00+03:00",
+        "media_id": "17920841193266024",
+        "story_media_id": "18649747138030582"
       }
-     ],
-     "story_media_id": "18161899366509056",
-     "reel_media_id": "18120632327119595"
+    },
+    {
+      "date": "2026-11-27",
+      "created_at": "2026-11-27T08:10:00+03:00",
+      "status": "scheduled",
+      "videos": [
+        {
+          "file": "beyoglu/v/2026-11-27-kasimpasa-elektrik.mp4",
+          "title": "Kasımpaşa'da 2 mahallede 8 saat elektrik kesintisi (27 Kasım)",
+          "caption": "⚡ Kasımpaşa elektrik kesintisi 27 Kasım: 2 mahallede 8 saat\nBEDAŞ'ın planlı kesinti listesine göre Beyoğlu'nda Camiikebir ve Kadımehmet Efendi mahallelerinde 27 Kasım'da 09.00-17.00 arasında elektrik kesintisi var. Listede Bahriye Hastanesi Yokuşu, Tabakhane Yokuşu ve Paşa Çeşmesi Yokuşu gibi sokaklar bulunuyor.\nTüm sokak listesi profilimizde (kaydırmalı liste).\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete, Manşet Haber) · 27 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #kasımpaşa",
+          "voice": "emre",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-11-27T07:49:00+03:00",
+          "story_media_id": "18189644488424899",
+          "reel_media_id": "17978343291139308"
+        }
+      ],
+      "carousel": {
+        "dir": "beyoglu/c/2026-11-27-elektrik",
+        "slides": [
+          "beyoglu/c/2026-11-27-elektrik/01.jpg",
+          "beyoglu/c/2026-11-27-elektrik/02.jpg",
+          "beyoglu/c/2026-11-27-elektrik/03.jpg"
+        ],
+        "caption": "⚡ Beyoğlu elektrik kesintisi 27 Kasım: Kasımpaşa'da 2 mahalle, sokak sokak liste\nCamiikebir Mahallesi: Kasımpaşa Salhanesi, Mutfak Kapısı, Tabakhane Yokuşu, Turşucu Bayram (09.00-17.00)\nKadımehmet Efendi Mahallesi: Bahriye Hastanesi Yokuşu, Mutfak Kapısı, Paşa Çeşmesi, Paşa Çeşmesi Yokuşu, Serin, Toprak Yokuşu (09.00-17.00)\nSokağınız listede mi?\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete, Manşet Haber) · 27 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #kasımpaşa",
+        "alt_texts": [
+          "Beyoğlu 27 Kasım 2026 elektrik kesintisi: Kasımpaşa'da Camiikebir ve Kadımehmet Efendi mahalleleri, 09.00-17.00",
+          "Beyoğlu 27 Kasım elektrik kesintisi: Camiikebir Mahallesi (Kasımpaşa Salhanesi, Mutfak Kapısı, Tabakhane Yokuşu, Turşucu Bayram) ve Kadımehmet Efendi Mahallesi (Bahriye Hastanesi Yokuşu, Mutfak Kapısı, Paşa Çeşmesi, Paşa Çeşmesi Yokuşu, Serin, Toprak Yokuşu), 09.00-17.00",
+          "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186."
+        ],
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-11-27T08:22:00+03:00",
+        "media_id": "18160179640516928",
+        "story_media_id": "18130978729856767"
+      },
+      "weekend_carousel": null,
+      "concert_carousel": {
+        "dir": "beyoglu/c/2026-11-27-konser",
+        "slides": [
+          "beyoglu/c/2026-11-27-konser/01.jpg",
+          "beyoglu/c/2026-11-27-konser/02.jpg",
+          "beyoglu/c/2026-11-27-konser/03.jpg"
+        ],
+        "caption": "🎶 Bu akşam Beyoğlu'nda 5 konser: İDSO, Melis Karaduman, Duygu Soylu Quintet\nAKM Türk Telekom Opera Salonu: İDSO Öğretmenler Günü Konseri, 20.00\nTersane İstanbul Winter Town: Melis Karaduman, 19.00 (ücretsiz)\nNardis Jazz Club (Galata): Duygu Soylu Quintet, 21.30\nFiba Salon İKSV (Şişhane): Ferit Odman Quartet Jam Session, 22.00\nBlind İstanbul: 2MUCH!, 23.59\nHangisine gidiyorsunuz?\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynaklar: Haber Gazetesi, nardisjazz.com, tersaneistanbul.com.tr · 27 Kasım 2026\n#beyoğlu #beyogluradar #istanbul #konser #galata",
+        "alt_texts": [
+          "Bu akşam Beyoğlu'nda 5 konser, 27 Kasım 2026: AKM'de İDSO Öğretmenler Günü Konseri 20.00",
+          "AKM: İDSO Öğretmenler Günü Konseri 20.00. Tersane İstanbul Winter Town: Melis Karaduman 19.00 (ücretsiz). Nardis Jazz Club: Duygu Soylu Quintet 21.30. Fiba Salon İKSV: Ferit Odman Quartet Jam Session 22.00. Blind İstanbul: 2MUCH! 23.59",
+          "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin."
+        ],
+        "user_tags": [
+          {
+            "username": "akmistanbul",
+            "x": 0.5,
+            "y": 0.5
+          },
+          {
+            "username": "tersaneistanbul",
+            "x": 0.3,
+            "y": 0.4
+          }
+        ],
+        "post_after": "16:00",
+        "story_done": false,
+        "post_done": false,
+        "posted_at": null,
+        "media_id": null
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "created_at": "2026-12-02T08:30:00+03:00",
+      "status": "published",
+      "videos": [
+        {
+          "file": "beyoglu/v/2026-12-02-beyoglu-elektrik.mp4",
+          "title": "Beyoğlu'nda 3 mahallede 8 saat elektrik kesintisi (2 Aralık)",
+          "caption": "⚡ Beyoğlu elektrik kesintisi 2 Aralık: 3 mahallede 8 saat\nBEDAŞ'ın planlı kesinti listesine göre Yahya Kahya, Bostan ve Bülbül mahallelerinde 2 Aralık Çarşamba 09.00-17.00 arasında elektrik kesintisi var. Listede Orta Mektep, Pirinççi Kahya, Sipahi Fırını, Kavuncu Hasan ve Vişneci gibi sokaklar bulunuyor.\nTüm sokak listesi profilimizde (kaydırmalı liste).\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete) · 2 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #kasımpaşa",
+          "voice": "emre",
+          "sim": true,
+          "story_done": null,
+          "reel_done": true,
+          "posted_at": "2026-12-02T08:11:00+03:00",
+          "reel_media_id": "18198061621405397",
+          "note": "create_story 60 sn zaman aşımı; sonucu bilinmiyor, tekrar gönderilmedi"
+        },
+        {
+          "file": "beyoglu/v/2026-12-02-akm-lang-lang.mp4",
+          "title": "Lang Lang 2 Aralık akşamı AKM'de",
+          "caption": "🎹 Lang Lang 2 Aralık akşamı Taksim AKM'de\nDünyaca ünlü piyanist Lang Lang, ÇEV Sanat İpek Yolu Konseri'nde 2 Aralık Çarşamba akşamı AKM Türk Telekom Opera Salonu'nda sahnede. Konserde genç müzisyenler Arya Su Gülenç, Bade Daştan ve Damla Ece Karataş da yer alıyor. Konser 90 dakika sürüyor.\nSaat ve bilet bilgisini @akmistanbul duyurusundan teyit edin.\nBu akşam AKM'ye gidecek misiniz?\nKlasik müzik seven birine gönder.\nKaynak: akmistanbul.gov.tr · 2 Aralık 2026\nReklam değildir.\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #taksim",
+          "voice": "aylin",
+          "sim": false,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-02T15:52:00+03:00",
+          "user_tags": [
+            {
+              "username": "akmistanbul"
+            }
+          ],
+          "story_media_id": "18161899366509056",
+          "reel_media_id": "18120632327119595"
+        }
+      ],
+      "carousel": {
+        "dir": "beyoglu/c/2026-12-02-elektrik",
+        "slides": [
+          "beyoglu/c/2026-12-02-elektrik/01.jpg",
+          "beyoglu/c/2026-12-02-elektrik/02.jpg",
+          "beyoglu/c/2026-12-02-elektrik/03.jpg"
+        ],
+        "caption": "⚡ Beyoğlu elektrik kesintisi 2 Aralık: 3 mahalle, sokak sokak liste\nYahya Kahya Mahallesi: Işık, Orta Mektep, Pirinççi Kahya, Piyade Çıkmazı, Sipahi Fırını (09.00-17.00)\nBülbül Mahallesi: Kavuncu Hasan, Turan, Vişneci (09.00-17.00)\nBostan Mahallesi: Yaya Köprüsü (09.00-17.00)\nSokağınız listede mi?\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete) · 2 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #kasımpaşa",
+        "alt_texts": [
+          "Beyoğlu 2 Aralık 2026 elektrik kesintisi: Yahya Kahya, Bostan ve Bülbül mahalleleri, 09.00-17.00",
+          "Beyoğlu 2 Aralık elektrik kesintisi: Yahya Kahya Mahallesi (Işık, Orta Mektep, Pirinççi Kahya, Piyade Çıkmazı, Sipahi Fırını), Bülbül Mahallesi (Kavuncu Hasan, Turan, Vişneci), Bostan Mahallesi (Yaya Köprüsü), 09.00-17.00",
+          "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186."
+        ],
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-02T08:43:00+03:00",
+        "media_id": "18111056798298685",
+        "story_media_id": "18136405012705487"
+      },
+      "weekend_carousel": null,
+      "concert_carousel": {
+        "dir": "beyoglu/c/2026-12-02-konser",
+        "slides": [
+          "beyoglu/c/2026-12-02-konser/01.jpg",
+          "beyoglu/c/2026-12-02-konser/02.jpg",
+          "beyoglu/c/2026-12-02-konser/03.jpg"
+        ],
+        "caption": "🎶 Bu akşam Beyoğlu'nda 2 konser: Lang Lang ve Önder Focan Trio\nAKM Türk Telekom Opera Salonu (Taksim): Lang Lang & Genç Müzisyenler\nNardis Jazz Club (Galata): Önder Focan Trio, 21.30\nHangisine gidiyorsunuz?\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynaklar: akmistanbul.gov.tr, nardisjazz.com · 2 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #konser #galata",
+        "alt_texts": [
+          "Bu akşam Beyoğlu'nda 2 konser, 2 Aralık 2026: AKM'de Lang Lang & Genç Müzisyenler",
+          "AKM Türk Telekom Opera Salonu: Lang Lang & Genç Müzisyenler. Nardis Jazz Club: Önder Focan Trio 21.30",
+          "Gönder, kaydet, takip et. Saat ve bileti mekandan teyit edin."
+        ],
+        "user_tags": [
+          {
+            "username": "akmistanbul",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "post_after": "16:00",
+        "story_done": false,
+        "post_done": false,
+        "posted_at": null,
+        "media_id": null,
+        "posting_lock": "2026-12-02T16:50:00+03:00 sondakika 16:46"
+      }
     }
-   ],
-   "carousel": {
-    "dir": "beyoglu/c/2026-12-02-elektrik",
-    "slides": [
-     "beyoglu/c/2026-12-02-elektrik/01.jpg",
-     "beyoglu/c/2026-12-02-elektrik/02.jpg",
-     "beyoglu/c/2026-12-02-elektrik/03.jpg"
-    ],
-    "caption": "⚡ Beyoğlu elektrik kesintisi 2 Aralık: 3 mahalle, sokak sokak liste\nYahya Kahya Mahallesi: Işık, Orta Mektep, Pirinççi Kahya, Piyade Çıkmazı, Sipahi Fırını (09.00-17.00)\nBülbül Mahallesi: Kavuncu Hasan, Turan, Vişneci (09.00-17.00)\nBostan Mahallesi: Yaya Köprüsü (09.00-17.00)\nSokağınız listede mi?\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ planlı kesinti listesi (Genç Gazete) · 2 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #kasımpaşa",
-    "alt_texts": [
-     "Beyoğlu 2 Aralık 2026 elektrik kesintisi: Yahya Kahya, Bostan ve Bülbül mahalleleri, 09.00-17.00",
-     "Beyoğlu 2 Aralık elektrik kesintisi: Yahya Kahya Mahallesi (Işık, Orta Mektep, Pirinççi Kahya, Piyade Çıkmazı, Sipahi Fırını), Bülbül Mahallesi (Kavuncu Hasan, Turan, Vişneci), Bostan Mahallesi (Yaya Köprüsü), 09.00-17.00",
-     "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186."
-    ],
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-12-02T08:43:00+03:00",
-    "media_id": "18111056798298685",
-    "story_media_id": "18136405012705487"
-   },
-   "weekend_carousel": null,
-   "concert_carousel": {
-    "dir": "beyoglu/c/2026-12-02-konser",
-    "slides": [
-     "beyoglu/c/2026-12-02-konser/01.jpg",
-     "beyoglu/c/2026-12-02-konser/02.jpg",
-     "beyoglu/c/2026-12-02-konser/03.jpg"
-    ],
-    "caption": "🎶 Bu akşam Beyoğlu'nda 2 konser: Lang Lang ve Önder Focan Trio\nAKM Türk Telekom Opera Salonu (Taksim): Lang Lang & Genç Müzisyenler\nNardis Jazz Club (Galata): Önder Focan Trio, 21.30\nHangisine gidiyorsunuz?\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynaklar: akmistanbul.gov.tr, nardisjazz.com · 2 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #konser #galata",
-    "alt_texts": [
-     "Bu akşam Beyoğlu'nda 2 konser, 2 Aralık 2026: AKM'de Lang Lang & Genç Müzisyenler",
-     "AKM Türk Telekom Opera Salonu: Lang Lang & Genç Müzisyenler. Nardis Jazz Club: Önder Focan Trio 21.30",
-     "Gönder, kaydet, takip et. Saat ve bileti mekandan teyit edin."
-    ],
-    "user_tags": [
-     {
-      "username": "akmistanbul",
-      "x": 0.5,
-      "y": 0.5
-     }
-    ],
-    "post_after": "16:00",
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
-   }
-  }
- ]
+  ]
 }
