@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 27.11 07:35: okunamadı (PROVENANCE_REQUIRED) → sondakika.com/kocaeli, haberler.com/kocaeli.
 - 27.11 08:15 (sabah): okunabildi → ozgunkocaeli.com.tr (kesinti haberi), pozitifkocaeli.com, yerel-haberler.haberturk.com/kocaeli-haberleri (liste + haber). Okunamadı (client_error) → kocaelikentgazetesi.com, cagdaskocaeli.com.tr, kocaeligazetesi.com.tr, kocaelitv.com.tr, ozgurkocaeli.com.tr, bugunkocaeli.com.tr, seskocaeli.com; ana sayfadan türetilen URL'ler PROVENANCE_REQUIRED.
 - 27.11 08:35: okunabildi → sondakika.com/kocaeli-izmit (08:33), haberler.com/kocaeli (08:07). Maç listesi YOK (JS) → fanatik.com.tr/bugun-hangi-mac-var, ntvspor.net fikstür; maç programı için fotomac/ajansspor haber sayfalarını kullan.
 - 27.11.2026 09:35: okunabildi → sondakika.com/kocaeli-kaza (09:33), fotomac maç programı, aa.com.tr. Okunamadı (client_error) → kocaelitv.com.tr, trtspor.com.tr.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 02.12.2026 17:35: okunabildi → haberler.com haber sayfası, sondakika.com/guncel (AA), sozcu.com.tr. Okunamadı (client_error) → demokratkocaeli.com, cagdaskocaeli.com.tr, noktagazetesi.com.tr.
 - 02.12.2026 18:35: okunabildi → haberler.com haber sayfaları (okul tatili, 17:08/17:58).
 - 02.12.2026 19:35: okunabildi → haberler.com haber sayfası (okul tatili 17:08). Bayat → haberler.com/kocaeli (27.10 önbellek). Okunamadı (PROVENANCE_REQUIRED) → yerel-haberler.haberturk.com/kocaeli-haberleri.
+- 02.12.2026 20:35: okunabildi → haberler.com haber sayfaları (okul tatili 17:08/17:58) ve haberler.com/kocaeli (güncel, 20:01).
