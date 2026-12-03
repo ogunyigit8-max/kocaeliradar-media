@@ -42,3 +42,13 @@ Büyüme analizi görevi her gece buraya tarihli kısa kayıt ekler (metrikler, 
 - 3b: Instagram Ekim 2026'da 90 dakikaya kadar yatay uzun video testini başlattı (https://www.thenationalnews.com/future/technology/2026/10/26/instagram-video-length-adam-mosseri/); haber formatımız için uygulanmaz. Windsor yazma işlemleri bu gece yeniden listelenmedi. Rakip sayfalar bu gece ölçülmedi.
 - Açıklayıcı video kontrolü: videolar karelerden incelenmedi (yalnızca caption); fırtına ve kesinti caption'larında "ne yapmalı" bilgisi (BEDAŞ 186, vapur kontrolü) var.
 - Kod değişikliği yok. Bildirim: kopya Reels kilidi önerisi.
+
+## 03.12.2026 gece
+- Hesap: 135 takipçi (02.12 sonu 128 → 02.12 kesin +19). 02.12 kesinleşen: erişim 7.572 (takip etmeyen 7.545, %99,6), görüntülenme 9.635, 45 paylaşım, 11 kayıt, 105 etkileşen. 03.12 gün içi (önbellek): erişim 605, görüntülenme 919, 17 paylaşım. Kocaeli 03.12: 1.240 takipçi, kesinti Reels'i 16.558 erişim.
+- 03.12 medya: Kasımpaşa 3-0 Bitlis sonuç Reels 350 erişim, atlama %49,6, 6,3 sn, 17 paylaşım (spor sonucu yine iyi tutma); hafta sonu karuseli 6 erişim. Sabah görevi haber bulamadı (BEDAŞ listesinde Beyoğlu yok), video yok; saatlik görev yeni A/B olayı bulmadı.
+- 02.12 fırtına Reels'leri güncel: 2.954 / 1.953 / 1.900 / 1.430 (toplam ~8.240; en çok paylaşım 25, kayıt 7). Lang Lang 118 (atlama %85). Elektrik Reels 138.
+- Bulgu: sarı kod 3 Aralık akşamına kadar sürdüğü hâlde 03.12'de fırtına gelişme videosu yapılmadı; hava haberi hesabın en güçlü yerel formatı. growth.md'ye "süren hava olayında ertesi sabah gelişme videosu" gözlemi eklendi.
+- Yorumlar (7 gün): 1 (Arnavutköy kar sorusu, Beyoğlu dışı). Soru/şikâyet/itiraz yok. Hikâye verisi çekilmedi.
+- 3b: 20.11-03.12 arası doğrulanmış yeni algoritma değişikliği yok (https://keywordseverywhere.com/news/instagram-algorithm-updates/ son güncelleme 27.11); "Your Algorithm" konu kontrolü Reels'te yaygınlaşıyor (https://about.instagram.com/blog/announcements/reels-algorithm-control) → caption'da Beyoğlu/Taksim/hava gibi konu kelimelerini düz yazma kuralı korunur. Rakipler ölçülmedi.
+- Açıklayıcı video kontrolü: son 24 saatte 1 spor videosu; kare incelemesi yapılmadı.
+- Kod değişikliği yok. Bildirim: haber olmayan günler için günlük "Beyoğlu'nda bugün" hava+ulaşım Reels'i önerisi (görev akışı değişikliği, uygulanmadı).
