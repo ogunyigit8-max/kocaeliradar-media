@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 02.12.2026 13:35: okunabildi → haberturk.com, sondakika.com/kocaeli-izmit (en yeni 24.11, bayat), haberler.com. Okunamadı (client_error) → kocaeligazetesi.com.tr, ozgurkocaeli.com.tr, kocaelihalkgazetesi.com, kocaelitv.com.tr, noktagazetesi.com.tr, collector.com.tr.
 - 02.12.2026 14:35: okunabildi → sondakika.com haber sayfası, iscihaber.net, haberler.com/kocaeli (güncel). sondakika.com/kocaeli-izmit listesi bayat (26.10).
 - 02.12.2026 15:35: okunabildi → sondakika.com/guncel haber sayfası (DHA, T2 Tüneli TIR yangını).
 - 02.12.2026 16:35: okunabildi → sondakika.com/guncel haber sayfası (AA). Okunamadı → cagdaskocaeli.com.tr (client_error), haberler.com/kocaeli ve sondakika.com/kocaeli (PROVENANCE_REQUIRED).
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 03.12 08:20 (sabah): okunabildi → turkiyegazetesi.com.tr, sabirgazetesi.com (SEDAŞ listesi), gzt.com, kocaelimeydan.com, gebzehaber.net, golcukpostasi.com, beloud.com (Kocaeli Gazetesi özeti), timeturk.com, mavikocaeli.com.tr. Okunamadı (client_error) → kocaelitv, kocaeligazetesi, cagdaskocaeli, seskocaeli, kocaelidenge, kocaelibarisgazetesi, bugunkocaeli, demokratkocaeli, hedefgazetesi, karamursel.tv; PROVENANCE → ozgunkocaeli, kocaelikentgazetesi, yerel-haberler.haberturk.
 - 03.12 13:35: okunabildi → ozgunkocaeli.com.tr haber sayfası (Seka Tüneli kazası 13:02). Bayat → haberler.com/kocaeli (27.10 önbellek), sondakika.com/kocaeli-izmit (en yeni 24.11).
 - 03.12 17:35: okunabildi → haberler.com haber sayfası (4 Aralık okul tatili yok, 17:20). Okunamadı (client_error) → kocaelidenge.com.
+- 03.12 22:35: okunabildi → ozgunkocaeli.com.tr (son dakika listesi 18:22, okul tatili sayfası), haberler.com/kocaeli (güncel, 19:02).
