@@ -98,4 +98,4 @@ Yeni bölüm yazmadan önce bu dosyanın tamamı okunur. Tutarlılık şart: isi
 - Soru: Motora binecek misin, kaçacak mısın? BİN / KAÇ.
 - Reels: https://www.instagram.com/reel/Dgc7zBATZP8/ (hikaye de paylaşıldı). Tahmin ustası: yok (8. bölüme tahmin gelmedi).
 - Açık sırlar: paket neden kalp gibi atıyor, altıncı çentik döngünün yeniden başladığı anlamına mı geliyor, yaşlı Emre paketi neden istiyor, öteki Emre nereye kayboldu.
-- Sonuç: (bekleniyor)
+- Sonuç: BİN kazandı (BİN 2, KAÇ 0; 3.12 17:00 itibarıyla, kişi başı tek oy). Emre yaşlı Emre'nin motoruna bindi.
