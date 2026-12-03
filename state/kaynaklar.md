@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 27.11 11:35: okunabildi → sondakika.com/kocaeli (11:34), kocaelimeydan.com. Okunamadı (client_error) → bugunkocaeli.com.tr, gundemkocaeli.com.tr.
 - 27.11 12:35: okunabildi → sondakika.com/kocaeli-izmit (footer 12:35, en yeni 23.11), haberler.com/kocaeli (en yeni '10 saat önce').
 - 02.12.2026 08:35: okunabildi → haberler.com, sondakika.com, haberturk.com, kocaelikentgazetesi.com, sporx.com/tvdebugun. Okunamadı (client_error) → cagdaskocaeli.com.tr, kocaeligazetesi.com.tr, kocaelitv.com.tr, noktagazetesi.com.tr; fanatik maç listesi JS.
 - 02.12.2026 13:35: okunabildi → haberturk.com, sondakika.com/kocaeli-izmit (en yeni 24.11, bayat), haberler.com. Okunamadı (client_error) → kocaeligazetesi.com.tr, ozgurkocaeli.com.tr, kocaelihalkgazetesi.com, kocaelitv.com.tr, noktagazetesi.com.tr, collector.com.tr.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 02.12 22:35: okunabildi → gzt.com, yenisafak.com (okul tatili haberleri); okunamadı (client_error) → sanayigazetesi.com.tr.
 - 03.12 00:35: okunabildi → 12punto.com.tr (okul tatili 23:09), haberler.com haber sayfası. Okunamadı → kocaeli.gov.tr (ROBOTS_UNREACHABLE), seskocaeli.com, bugunkocaeli.com.tr (client_error).
 - 03.12 03:35: okunamadı (client_error) → enkocaeli.com haber sayfası.
+- 03.12 08:20 (sabah): okunabildi → turkiyegazetesi.com.tr, sabirgazetesi.com (SEDAŞ listesi), gzt.com, kocaelimeydan.com, gebzehaber.net, golcukpostasi.com, beloud.com (Kocaeli Gazetesi özeti), timeturk.com, mavikocaeli.com.tr. Okunamadı (client_error) → kocaelitv, kocaeligazetesi, cagdaskocaeli, seskocaeli, kocaelidenge, kocaelibarisgazetesi, bugunkocaeli, demokratkocaeli, hedefgazetesi, karamursel.tv; PROVENANCE → ozgunkocaeli, kocaelikentgazetesi, yerel-haberler.haberturk.
