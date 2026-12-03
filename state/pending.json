@@ -493,7 +493,7 @@
     {
       "date": "2026-12-03",
       "created_at": "2026-12-03T08:25:00+03:00",
-      "status": "scheduled",
+      "status": "published",
       "videos": [
         {
           "file": "v/2026-12-03-kesinti.mp4",
@@ -537,9 +537,11 @@
           "caption": "💧 Gebze, Darıca ve Çayırova'ya 22 km altyapı: hangi mahalleler?\nİSU, üç ilçede 12.140 m içme suyu, 6.176 m kanalizasyon, 3.590 m yağmur suyu hattı ve 340 m trapez kanal çalışması yürütüyor.\nGebze: Arapçeşme, Muallimköy, Mevlana, Beylikbağı. Darıca: Fevzi Çakmak, Osman Gazi, Kazım Karabekir. Çayırova: Özgürlük, Şekerpınar.\n\nMahallenizde çalışma ekiplerini gördünüz mü?\nKaynak: Kocaeli Büyükşehir Belediyesi İSU (Gebze Haber)\n\n#kocaeli #kocaeliradar #kocaelibüyükşehir #kocaelihaber #gebze",
           "voice": "emre",
           "sim": false,
-          "story_done": false,
-          "reel_done": false,
-          "posted_at": null
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-03T18:34:38+03:00",
+          "story_media_id": "18143609800714775",
+          "reel_media_id": "18084566027391294"
         }
       ],
       "carousel": {
