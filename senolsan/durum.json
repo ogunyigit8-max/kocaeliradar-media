@@ -2,7 +2,7 @@
   "instagram_hesap_id": "17841458144556548",
   "instagram_kullanici": "senolsannesecerdin",
   "dizi": "Paket",
-  "son_bolum": 9,
+  "son_bolum": 10,
   "bolumler": [
     {
       "no": 1,
@@ -145,6 +145,19 @@
         "a": 2,
         "b": 0
       }
+    },
+    {
+      "no": 10,
+      "klasor": "bolumler/b10",
+      "media_id": "18082316945742911",
+      "permalink": "https://www.instagram.com/reel/Dgfgiq3h8Go/",
+      "oylama_yorum_id": "18120146603326013",
+      "hikaye_id": "18401718799160758",
+      "paylasim_zamani": "2026-12-03T19:00:00+03:00",
+      "secenek_a": "VER",
+      "secenek_b": "AÇ",
+      "sonuc": null,
+      "oylar": null
     }
   ],
   "cevaplanan_yorumlar": [

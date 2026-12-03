@@ -99,3 +99,13 @@ Yeni bölüm yazmadan önce bu dosyanın tamamı okunur. Tutarlılık şart: isi
 - Reels: https://www.instagram.com/reel/Dgc7zBATZP8/ (hikaye de paylaşıldı). Tahmin ustası: yok (8. bölüme tahmin gelmedi).
 - Açık sırlar: paket neden kalp gibi atıyor, altıncı çentik döngünün yeniden başladığı anlamına mı geliyor, yaşlı Emre paketi neden istiyor, öteki Emre nereye kayboldu.
 - Sonuç: BİN kazandı (BİN 2, KAÇ 0; 3.12 17:00 itibarıyla, kişi başı tek oy). Emre yaşlı Emre'nin motoruna bindi.
+
+## Bölüm 10 (3.12.2026 19:00)
+- Emre yaşlı Emre'nin motoruna bindi; yaşlı Emre gazı açtı, şehir arkalarında karardı. Çantadaki paket her virajda daha hızlı atıyor.
+- Yaşlı Emre: "Gün doğmadan eve varmalıyız." Aynada bir far: öteki Emre (çatlak kasklı) ikinci bir motorla peşlerinde.
+- Motor Emre'nin kendi sokağında durdu; evinin (ikinci kat) ışığı yanıyor.
+- Ters köşe: yaşlı Emre "Paketi ver." diye elini uzattı; pencerede el sallayan kişi bu akşam işe çıkmadan önceki Emre.
+- Soru: Paketi yaşlı sene verecek misin, açacak mısın? VER / AÇ.
+- Reels: https://www.instagram.com/reel/Dgfgiq3h8Go/ (hikaye de paylaşıldı). Tahmin ustası: yok (9. bölüme tahmin gelmedi).
+- Açık sırlar: gün doğarsa ne olur (yedinci tekrar mı), penceredeki "bu akşamki Emre" ile karşılaşırsa ne olur, yaşlı Emre paketi neden istiyor, paketin içinde ne var, öteki Emre neden peşlerinde.
+- Sonuç: (bekleniyor)
