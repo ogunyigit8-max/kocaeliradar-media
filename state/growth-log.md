@@ -256,3 +256,21 @@
 - Algoritma: 20.11 sonrası doğrulanmış sıralama değişikliği yok (keywordseverywhere son güncelleme 27.11, kontrol 01.12: "No confirmed ranking change"). Buffer (2,1 mn gönderi): haftada 3–5 gönderi 1–2'ye göre takipçi büyümesini ~2 kat; gönderisiz haftalar hesabın ortalamasının altında.
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://buffer.com/resources/how-often-to-post-on-instagram/
 **Bildirilen (tekrar bildirme):** 5 günlük üretim kesintisi + 02.12 sabah görevinin kullanım limitiyle düşmesi; öneri: Kocaeli sabah görevini Beyoğlu görevlerinden önceye almak ve Beyoğlu saatlik taramasını seyreltmek (kota önceliği Kocaeli'ye).
+
+## 2026-12-03 (Per, ~23:30 TSİ) — günlük analiz
+**Hesap (Windsor.ai):** 1.240 takipçi (02.12 gece 1.122 → +118). 02.12 +50, günlük erişim 7.269 (takip etmeyen %94), 109 paylaşım. 03.12 erişim 14.419, 318 paylaşım, 320 etkileşen hesap. Üretim dönünce büyüme 2 günde geri geldi.
+| Saat (TSİ) | İçerik | Erişim | Atlama | Ort. izl. | Payl.+Kayıt/Erişim |
+|---|---|---|---|---|---|
+| 02.12 14:39 | SON DAKİKA Gebze D-100 tır kazası (güncel) | 2.878 | %49,1 | 8,8 | %0,8 |
+| 03.12 08:08 | Kesinti Reels 6 ilçe, en uzun Gebze Tatlıkuyu 8 saat | 16.558 | %45,5 | 10,4 | %2,5 (379 payl.) |
+| 03.12 08:40 | Kesinti karuseli | 362 | – | – | %4,1 (15 payl., 0 takip, 2 profil) |
+| 03.12 12:34 | İzmit otoyolda ters yön alkollü çekici | 438 | %53,6 | 6,2 | %0 |
+| 03.12 15:34 | Pazartesi karla karışık yağmur, 478 araç | 515 | %46,6 | 7,8 | %0,8 |
+| 03.12 18:34 | Gebze-Darıca-Çayırova 22 km altyapı, mahalleler | 1.856 | %49,4 | 7,0 | %0,4 |
+- Bulgular: "N ilçede, en uzun X 8 saat" kalıbı 6 gün aradan sonra yine viral → yorulma art arda günlük tekrardan; growth.md kuralı netleştirildi. Karusel toplamı 9 adet: 0 takip (hizmet içeriği). Mahalle adı listeli hizmet haberi (İSU altyapı) iyi; ters yön haberi 0 paylaşım.
+- Yorumlar (7 gün, 4 adet): kaza haberine üzüntü/teşekkür; kesintide "Beylikbağı yok" (mahalle kontrolü) — soru/şikâyet/doğruluk itirazı yok.
+- Hikâye/kitle verisi çekilmedi (Pazar değil).
+- Kod değişikliği yok (ses/görüntü kaynaklı kalite sinyali yok; atlama %45–54 aralığında normal).
+- Algoritma: 20.11–03.12 arası doğrulanmış sıralama değişikliği yok; tek yenilik 27.11 Instagram for TV (Hindistan, ilgi alanı "kanalları") — bizi etkilemiyor.
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ (son güncelleme 27.11) · https://metricool.com/instagram-news/ (değiştirilme 01.12)
+**Bildirilen:** yok (sessiz gün).

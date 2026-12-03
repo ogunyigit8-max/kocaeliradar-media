@@ -1,14 +1,14 @@
 # Kocaeli Radar — Büyüme Kuralları (güncel)
-Son güncelleme: 2026-12-02 (Çarşamba) gece. Diğer görevler bu dosyayı okuyup uygular.
+Son güncelleme: 2026-12-03 (Perşembe) gece. Diğer görevler bu dosyayı okuyup uygular.
 Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KAYNAK] 3. taraf veri · [ÖNERİ] test edilecek.
 
 ## Durum ve hedef
-- 02.12 gece: 1.122 takipçi (26.11 gece 1.109 → 6 günde yalnız +13). Yeni takipçi 26.11 +6 · 27.11 +3 · 28–29.11 +2 · 30.11–01.12 0. [VERİ]
-- NEDEN: ÜRETİM DURDU. 27.11 12:34'ten 02.12 14:39'a kadar (~5 gün) hiç Kocaeli Reels'i yok (görevler kullanım limitine takıldı; 02.12 sabah görevi de USAGE_LIMIT ile düştü). Paylaşımsız günlerde günlük erişim 119–259, takip etmeyen payı %50–75'e indi (aktif günlerde %90+). Paylaşım olmayınca büyüme SIFIR. [VERİ]
-- Tek paylaşımla toparlanma: 02.12 Gebze D-100 tır kazası (son dakika) 2.033 erişim, 11 paylaşım, atlama %49,7, 8,3 sn → hesap öneriden düşmemiş; dağıtım için düzenli üretim yeterli. [VERİ]
-- Seyir: 15.11 ~107 → 18.11 511 → 22.11 846 → 25.11 1.052 → 26.11 1.109 → 02.12 1.122. Viral gün (20 bin+ erişim) +150–270; normal aktif gün +30–80; paylaşımsız gün ~0. [VERİ]
+- 03.12 gece: 1.240 takipçi (02.12 gece 1.122 → +118 / ~1 gün). 02.12 +50 (günlük erişim 7,3 bin, takip etmeyen %94); 03.12 erişim 14,4 bin, 318 paylaşım. [VERİ]
+- 27.11–01.12 üretim durdu (kullanım limiti) → erişim 119–259/gün, büyüme 0. Üretim dönünce 2 günde toparlandı: hesap öneriden düşmemişti; ANA KALDIRAÇ DÜZENLİ ÜRETİM. [VERİ]
+- 03.12 08:08 kesinti Reels'i (6 ilçe, "en uzun Gebze Tatlıkuyu 8 saat") 16,6 bin erişim, 379 paylaşım + 34 kayıt (%2,5), atlama %45,5, 10,4 sn → serinin 2. en iyisi. Aynı gün diğer Reels 438–1.856. [VERİ]
+- Seyir: 15.11 ~107 → 18.11 511 → 22.11 846 → 25.11 1.052 → 26.11 1.109 → 02.12 1.122 → 03.12 1.240. Viral gün (20 bin+ erişim) +150–270; normal aktif gün +30–80; paylaşımsız gün ~0. [VERİ]
 - Düzenli paylaşım ana kaldıraç: 2,1 mn gönderi analizinde haftada 3–5 gönderi 1–2'ye göre takipçi büyüme hızını ~2 kat, 10+ ~5 kat; gönderisiz haftalar hesabın kendi ortalamasının altında büyüyor (korelasyon). [KAYNAK: Buffer 2025]
-- Projeksiyon (TAHMİN, 02.12): üretim günde 3–4 Reels'e dönerse ~+30–60/gün → 2.000 ≈ 18.12–05.01; Aralık sonu ~2–2,5 bin (viral günle ~3 bin). Üretim aksamaya devam ederse 1.200–1.400'de kalır. 06.12'de yeniden hesapla. [VERİ+TAHMİN]
+- Projeksiyon (TAHMİN, 03.12): günde 3–4 Reels sürerse ~+30–60/gün, haftada 1 viral kesinti günü +100–150 → 2.000 ≈ 15–25.12; Aralık sonu ~2–2,5 bin. Üretim yine aksarsa 1.300–1.400. 06.12'de yeniden hesapla. [VERİ+TAHMİN]
 - En iyi video: 21.11 08:01 kesinti Reels'i 28,7 bin erişim, 459 paylaşım. Hedefler: ilk 3 sn atlama < %40, ort. izlenme ≥ 10 sn, paylaşım+kayıt/erişim ≥ %1. [VERİ]
 
 ## Kitle (Instagram Insights, 22.11, 664 takipçi kırılımı) [VERİ]
@@ -17,19 +17,16 @@ Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KA
 - Sonuç: yetişkin, işe gidip gelen, aile/çocuk sahibi kitle → ulaşım, kesinti, servis/okul, fatura/fiyat, güvenlik. Gebze–Darıca–Çayırova haberine öncelik; başlıkta ilçe adı.
 - Ses [VERİ, 18 Reels, 17–22.11, konu karışık]: Aylin (10) ort. atlama %50,9 / izlenme 7,8 sn / medyan erişim 2,0 bin; Emre (8) %48,4 / 8,8 sn / 2,1 bin → Emre tutarlı biçimde hafif önde (Aylin'e daha çok 'bugün' hava düştü). Karar kullanıcıda; o zamana kadar dağılım sürsün.
 - Hikâye: 22.11 erişim 33–80, paylaşım 0 (21.11 19–452 (en iyi 2 hikâye 404/452 — viral gün takipçi artışıyla), paylaşım hep 0) → büyüme kanalı değil, takipçiye hatırlatma. [VERİ]
-- Yorumlar: kesinti videolarında "Derince'de kesilecek mi?", "kesilmedi?" soruları → kişiye özel bilgi talebi (karusel bunu çözer). Kaza/uyarı haberlerinde doğruluk itirazları ("1 ölü var", "yalan sıkmayın") → rakamı "ilk bilgilere göre" ve saatle ver, gelişince güncelle.
 
 ## Karusel + kesinti Reels (HİBRİT — 20.11 kullanıcı onayı, veriye göre)
-- 26–27.11 [VERİ]: kesinti Reels 356 / 292 erişim (atlama %58 / %65), karuseller 175 / 233 (27.11: 3 paylaşım, takip yok). Eski tam liste Reels (17–19.11) 9,4 / 2,4 / 1,9 bin; kıyas genel erişim çöküşüyle karışık, üretim normale dönünce tekrar bak.
-- 26.11 [VERİ]: (c) açısı "sabah 9'dan akşam 5'e" denendi: Reels 300 erişim, atlama %57, 0 paylaşım; karusel 143 (gün genelindeki düşüşle birlikte, ayrıştırılamıyor). Karusel 6 adet (20–26.11): 0 takip.
-- 25.11 [VERİ]: 8 ilçe kesinti Reels'i yalnız 1,7 bin erişim, atlama %59,8 (serinin en kötüsü), 10 paylaşım; karusel 291 erişim, 7 paylaşım, 0 takip, 2 profil. Başlık 23.11 ile neredeyse aynıydı ("8 ilçede, en uzun … 8 saat") → AYNI ŞABLON YORULUYOR. Kural: ilk sahne/başlık "N ilçede, en uzun X 8 saat" kalıbını iki gün üst üste KULLANMA; dönüşümlü açılar: (a) en kalabalık ilçe+mahalle sayısı "Darıca'da 10 mahallede elektrik yok", (b) mahalle adı önde "Nenehatun ve Kazımkarabekir 09.30-17.00", (c) saat/etki "Sabah 9'dan akşam 5'e: Gebze Muallimköy". Karusel toplamı (20–25.11, 5 adet): 0 takip.
+- 03.12 [VERİ]: kesinti Reels 16,6 bin / 379 paylaşım; aynı günün karuseli 362 erişim, 15 paylaşım (%4,1 — karuselin en iyi oranı), 0 takip, 2 profil. Karusel toplamı (9 adet, 20.11–03.12): 0 takip → karusel hizmet, büyüme Reels'ten.
+- Şablon yorulması GÜNLÜK tekrarla ilgili: "N ilçede, en uzun X 8 saat" 23→25.11 art arda 6,4→1,7 bin düştü, ama 6 günlük aradan sonra (03.12) aynı kalıp 16,6 bin aldı. Kural: aynı başlık kalıbını iki gün üst üste KULLANMA; dönüşümlü açılar: (a) en uzun kesinti "en uzun Gebze Tatlıkuyu 8 saat", (b) en kalabalık ilçe+mahalle sayısı "Darıca'da 10 mahallede elektrik yok", (c) mahalle adı önde "Nenehatun ve Kazımkarabekir 09.30-17.00". (c-saat) "sabah 9'dan akşam 5'e" 26.11'de zayıftı (373). [VERİ]
 - Kesinti günlerinde sabah 1. video KISA KESİNTİ REELS'i (18–25 sn, 3–4 sahne, outage sim): ilk sahnede ilçe sayısı + en uzun/en kalabalık kesinti, her gün FARKLI açı (dünkü başlığı tekrarlama), son sahne "Tüm mahalle listesi profilimizde". Keşfet erişimi buradan gelir.
 - Tam mahalle listesi AYRICA karusel (Reels'ten ≥30 dk sonra) — takipçiye ve aramaya hizmet; büyüme kanalı değil.
 - Karusel üretimi: `python3 tools/carousel.py spec.json` → c/<tarih>-<slug>/01..NN.jpg (4:5, 1080x1350) + story.jpg. Reels yalnızca büyük kesintide (≥5 ilçe ve ≥8 saat, ya da Gebze/İzmit merkezde geniş).
 - Yapı: 1) kapak: ilçe sayısı + en çarpıcı bilgi (sarı bant), harita pinleri, "MAHALLEN LİSTEDE Mİ? KAYDIR" 2) ÖZET kare (ilçe · mahalle sayısı · saat) — Instagram geçilen karuseli 2. kareyle yeniden gösterebildiği için kendi başına anlaşılır 3..) mahalle listesi (ilçe başlıklı, saat sağda) son) GÖNDER / KAYDET / TAKİP ET + arıza hattı. En fazla 10 kare, tek şablon.
 - Paylaşım: önce hikâye (story.jpg, create_story image_url), sonra create_carousel_post (items: her kare image_url + alt_text "Kocaeli <tarih> elektrik kesintisi: <ilçe> <mahalleler> <saat>"). Karusel Reels 60 dk kuralına sayılmaz; Reels'ten en az 30 dk uzak tut.
 - Caption: "⚡ Kocaeli elektrik kesintisi <gün Ay>: <N> ilçede, en uzun <ilçe> <süre>" + "Mahallen listede mi? Kaydır 👉" + "Listede mahallesi olan birine gönder." + Kaynak + kesinti hashtag seti. API ile karusele müzik eklenemiyor; başarı ölçütü kayıt+gönderim/erişim ve media_follows. [KAYNAK: uppbeat 03.11.2026; karusel rehberleri (görüş); ÖNERİ]
-- 21–23.11 [VERİ]: kısa kesinti Reels'i 28,9 bin (21.11, 459 paylaşım) / 3,3 bin (22.11, 4 ilçe) / 6,4 bin (23.11, %2,3 paylaşım+kayıt/erişim); aynı günlerin karuselleri 169–330 erişim, 0 takip. Reels büyüme, karusel hizmet; Reels caption'ındaki "Tüm mahalle listesi profilimizde" kalsın.
 - Ölçüm: karuselde media_follows / media_profile_visits ölçülebiliyor (Reels'te değil) → hangi içeriğin takip getirdiğini buradan öğren.
 
 ## Yorumlar
@@ -108,8 +105,8 @@ Son: hashtag seti (EN FAZLA 5 etiket — Instagram Aralık 2025'ten beri gönder
 - Kurumsal denetim/istatistik haberleri (servis denetimi 19.11: 1,3 bin, 1 paylaşım) ve Kocaeli'ye özgü olmayan ulusal düzenlemeler (23.11 tapuda güvenli ödeme: 295 erişim, atlama %59,5) zayıf → ulusal haberi yalnızca Kocaeli'den somut rakam/yerle ver. [VERİ]
 - Aynı gün aynı konuyu iki kez Reels yapma (19.11 iki fırtına videosu); ikinci kez yalnızca yeni gelişme varsa. [VERİ + ÖNERİ]
 - Kocaeli dışı ulusal/spor içerik (25.11) [VERİ]: Eskişehir şehit haberi 1,3 bin erişim, atlama %74,6, 0 paylaşım; GS–Aston Villa sonucu 1,2 bin / 0 paylaşım; FB maç programı 1,1 bin / 1 paylaşım. Aynı akşam Kocaeli'ye özgü İzmit kurşunlama/tutuklama 2,0 bin, 27 paylaşım (2 dk önce atılan öğretmen konutu 212'de kaldı). Kocaeli'ye özgü haber her zaman önce; ulusal haber yalnızca kullanıcı isteğiyle ve Kocaeli açısıyla.
-- Körfez spor salonu inşaat %48 (25.11): 213 erişim, atlama %69,9 → "inşaat ilerleme" haberi zayıf; yalnızca açılış/tarih netleşince ver. Kutlama Reels'i (1.000) 164 erişim, atlama %84 → teşekkür içeriği takip etmeyene gitmez, hikâyede yeterli. [VERİ]
 - Fatura/zam (hane bütçesi): 27.11 'suya %25 zam, 1 Ocak'ta' 1.386 erişim, 21 paylaşım (%1,5) — erişimin çöktüğü günde bile paylaşım aldı; atlama %60 → ilk sahnede kişisel etkiyi ver ('faturanız ne kadar artacak'). [VERİ n=1]
+- 03.12 [VERİ]: İSU 'Gebze, Darıca, Çayırova'ya 22 km altyapı: hangi mahalleler?' 1.856 erişim (atlama %49) — mahalle adı listeli belediye hizmet haberi tutuyor; 'Pazartesi karla karışık yağmur' (4 gün önceden) 515; otoyolda ters yön alkollü çekici 438, 0 paylaşım. Kar/hava uyarısını olaydan ÖNCEKİ akşam ver.
 - Düşük öncelik: salt fiyat listesi, genel hava, kurumsal vizyon (COP31 tipi), siyasi demeçler.
 
 ## Büyüme taktikleri (sırasıyla)
