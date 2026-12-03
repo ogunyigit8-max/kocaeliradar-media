@@ -508,7 +508,30 @@
      "reel_media_id": "18430794976155276"
     }
    ],
-   "carousel": null
+   "carousel": {
+    "dir": "c/2026-12-03-elektrik",
+    "slides": [
+     "c/2026-12-03-elektrik/01.jpg",
+     "c/2026-12-03-elektrik/02.jpg",
+     "c/2026-12-03-elektrik/03.jpg",
+     "c/2026-12-03-elektrik/04.jpg",
+     "c/2026-12-03-elektrik/05.jpg",
+     "c/2026-12-03-elektrik/06.jpg"
+    ],
+    "caption": "⚡ Kocaeli elektrik kesintisi 3 Aralık: 6 ilçede, en uzun Gebze Tatlıkuyu 8 saat\nMahallen listede mi? Kaydır 👉\nGebze 11, Kandıra 6, Çayırova 5, Körfez 5, İzmit 3, Darıca 2 mahalle.\n\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ planlı kesinti listesi (Sabır Gazetesi, Türkiye Gazetesi)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
+    "alt_texts": [
+     "Kocaeli 3 Aralık 2026 elektrik kesintisi: 6 ilçe (Gebze, Çayırova, Darıca, Kandıra, Körfez, İzmit); Gebze'de 11 mahalle, en uzun Gebze Tatlıkuyu 09.30-17.30.",
+     "Kocaeli 3 Aralık 2026 elektrik kesintisi özeti: Gebze 11 mahalle 01.00-17.30, Çayırova 5 mahalle 09.00-17.00, Darıca 2 mahalle 12.00-16.00, Kandıra 6 mahalle 09.00-17.00, Körfez 5 mahalle 11.00-17.00, İzmit 3 mahalle 09.00-17.00.",
+     "Kocaeli 3 Aralık 2026 elektrik kesintisi: Gebze Tatlıkuyu 09.30-17.30; Osmangazi, Yenikent 08.30-12.00; Eskihisar, İstasyon 09.00-14.00; Gaziler, Mevlana, Yavuz Selim 13.00-17.00; Ulus 13.30-17.00; Barış, Tatlıkuyu, İstasyon, Kazımkarabekir 01.00-02.00. Çayırova İnönü 09.00-17.00.",
+     "Kocaeli 3 Aralık 2026 elektrik kesintisi: Çayırova Özgürlük 09.30-13.30 ve 10.00-14.00; Emek, İnönü, Mimar Sinan, Yavuz Selim 14.00-17.00. Darıca Abdi İpekçi, Fevziçakmak 12.00-16.00. Kandıra Akçabeyli, Arıfağa, Emekevler, Karaağaç, Pınardüzü 09.00-15.30; Çalköy 09.00-17.00.",
+     "Kocaeli 3 Aralık 2026 elektrik kesintisi: Körfez Atalar, Mimar Sinan 11.00-12.30; Hacı Osman, Mimar Sinan 13.00-15.00; Kirazlıyalı, Şirinyalı 15.00-17.00. İzmit Balören, Kozluca, Orhaniye 09.00-17.00.",
+     "Kocaeli 3 Aralık 2026 elektrik kesintisi: listede mahallesi olan birine gönder, kaydet, Kocaeli Radar'ı takip et. Arıza bildirimi: SEDAŞ 186."
+    ],
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   }
   }
  ]
 }
