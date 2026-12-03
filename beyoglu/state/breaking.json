@@ -162,6 +162,17 @@
    "duplicate_note_2": "13:06 üçüncü eşzamanlı çalışma da aynı Reels'i paylaştı (önbellekli Windsor listesi öncekileri göstermedi); toplam 3 kopya olabilir, silme kararı Ogün'de",
    "duplicate_reel_media_id_3": "18022454735987636",
    "duplicate_note_3": "13:12 dördüncü eşzamanlı çalışma (otomatik devam) da paylaştı; git push reddedilince fark edildi. Toplam 4 kopya; silme kararı Ogün'de. DERS: paylaşımdan hemen önce git fetch ile breaking.json'u yeniden kontrol et."
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:10",
+   "topic": "maç sonucu 2026-12-03: Bitlis 1916 FK 0-3 Kasımpaşa (Ziraat Türkiye Kupası 4. tur; Güven Yalçın 9', Mortadha Ben Ouanes 39', Ayberk Karapo 45+1'; Kasımpaşa 5. tura yükseldi) (A Spor, Fotomaç, Sporx)",
+   "level": "C",
+   "voice": "aylin",
+   "sim": false,
+   "file": "beyoglu/v/2026-12-03-spor-kasimpasa-bitlis.mp4",
+   "reel_posted_at": null,
+   "status": "posting"
   }
  ],
  "reel_posted_at": [
