@@ -176,7 +176,19 @@
    "reel_media_id": "18140449138629205"
   },
   "2026-12-03 Beyoğlu'nda bu hafta sonu karuseli (4-6 Aralık)",
-  "2026-12-04 BEDAŞ planlı kesinti Kocatepe, Şehit Muhtar 09.30-17.30; Ömer Avni, Örnektepe 09.00-17.00"
+  "2026-12-04 BEDAŞ planlı kesinti Kocatepe, Şehit Muhtar 09.30-17.30; Ömer Avni, Örnektepe 09.00-17.00",
+  {
+   "date": "2026-12-04",
+   "time": "07:46",
+   "topic": "BEDAŞ planlı kesinti Kocatepe, Şehit Muhtar 09.30-17.30; Ömer Avni, Örnektepe 09.00-17.00 (sabah 1. video)",
+   "level": "B",
+   "voice": "emre",
+   "sim": true,
+   "file": "beyoglu/v/2026-12-04-beyoglu-elektrik.mp4",
+   "reel_posted_at": "2026-12-04T07:46:00+03:00",
+   "reel_media_id": "17947838838090658",
+   "note": "hikâye çağrısı zaman aşımı, sonucu bilinmiyor"
+  }
  ],
  "reel_posted_at": [
   "2026-11-25T10:38:00+03:00",
@@ -184,6 +196,7 @@
   "2026-11-25T15:55:00+03:00",
   "2026-11-26T01:13:00+03:00",
   "2026-11-26T07:52:00+03:00",
-  "2026-11-27T07:49:00+03:00"
+  "2026-11-27T07:49:00+03:00",
+  "2026-12-04T07:46:00+03:00"
  ]
 }

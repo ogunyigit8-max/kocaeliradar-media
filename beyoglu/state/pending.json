@@ -372,9 +372,11 @@
      "caption": "⚡ Beyoğlu elektrik kesintisi 4 Aralık: 4 mahallede, en uzun Kocatepe ve Şehit Muhtar 8 saat\nBEDAŞ'ın planlı kesinti listesine göre 4 Aralık Cuma günü Kocatepe ve Şehit Muhtar mahallelerinde 09.30-17.30, Ömer Avni ve Örnektepe mahallelerinde 09.00-17.00 arasında elektrik kesintisi var.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Haberler.com) · 4 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #taksim",
      "voice": "emre",
      "sim": true,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": null,
+     "reel_done": true,
+     "posted_at": "2026-12-04T07:46:00+03:00",
+     "reel_media_id": "17947838838090658",
+     "note": "create_story 60 sn zaman aşımı; sonucu bilinmiyor, tekrar gönderilmedi"
     }
    ],
    "carousel": {
