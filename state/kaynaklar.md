@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 02.12.2026 17:35: okunabildi → haberler.com haber sayfası, sondakika.com/guncel (AA), sozcu.com.tr. Okunamadı (client_error) → demokratkocaeli.com, cagdaskocaeli.com.tr, noktagazetesi.com.tr.
 - 02.12.2026 18:35: okunabildi → haberler.com haber sayfaları (okul tatili, 17:08/17:58).
 - 02.12.2026 19:35: okunabildi → haberler.com haber sayfası (okul tatili 17:08). Bayat → haberler.com/kocaeli (27.10 önbellek). Okunamadı (PROVENANCE_REQUIRED) → yerel-haberler.haberturk.com/kocaeli-haberleri.
 - 02.12.2026 20:35: okunabildi → haberler.com haber sayfaları (okul tatili 17:08/17:58) ve haberler.com/kocaeli (güncel, 20:01).
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 04.12 05:35: okunabildi → ozgunkocaeli.com.tr son dakika listesi (yalnızca 3.12 18:22'ye kadar, bayat) ve haber sayfası.
 - 04.12 08:20 (sabah): okunabildi → haberler.com haber sayfası, ozgunkocaeli (kesinti haberi + son dakika listesi, bayat), kocaelikentgazetesi.com (ana sayfa + SEDAŞ listesi), mavikocaeli.com.tr (ana sayfa + haber). Okunamadı (client_error) → noktagazetesi, kocaeligazetesi, kocaelikoz, kocaelidenge, turkgun, sanayigazetesi; PROVENANCE → haber41, gebzehaber.net, haberler.com/kocaeli, kocaeli.bel.tr.
 - 04.12 08:35: okunabildi → mavikocaeli.com.tr ana sayfa (en yeni 4.12 03:00), ozgunkocaeli son dakika (bayat, 3.12 18:22). Okunamadı (PROVENANCE) → kocaelikentgazetesi.com.
+- 04.12 10:35: okunabildi → haberturk.com (maç programı, muhtemel 11'ler), fanatik.com.tr, aspor.com.tr, aa.com.tr/futbolda-haftanin-programi, hurriyet.com.tr/sporarena, fotomac canlı skor, haberler.com haber sayfası (TEM tır kazası, yaralı yok), sondakika.com/kocaeli-izmit (bayat, 29.11). Okunamadı → aa.com.tr maç önü (ROBOTS_UNREACHABLE), kocaeligundem.com (client_error), mavikocaeli.com.tr (PROVENANCE).
