@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 02.12.2026 14:35: okunabildi → sondakika.com haber sayfası, iscihaber.net, haberler.com/kocaeli (güncel). sondakika.com/kocaeli-izmit listesi bayat (26.10).
 - 02.12.2026 15:35: okunabildi → sondakika.com/guncel haber sayfası (DHA, T2 Tüneli TIR yangını).
 - 02.12.2026 16:35: okunabildi → sondakika.com/guncel haber sayfası (AA). Okunamadı → cagdaskocaeli.com.tr (client_error), haberler.com/kocaeli ve sondakika.com/kocaeli (PROVENANCE_REQUIRED).
 - 02.12.2026 17:35: okunabildi → haberler.com haber sayfası, sondakika.com/guncel (AA), sozcu.com.tr. Okunamadı (client_error) → demokratkocaeli.com, cagdaskocaeli.com.tr, noktagazetesi.com.tr.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 03.12 13:35: okunabildi → ozgunkocaeli.com.tr haber sayfası (Seka Tüneli kazası 13:02). Bayat → haberler.com/kocaeli (27.10 önbellek), sondakika.com/kocaeli-izmit (en yeni 24.11).
 - 03.12 17:35: okunabildi → haberler.com haber sayfası (4 Aralık okul tatili yok, 17:20). Okunamadı (client_error) → kocaelidenge.com.
 - 03.12 22:35: okunabildi → ozgunkocaeli.com.tr (son dakika listesi 18:22, okul tatili sayfası), haberler.com/kocaeli (güncel, 19:02).
+- 04.12 05:35: okunabildi → ozgunkocaeli.com.tr son dakika listesi (yalnızca 3.12 18:22'ye kadar, bayat) ve haber sayfası.
