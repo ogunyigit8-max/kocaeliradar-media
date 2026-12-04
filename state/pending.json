@@ -185,10 +185,11 @@
           "Kocaeli 4 Aralık elektrik kesintisi: GÖLCÜK: Hisareyn Merkez, Karaköprü, Yazlık Merkez, Yazlık Yeni 09.00-17.00 | KARTEPE: Eşme, Esmeahmediye, Havluburun, Uzuntarla 09.00-12.00; İbrikdere, Ketenciler 09.00-16.00 | KARAMÜRSEL: Karapınar, Pazarköy 09.30-11.00; Karapınar, Pazarköy 12.30-14.30",
           "Kocaeli 4 Aralık elektrik kesintisi: listeyi gönder, kaydet, takip et. Arıza bildirimi: SEDAŞ 186."
         ],
-        "story_done": false,
-        "post_done": false,
-        "posted_at": null,
-        "media_id": null
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-04T08:38:00+03:00",
+        "media_id": "18157524529493357",
+        "story_media_id": "18098174807692998"
       }
     }
   ]
