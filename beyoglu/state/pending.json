@@ -360,6 +360,46 @@
     "story_media_id": "18109719743368197"
    },
    "note": "Sabah taraması doğrulanmış Beyoğlu haberi/kesintisi bulmadı (BEDAŞ 3.12 listesinde Beyoğlu yok); bu akşam yalnızca 1 doğrulanmış konser (Nardis) → konser karuseli yok. Video yok; saatlik görev yeni haber bulursa paylaşır."
+  },
+  {
+   "date": "2026-12-04",
+   "created_at": "2026-12-04T07:55:00+03:00",
+   "status": "scheduled",
+   "videos": [
+    {
+     "file": "beyoglu/v/2026-12-04-beyoglu-elektrik.mp4",
+     "title": "Beyoğlu'nda 4 mahallede 8 saat elektrik kesintisi (4 Aralık)",
+     "caption": "⚡ Beyoğlu elektrik kesintisi 4 Aralık: 4 mahallede, en uzun Kocatepe ve Şehit Muhtar 8 saat\nBEDAŞ'ın planlı kesinti listesine göre 4 Aralık Cuma günü Kocatepe ve Şehit Muhtar mahallelerinde 09.30-17.30, Ömer Avni ve Örnektepe mahallelerinde 09.00-17.00 arasında elektrik kesintisi var.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Haberler.com) · 4 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #taksim",
+     "voice": "emre",
+     "sim": true,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
+    }
+   ],
+   "carousel": {
+    "dir": "beyoglu/c/2026-12-04-elektrik",
+    "slides": [
+     "beyoglu/c/2026-12-04-elektrik/01.jpg",
+     "beyoglu/c/2026-12-04-elektrik/02.jpg",
+     "beyoglu/c/2026-12-04-elektrik/03.jpg",
+     "beyoglu/c/2026-12-04-elektrik/04.jpg"
+    ],
+    "caption": "⚡ Beyoğlu elektrik kesintisi 4 Aralık: 4 mahalle, saat saat liste\nKocatepe Mahallesi: 09.30-17.30\nŞehit Muhtar Mahallesi: 09.30-17.30\nÖmer Avni Mahallesi: 09.00-17.00\nÖrnektepe Mahallesi: 09.00-17.00\nMahalleniz listede mi?\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ planlı kesinti listesi (Haberler.com) · 4 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #taksim",
+    "alt_texts": [
+     "Beyoğlu 4 Aralık 2026 elektrik kesintisi: Kocatepe, Şehit Muhtar (09.30-17.30), Ömer Avni, Örnektepe (09.00-17.00)",
+     "Beyoğlu 4 Aralık elektrik kesintisi özeti: Kocatepe 09.30-17.30, Şehit Muhtar 09.30-17.30, Ömer Avni 09.00-17.00, Örnektepe 09.00-17.00",
+     "Beyoğlu 4 Aralık elektrik kesintisi mahalle listesi: Kocatepe Mahallesi 09.30-17.30, Şehit Muhtar Mahallesi 09.30-17.30, Ömer Avni Mahallesi 09.00-17.00, Örnektepe Mahallesi 09.00-17.00",
+     "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186."
+    ],
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   },
+   "concert_carousel": null,
+   "weekend_carousel": null,
+   "note": "Bu akşam Beyoğlu'nda doğrulanmış tek konser Nardis (Kendine Has /// The Trio Improv'iste 21:30) → konser karuseli yok. Başka doğrulanmış Beyoğlu haberi bulunamadı."
   }
  ]
 }
