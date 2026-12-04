@@ -188,6 +188,17 @@
    "reel_posted_at": "2026-12-04T07:46:00+03:00",
    "reel_media_id": "17947838838090658",
    "note": "hikâye çağrısı zaman aşımı, sonucu bilinmiyor"
+  },
+  {
+   "date": "2026-12-04",
+   "time": "10:53",
+   "topic": "maç programı 2026-12-04: Galatasaray-Çaykur Rizespor 20.00 RAMS Park, beIN SPORTS 1 (Süper Lig 14. hafta; GS 32 puan lider, Rizespor 20 puan 9.) (A Spor, Fotomaç, Habertürk)",
+   "level": "C",
+   "voice": "aylin",
+   "sim": false,
+   "file": "beyoglu/v/2026-12-04-spor-program.mp4",
+   "reel_posted_at": null,
+   "status": "posting"
   }
  ],
  "reel_posted_at": [
