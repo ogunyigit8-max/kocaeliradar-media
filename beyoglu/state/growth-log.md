@@ -52,3 +52,10 @@ Büyüme analizi görevi her gece buraya tarihli kısa kayıt ekler (metrikler, 
 - 3b: 20.11-03.12 arası doğrulanmış yeni algoritma değişikliği yok (https://keywordseverywhere.com/news/instagram-algorithm-updates/ son güncelleme 27.11); "Your Algorithm" konu kontrolü Reels'te yaygınlaşıyor (https://about.instagram.com/blog/announcements/reels-algorithm-control) → caption'da Beyoğlu/Taksim/hava gibi konu kelimelerini düz yazma kuralı korunur. Rakipler ölçülmedi.
 - Açıklayıcı video kontrolü: son 24 saatte 1 spor videosu; kare incelemesi yapılmadı.
 - Kod değişikliği yok. Bildirim: haber olmayan günler için günlük "Beyoğlu'nda bugün" hava+ulaşım Reels'i önerisi (görev akışı değişikliği, uygulanmadı).
+
+## 04.12.2026 gecesi (gecikmeli, 08.12 22:00'de tamamlandı)
+- KESİNTİ: 04.12 ~10:53'ten (son commit) 08.12 akşamına kadar depoya hiçbir görev commit atmadı; son paylaşım 04.12 10:52 (GS-Rize maç önü Reels). Zamanlanmış görevler tetikleniyor (son dakika 08.12 21:46 "başarılı" görünüyor) ama oturumlar iş yapamıyor; bu büyüme oturumu da 04.12 23:37'de API hatasıyla kesildi, 08.12'de devam edebildi. 27.11-01.12 kesintisinin tekrarı.
+- Hesap: 135 takipçi (03.12'den beri yatay; 04.12 +1, 05.12 +1). Erişim: 04.12 352, 05.12 18, 06.12 12, 07.12 5, 08.12 2. Paylaşım olmayınca erişim sıfıra iniyor.
+- 04.12 medya: elektrik kesintisi Reels 1.234 erişim (atlama %59,8, 0 paylaşım), kesinti karuseli 19, GS-Rize maç önü Reels 126 (atlama %60,5). Kasımpaşa kupa sonucu Reels 408'e çıktı. Hafta sonu etkinlik karuseli 12. GS-Rize maç sonucu paylaşılmadı (kesinti).
+- Bulgu: kesinti Reels'i haber olmayan günde bile 1,2K erişim aldı; mahalle+saat başlıklı kesinti videosu fırtınadan sonra en güçlü yerel format. Karuseller yine çok zayıf (12-19 erişim).
+- Rakip/3b araştırması ve kod değişikliği yapılmadı (kesinti sonrası kısa kayıt). Bildirim: sistem kesintisi.
