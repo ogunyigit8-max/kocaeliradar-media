@@ -193,6 +193,26 @@
     "media_id": "18157524529493357",
     "story_media_id": "18098174807692998"
    }
+  },
+  {
+   "date": "2026-12-09",
+   "created_at": "2026-12-09T08:15:00+03:00",
+   "status": "scheduled",
+   "videos": [
+    {
+     "file": "v/2026-12-09-kesinti.mp4",
+     "title": "9 Aralık: Kocaeli'de 8 ilçede elektrik kesintisi, Gebze'de 8 mahalle",
+     "caption": "⚡ Kocaeli elektrik kesintisi 9 Aralık: 8 ilçede, en uzun 8 saat\nGebze'de 8 mahallede kesinti var: Kargalı, Yağcılar ve Duraklı 09.00-17.00, Yenikent 08.30-12.00, Arapçeşme 09.30-15.00, Gaziler, Mevlana ve Yavuz Selim 13.00-16.00.\nİzmit Tavşantepe ve Bekirdere, Gölcük Yazlık ve Hisareyn, Körfez Güney, Kartepe, Karamürsel, Derince ve Başiskele'de de planlı çalışma var.\n\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ, Kocaeli Kent Gazetesi\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
+     "voice": "aylin",
+     "sim": true,
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-09T08:19:00+03:00",
+     "story_media_id": "18589506337077846",
+     "reel_media_id": "18006215774796710"
+    }
+   ],
+   "carousel": null
   }
  ]
 }
