@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 03.12 08:20 (sabah): okunabildi → turkiyegazetesi.com.tr, sabirgazetesi.com (SEDAŞ listesi), gzt.com, kocaelimeydan.com, gebzehaber.net, golcukpostasi.com, beloud.com (Kocaeli Gazetesi özeti), timeturk.com, mavikocaeli.com.tr. Okunamadı (client_error) → kocaelitv, kocaeligazetesi, cagdaskocaeli, seskocaeli, kocaelidenge, kocaelibarisgazetesi, bugunkocaeli, demokratkocaeli, hedefgazetesi, karamursel.tv; PROVENANCE → ozgunkocaeli, kocaelikentgazetesi, yerel-haberler.haberturk.
 - 03.12 13:35: okunabildi → ozgunkocaeli.com.tr haber sayfası (Seka Tüneli kazası 13:02). Bayat → haberler.com/kocaeli (27.10 önbellek), sondakika.com/kocaeli-izmit (en yeni 24.11).
 - 03.12 17:35: okunabildi → haberler.com haber sayfası (4 Aralık okul tatili yok, 17:20). Okunamadı (client_error) → kocaelidenge.com.
 - 03.12 22:35: okunabildi → ozgunkocaeli.com.tr (son dakika listesi 18:22, okul tatili sayfası), haberler.com/kocaeli (güncel, 19:02).
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 09.12 05:35: okunabildi → ozgunkocaeli.com.tr (okul tatili, 8.12 15:50). Okunamadı (client_error) → demokratkocaeli.com.
 - 09.12 08:40 (sabah): okunabildi → kocaelikentgazetesi.com (SEDAŞ listesi 07:23), sabirgazetesi.com (SEDAŞ listesi 02:10, eksik), golcukpostasi.com haber sayfaları, mavikocaeli.com.tr, ozgunkocaeli.com.tr (fırtına), gebzeyenigun.com, kocaelimeydan.com, 41havadis.com (bayat). Okunamadı (client_error) → seskocaeli, cagdaskocaeli, kocaelitv, iha.com.tr, gundemkocaeli, kocaelidenge, kocaelibarisgazetesi; PROVENANCE → golcukpostasi.com ana sayfa.
 - 09.12 09:35: okunabildi → haberler.com/kocaeli (kısmen güncel), sondakika.com/kocaeli-izmit (bayat, 6.12). Okunamadı (client_error) → istekocaeli.com.
+- 09.12 10:35: okunabildi → haberler.com/gebze (bayat, 8.12), haber41.com.tr, fotomac/ajansspor/aspor/haberturk (LASK-FB). Okunamadı (client_error) → seskocaeli.com, kocaeligundem.com.
