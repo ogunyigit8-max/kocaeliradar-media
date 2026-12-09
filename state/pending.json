@@ -217,9 +217,11 @@
      "caption": "🌬️ Kocaeli'de bugün fırtına: rüzgar 90 km'ye çıkabilir\nKocaeli Valiliği, MGM verilerine göre bugün (9 Aralık) batı ve güneybatıdan saatte 50-75 km, yer yer 90 km hızla fırtına uyarısı yaptı. Öğle saatlerinde rüzgar kuzeybatıya dönecek.\nFırtınanın bölgenin batısında bu akşam, doğusunda Perşembe öğle saatlerinde etkisini yitirmesi bekleniyor; ulaşımda aksamalar yaşanabilir.\n\nBugün yola çıkacak birine gönder.\nKaynak: Kocaeli Valiliği, MGM\n\n#kocaeli #kocaeliradar #havadurumu #kocaelihavadurumu #izmit",
      "voice": "emre",
      "sim": false,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-09T12:33:28+03:00",
+     "story_media_id": "18345976201261787",
+     "reel_media_id": "18006872487008826"
     },
     {
      "file": "v/2026-12-09-dolandiricilik-uyarisi.mp4",
