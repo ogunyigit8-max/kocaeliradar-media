@@ -109,3 +109,13 @@ Yeni bölüm yazmadan önce bu dosyanın tamamı okunur. Tutarlılık şart: isi
 - Reels: https://www.instagram.com/reel/Dgfgiq3h8Go/ (hikaye de paylaşıldı). Tahmin ustası: yok (9. bölüme tahmin gelmedi).
 - Açık sırlar: gün doğarsa ne olur (yedinci tekrar mı), penceredeki "bu akşamki Emre" ile karşılaşırsa ne olur, yaşlı Emre paketi neden istiyor, paketin içinde ne var, öteki Emre neden peşlerinde.
 - Sonuç: oy gelmedi (VER 0, AÇ 0; 9.12 17:00 itibarıyla). Hikayeyi daha gerilimli ilerleten AÇ seçildi, Emre paketi açtı. (4.12-8.12 arası bölüm çıkmadı, 11. bölüm 9.12'de geldi.)
+
+## Bölüm 11 (9.12.2026 19:01)
+- Emre paketi açtı: içinde yedi çentikli, çatlak bir kask var (yedinci tekrar).
+- Yaşlı Emre bembeyaz oldu: "Açmamalıydın. Yedinci gece başladı." Sokaktaki bütün lambalar aynı anda söndü.
+- Penceredeki bu akşamki Emre el sallamayı bıraktı.
+- Ters köşe: apartman kapısı açıldı; karşısında bu akşamki Emre, elinde aynı paket: "Sen kimsin?"
+- Soru: Ona gerçeği söyleyecek misin, susacak mısın? SÖYLE / SUS.
+- Reels: https://www.instagram.com/reel/Dgu9UioC1hA/ (hikaye de paylaşıldı). Tahmin ustası: yok (10. bölüme tahmin gelmedi).
+- Açık sırlar: yedinci gece ne demek (döngü yeniden mi başladı), bu akşamki Emre'nin elindeki paket kimden geldi, yaşlı Emre neden korktu, öteki Emre nerede.
+- Sonuç: (bekleniyor)
