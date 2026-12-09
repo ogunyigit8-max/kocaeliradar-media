@@ -1342,6 +1342,16 @@
       "topic": "Tarama: yeni A/B olayı yok (Grup 1-7 + genel/deprem/resmi aramalar: can kayıplı kaza/yangın/patlama, Kocaeli'de hissedilen M4+ deprem, TEM/D-100 uzun kapanma, yeni valilik kararı/okul tatili yok; Valilik fırtına uyarısı 12:31 slotunda; Çağla Tuğaltay cinayeti gözaltıları bireysel asayiş; soba/lojistik deposu yangınları eski; istekocaeli 'korku dolu anlar' okunamadı, başka kaynakta karşılığı yok). B adayı yok. Spor: bugün LASK-Fenerbahçe 23.00 (program videosu 10:00 sonrası); devam eden takip maçı yok. 0b/0c/0d/0e yok. Video yapılmadı",
       "level": null,
       "reel_posted_at": null
+    },
+    {
+      "date": "2026-12-09",
+      "time": "10:55",
+      "topic": "maç programı 2026-12-09: LASK-Fenerbahçe 23.00 TRT 1 Linz (UEFA Şampiyonlar Ligi 6. hafta; FB 8 puan 16., LASK 6 puan 21.) (A Spor, Habertürk, Fotomaç, Ajansspor). Tarama 10:35: yeni A/B olayı yok (Gebze fabrika üretim durdu haberi okunamadı, ayrıntı yok).",
+      "level": "C",
+      "voice": "aylin",
+      "sim": false,
+      "file": "v/2026-12-09-spor-program.mp4",
+      "reel_posted_at": null
     }
   ]
 }
