@@ -197,7 +197,7 @@
   {
    "date": "2026-12-09",
    "created_at": "2026-12-09T08:15:00+03:00",
-   "status": "scheduled",
+   "status": "published",
    "videos": [
     {
      "file": "v/2026-12-09-kesinti.mp4",
@@ -229,9 +229,11 @@
      "caption": "🚨 Kocaeli Valiliği uyardı: Vali adına para isteyen dolandırıcılara dikkat\nSon günlerde Vali, Vali Yardımcıları, Kaymakamlar ve müdürlüklerin adı kullanılarak Kocaeli'de ve il dışında hayırsever vatandaşlardan ve şirketlerden yardım parası istendiği tespit edildi.\nValilik: Hiçbir devlet kurumu veya görevlisi vatandaştan bu şekilde para talep edemez. İtibar etmeyin, ödeme yapmayın, hemen ihbar edin.\n\nBu uyarıyı ailendeki büyüklere gönder.\nKaynak: Kocaeli Valiliği (Gölcük Postası)\n\n#kocaeli #kocaeliradar #sondakika #kocaelihaber #izmit",
      "voice": "aylin",
      "sim": false,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-09T15:34:20+03:00",
+     "story_media_id": "17966577516249815",
+     "reel_media_id": "18380988202212132"
     }
    ],
    "carousel": {
