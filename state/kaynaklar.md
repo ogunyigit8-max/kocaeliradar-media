@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 02.12.2026 21:35: okunabildi → haberler.com haber sayfası (okul tatili 17:58). Okunamadı (client_error) → istekocaeli.com, seskocaeli.com.
 - 02.12 22:35: okunabildi → gzt.com, yenisafak.com (okul tatili haberleri); okunamadı (client_error) → sanayigazetesi.com.tr.
 - 03.12 00:35: okunabildi → 12punto.com.tr (okul tatili 23:09), haberler.com haber sayfası. Okunamadı → kocaeli.gov.tr (ROBOTS_UNREACHABLE), seskocaeli.com, bugunkocaeli.com.tr (client_error).
 - 03.12 03:35: okunamadı (client_error) → enkocaeli.com haber sayfası.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 04.12 11:35: okunabildi → ozgunkocaeli.com.tr/sondakika-haberleri (bayat, 3.12 18:22). Okunamadı (client_error) → ozgurkocaeli.com.tr, bizimyaka.com.
 - 04.12 13:33: okunabildi → sabah.com.tr, gazetebirlik.com (valilik trafik uyarısı, 15.10 tarihli/eski). Okunamadı (client_error) → istekocaeli.com, ozgurkocaeli.com.tr.
 - 09.12 04:00: okunabildi → ajansspor, aspor, fotomac, hurriyet sporarena (AEK-GS), haberler.com (okul tatili), kocaelimeydan, gebzeyenigun, mavikocaeli, sporx tvdebugun (yalnızca seçili gün). Okunamadı (client_error) → seskocaeli, enkocaeli; PROVENANCE → sporx tvdebugun ?date= sayfaları.
+- 09.12 04:35: okunabildi → mavikocaeli.com.tr haber sayfası, haberler.com haber sayfası, ozgunkocaeli.com.tr (okul tatili). Okunamadı (client_error) → seskocaeli.com, demokratkocaeli.com, cagdaskocaeli.com.tr.
