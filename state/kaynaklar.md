@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 04.12 08:20 (sabah): okunabildi → haberler.com haber sayfası, ozgunkocaeli (kesinti haberi + son dakika listesi, bayat), kocaelikentgazetesi.com (ana sayfa + SEDAŞ listesi), mavikocaeli.com.tr (ana sayfa + haber). Okunamadı (client_error) → noktagazetesi, kocaeligazetesi, kocaelikoz, kocaelidenge, turkgun, sanayigazetesi; PROVENANCE → haber41, gebzehaber.net, haberler.com/kocaeli, kocaeli.bel.tr.
 - 04.12 08:35: okunabildi → mavikocaeli.com.tr ana sayfa (en yeni 4.12 03:00), ozgunkocaeli son dakika (bayat, 3.12 18:22). Okunamadı (PROVENANCE) → kocaelikentgazetesi.com.
 - 04.12 10:35: okunabildi → haberturk.com (maç programı, muhtemel 11'ler), fanatik.com.tr, aspor.com.tr, aa.com.tr/futbolda-haftanin-programi, hurriyet.com.tr/sporarena, fotomac canlı skor, haberler.com haber sayfası (TEM tır kazası, yaralı yok), sondakika.com/kocaeli-izmit (bayat, 29.11). Okunamadı → aa.com.tr maç önü (ROBOTS_UNREACHABLE), kocaeligundem.com (client_error), mavikocaeli.com.tr (PROVENANCE).
 - 04.12 11:35: okunabildi → ozgunkocaeli.com.tr/sondakika-haberleri (bayat, 3.12 18:22). Okunamadı (client_error) → ozgurkocaeli.com.tr, bizimyaka.com.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 09.12 14:35: okunabildi → sporx.com haber sayfası, haberler.com/kocaeli (kısmen). Okunamadı (client_error) → istekocaeli.com.
 - 09.12 15:35: okunabildi → sondakika.com/kocaeli-izmit (bayat, 6.12), haberler.com/kocaeli (9.12 13:47), sporx haber sayfası. Okunamadı (client_error) → istekocaeli.com.
 - 09.12 16:35: okunabildi → haberler.com/kocaeli (kısmen, 13:47). Okunamadı (client_error) → seskocaeli.com, kocaeligundem.com.
+- 09.12 17:35: okunabildi → sondakika.com/kocaeli-izmit (bayat, 6.12). Okunamadı (client_error) → istekocaeli.com, cagdaskocaeli.com.tr, kocaelihalkgazetesi.com.
