@@ -7,7 +7,7 @@ Kullanım:  python3 tools/ozelgun.py ozel.json
 ozel.json:
 {
   "out": "v/ozel-2026-11-24-ogretmenler-gunu.mp4",
-  "mode": "kutlama" | "anma",          # anma: koyu zemin, konfeti/havai fişek yok, sakin müzik
+  "mode": "kutlama" | "dini" | "anma",  # dini (kandil/bayram sabahı): sıcak ışık ve müzik, konfeti/havai fişek yok; anma: koyu zemin, sakin müzik
   "date_label": "24 KASIM",              # kapakta üst etiket
   "title": ["ÖĞRETMENLER", "GÜNÜMÜZ", "KUTLU OLSUN"],   # kapak başlığı (0. karede tam görünür)
   "icon": "teacher" | "heart" | "crescent" | "flag" | "star",   # kapak ve sahne simgesi
@@ -98,7 +98,7 @@ def cover(fr, d, tl, C):
     ys = [470 + i * 175 for i in range(len(C["_title"]))]
     for i, (sp, mk) in enumerate(C["_title"]):
         pulse = 1 + 0.03 * math.exp(-((tl - 0.3 - i * 0.12) / 0.12) ** 2) + 0.008 * math.sin(tl * 3 + i)
-        paste_c(fr, shine(sp, mk, tl + i * 0.3) if C["mode"] == "kutlama" else sp, W / 2, ys[i], pulse)
+        paste_c(fr, shine(sp, mk, tl + i * 0.3) if C["mode"] != "anma" else sp, W / 2, ys[i], pulse)
     draw_icon(d, C.get("icon", "star"), W / 2, ys[-1] + 300, 150, tl)
 
 
@@ -166,7 +166,8 @@ def warm_music(T):
 def main(spec):
     C = json.load(open(spec))
     C.setdefault("mode", "kutlama")
-    kut = C["mode"] == "kutlama"
+    kut = C["mode"] in ("kutlama", "dini")
+    fest = C["mode"] == "kutlama"  # konfeti / havai fişek yalnızca kutlamada
     out = os.path.join(os.path.dirname(HERE), C["out"])
     scenes = C["scenes"]
     wavs = [wav_read(s["wav"]) for s in scenes]
@@ -184,7 +185,7 @@ def main(spec):
         i = int(SR * (st + PRE)); voice[i:i + len(w)] += w[:n - i]
     i = int(SR * (starts[NS] + 0.35)); voice[i:i + len(cta)] += cta[:n - i]
     bursts = []
-    if kut:
+    if fest:
         bursts = [(0.2, W * 0.22, 380, GOLD2), (0.8, W * 0.78, 340, (255, 120, 200)),
                   (starts[NS] + 0.2, W * 0.25, 360, GOLD2), (starts[NS] + 0.7, W * 0.75, 320, (120, 255, 180))]
         for bt, *_ in bursts:
@@ -217,7 +218,7 @@ def main(spec):
     spr["logo"] = lg
     C["_spr"] = spr
     conf = Confetti(); fw = Fireworks()
-    if kut:
+    if fest:
         conf.rain(110, -7.0, T); conf.burst(0.2, W * 0.15, H * 0.9, 70); conf.burst(0.2, W * 0.85, H * 0.9, 70)
         conf.burst(starts[NS] + 0.3, W / 2, -40, 90, 800)
         for bt, bx, by, col in bursts: fw.add(bt, bx, by, col)
@@ -247,7 +248,7 @@ def main(spec):
             off = int((1 - ease(tl / 0.35)) * 140)
             lay = lay.transform((W, H), Image.AFFINE, (1, 0, 0, 0, 1, -off), resample=Image.BILINEAR)
         fr.alpha_composite(lay)
-        if kut:
+        if fest:
             gs = 0.5
             gl = Image.new("RGBA", (int(W * gs), int(H * gs)), (0, 0, 0, 0)); fw.draw(ImageDraw.Draw(gl), t, gs)
             if gl.getbbox():

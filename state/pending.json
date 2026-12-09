@@ -210,9 +210,52 @@
      "posted_at": "2026-12-09T08:19:00+03:00",
      "story_media_id": "18589506337077846",
      "reel_media_id": "18006215774796710"
+    },
+    {
+     "file": "v/2026-12-09-firtina.mp4",
+     "title": "Kocaeli'de bugün fırtına: rüzgar 90 km'ye çıkabilir",
+     "caption": "🌬️ Kocaeli'de bugün fırtına: rüzgar 90 km'ye çıkabilir\nKocaeli Valiliği, MGM verilerine göre bugün (9 Aralık) batı ve güneybatıdan saatte 50-75 km, yer yer 90 km hızla fırtına uyarısı yaptı. Öğle saatlerinde rüzgar kuzeybatıya dönecek.\nFırtınanın bölgenin batısında bu akşam, doğusunda Perşembe öğle saatlerinde etkisini yitirmesi bekleniyor; ulaşımda aksamalar yaşanabilir.\n\nBugün yola çıkacak birine gönder.\nKaynak: Kocaeli Valiliği, MGM\n\n#kocaeli #kocaeliradar #havadurumu #kocaelihavadurumu #izmit",
+     "voice": "emre",
+     "sim": false,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
+    },
+    {
+     "file": "v/2026-12-09-dolandiricilik-uyarisi.mp4",
+     "title": "Valilikten uyarı: Vali adına para isteyen dolandırıcılara dikkat",
+     "caption": "🚨 Kocaeli Valiliği uyardı: Vali adına para isteyen dolandırıcılara dikkat\nSon günlerde Vali, Vali Yardımcıları, Kaymakamlar ve müdürlüklerin adı kullanılarak Kocaeli'de ve il dışında hayırsever vatandaşlardan ve şirketlerden yardım parası istendiği tespit edildi.\nValilik: Hiçbir devlet kurumu veya görevlisi vatandaştan bu şekilde para talep edemez. İtibar etmeyin, ödeme yapmayın, hemen ihbar edin.\n\nBu uyarıyı ailendeki büyüklere gönder.\nKaynak: Kocaeli Valiliği (Gölcük Postası)\n\n#kocaeli #kocaeliradar #sondakika #kocaelihaber #izmit",
+     "voice": "aylin",
+     "sim": false,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
     }
    ],
-   "carousel": null
+   "carousel": {
+    "dir": "c/2026-12-09-elektrik",
+    "slides": [
+     "c/2026-12-09-elektrik/01.jpg",
+     "c/2026-12-09-elektrik/02.jpg",
+     "c/2026-12-09-elektrik/03.jpg",
+     "c/2026-12-09-elektrik/04.jpg",
+     "c/2026-12-09-elektrik/05.jpg",
+     "c/2026-12-09-elektrik/06.jpg"
+    ],
+    "caption": "⚡ Kocaeli elektrik kesintisi 9 Aralık: 8 ilçede, en uzun 8 saat\nMahallen listede mi? Kaydır 👉\nGebze (8 mahalle), Gölcük, Kartepe, Karamürsel, Derince, Başiskele, İzmit ve Körfez'de SEDAŞ planlı çalışması var; saatler mahalleye göre 08.30 ile 17.30 arasında.\n\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ, Kocaeli Kent Gazetesi\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
+    "alt_texts": [
+     "Kocaeli 9 Aralık 2026 elektrik kesintisi kapağı: 8 ilçede (Gebze, Gölcük, Kartepe, Karamürsel, Derince, Başiskele, İzmit, Körfez) planlı kesinti, Gebze'de 8 mahalle, en uzun 8 saat.",
+     "Kocaeli 9 Aralık elektrik kesintisi özeti: Gebze 8 mahalle 08.30-17.00, Gölcük 7 mahalle 09.00-17.00, Kartepe 6 mahalle 09.00-17.30, Karamürsel 6 mahalle 09.00-17.00, Derince 5 mahalle 09.00-15.00, Başiskele 2 mahalle 09.00-17.00, İzmit 2 mahalle 09.00-17.00, Körfez 2 mahalle 09.30-17.30.",
+     "Kocaeli 9 Aralık elektrik kesintisi: Gebze Yenikent 08.30-12.00; Kargalı, Yağcılar, Duraklı 09.00-17.00; Arapçeşme 09.30-15.00; Gaziler, Mevlana, Yavuz Selim 13.00-16.00. Gölcük Hisareyn Merkez, Karaköprü, Yazlık Merkez, Yazlık Yeni 09.00-17.00; Atatürk, Topçular, Yukarı 09.00-16.00. Kartepe Ataevler 09.00-11.30.",
+     "Kocaeli 9 Aralık elektrik kesintisi: Kartepe Akmeşe Atatürk, Akmeşe Cumhuriyet 09.00-17.00; Ataevler, Emekevler, Sarımeşe 12.00-14.30; Uzunçiftlik 15.00-17.30. Karamürsel Avcıköy, Çamdibi, Fulacık, Kızderbent, Semetler, Yalakdere 09.00-17.00. Derince Çınarlı 09.00-11.00; Akpınar, Çınarlı, Kocatepe, Mersincik, Şirintepe 11.00-13.00.",
+     "Kocaeli 9 Aralık elektrik kesintisi: Derince Akpınar, Çınarlı, Kocatepe, Mersincik, Şirintepe 13.00-15.00. Başiskele Fatih, Paşadağ 09.00-17.00. İzmit Bekirdere, Tavşantepe 09.00-17.00. Körfez Güney 09.30-17.30; Fatih, Güney 14.00-17.30.",
+     "Kocaeli 9 Aralık elektrik kesintisi: listeyi mahallesi olan birine gönder, kaydet, takip et. Arıza bildirimi: SEDAŞ 186."
+    ],
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   }
   }
  ]
 }
