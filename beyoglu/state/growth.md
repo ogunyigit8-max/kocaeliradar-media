@@ -1,5 +1,5 @@
 # Beyoğlu Radar — Büyüme Kuralları (güncel)
-Son güncelleme: 2026-12-03 (03.12 yalnızca 1 Reels; bkz. growth-log). Diğer görevler bu dosyayı okuyup uygular.
+Son güncelleme: 2026-12-09 (14 günlük öğrenme dönemi bitti; bkz. growth-log). Diğer görevler bu dosyayı okuyup uygular.
 Etiketler: [VERİ-K] Kocaeli Radar'da doğrulandı · [VERİ] Beyoğlu metrikleri · [META] Meta/Instagram kaynaklı · [ÖNERİ] test edilecek.
 Kocaeli'nin genel kuralları (state/growth.md) burada özetlendi; Beyoğlu'na özel rakamlar ilk 2 haftada Beyoğlu verisiyle öğrenilecek.
 
@@ -9,7 +9,8 @@ Kocaeli'nin genel kuralları (state/growth.md) burada özetlendi; Beyoğlu'na ö
 - 25.11 kesin veri: erişim 12.500 (%99,96 takip etmeyen), görüntülenme 14.304, 43 paylaşım, 13 kayıt, 146 etkileşen. 26.11 sonu: 106 takipçi (2 günde +106). 26.11 gün içi hesap erişimi yalnızca 744 (önbellek, eksik olabilir); ilk gün öneri patlaması 2. gün sürmedi. [VERİ, n=2 gün]
 - 27.11-01.12 paylaşım yok (görevler limit hatasıyla kesildi): erişim günde 9-18'e düştü, 6 günde +6 takipçi. 02.12 paylaşım dönünce erişim 6.438 (%99,5 takip etmeyen), 45 paylaşım, 128 takipçi (+16). Büyüme tamamen düzenli Reels'e bağlı. [VERİ]
 - 03.12: tek Reels (Kasımpaşa kupa sonucu) + hafta sonu karuseli → erişim 605'e düştü (02.12: 7.572), 135 takipçi. Haber olmayan gün = erişim yok. [VERİ]
-- Projeksiyon (tahmin, 9 güne dayanıyor): paylaşım olan günlerde ortalama ~+15-40 takipçi; kesintisiz paylaşımla 1. ayda (25.12) 400-700, 1.000'e Ocak sonu-Şubat. İlk tahmin (1. ayda 600-1.000) paylaşım kesintisi nedeniyle düşürüldü. Kocaeli aynı hafta 1.109→1.122. İlk 3 sn tutma (atlama oranı) en büyük kaldıraç.
+- 04.12 11:00 → 09.12 03:00 2. üretim kesintisi: erişim 5-18/gün, takipçi 135'te kaldı. 09.12: 137 takipçi; 15 günde 11 gün ~0 erişim. Takipçinin %75'i tek günden (25.11 +102) geldi; diğer aktif günler +3/+19/+4. [VERİ]
+- Projeksiyon (TAHMİN, 09.12, 15 güne dayanıyor): gerçekleşen ortalama ~+4/gün (kesintiler dahil). Kesintisiz günde 3-4 Reels ile normal gün +5-20, fırtına/A olay günü +20-100 → 25.12 ~200-300, Aralık sonu ~250-350; 1.000 en erken Mart 2027. Kesintiler sürerse Aralık sonu ~150-180. Önceki tahmin (1. ayda 400-700) tutmadı, düşürüldü.
 - Haber hacmi (19–21.11 taraması): 3 günde ~7 video adayı (günde 2–3), çoğu asayiş; 1 tane A seviyesi (İstiklal yangını, tramvay durdu). [VERİ, n=3 gün]
 - Başlangıç temposu (kullanıcı 25.11.2026: "gerekirse günlük haber yayınını çoğalt"): günde en fazla 5 sabah Reels'i (yeterli doğrulanmış haber yoksa daha az) + varsa kesinti karuseli + 4 günlük hikâye (hava, altın, dolar, euro). Son dakika ayrıca. [ÖNERİ]
 
@@ -30,7 +31,7 @@ Kocaeli'nin genel kuralları (state/growth.md) burada özetlendi; Beyoğlu'na ö
 - İki Reels arasında EN AZ 60 dk (tercihen 2+ saat). Peş peşe atılan videolar erişimde çöküyor.
 - Aynı olay/maç sonucu için TEK Reels: destek/tebrik/sonuç videoları ayrı ayrı atılmaz (26.11: Beşiktaş tebrik 23.20 + sonuç 23.29 → ikincisi 0 erişim). Kullanıcı özel video istediyse sonuç videosu o gece atılmaz; skor hikâyeyle verilir. [VERİ]
 - Son dakika istisnadır; 60 dk içinde başka Reels atılmışsa sıradaki video bir sonraki slota kayar.
-- Başlangıç slotları: ~08:15 (sabah görevi, 1. video), 10:46, 12:46, 15:46, 18:46, 21:46 (saatlik görev; Kocaeli görevleriyle aynı dakikaya denk gelmesin diye :46). Beyoğlu için akşam slotlarının daha güçlü olması bekleniyor; 14 gün sonra saat bazlı erişimle güncellenecek. [ÖNERİ]
+- Başlangıç slotları: ~08:15 (sabah görevi, 1. video), 10:46, 12:46, 15:46, 18:46, 21:46 (saatlik görev; Kocaeli görevleriyle aynı dakikaya denk gelmesin diye :46). 14 günlük veride akşam slotu üstünlüğü görülmedi (n küçük, 2 kesinti); slotlar korunur, 23.12'de yeniden bak. [VERİ, n küçük]
 
 ## Keşfet'e uygunluk — ihlal etme [META]
 - Özgün içerik: kendi harita/animasyon videolarımız. Başkasının videosu, fotoğrafı, ekran görüntüsü yok.
@@ -57,17 +58,18 @@ Son: EN FAZLA 5 hashtag.
 - + konu (1): #sondakika / #istiklalcaddesi / #taksim / #sukesintisi / #elektrikkesintisi / #istanbuletkinlik
 - + semt (1): #galata #karaköy #cihangir #kasımpaşa #tarlabaşı #şişhane #tophane #hasköy #perşembepazarı
 
-## İlk veri gözlemleri (25-26.11, n=2 gün; 7 günde doğrula) [VERİ]
-- Reels yerelde 130-204 erişim; ulusal duygusal haber (Eskişehir şehit, kullanıcı isteği) 1.567 erişim, 55 beğeni, tüm yorumlar onda. Yerel kural değişmez; ulusal büyük olay yalnızca kullanıcı isterse.
-- Karuseller yalnızca takipçiye gidiyor (15-23 erişim). Kesinti/konser listesi karuseli Reels'in yerine geçmez; Reels + karusel hibriti korunur.
-- Atlama oranı yüksek (%59-68), ort. izlenme 3,6-7,2 sn. En iyi yerel: metro kapanışı (atlama %59, 7,2 sn); en kötü: elektrik kesintisi (atlama %68, 3,6 sn). İlk sahnede etkilenen kişiyi doğrudan söyle ("Taksim'de metro durmuyor") ve ilk 1 sn'de hareket/kırmızı kapanma görseli olsun. [ÖNERİ]
-- 26.11 en iyi: İstiklal Mahallesi elektrik kesintisi Reels'i 681 erişim (07.51'de, günün ilk videosu; dün aynı format 130). Fark: başlıkta tanınan yer adı "İstiklal" + erken saat. Kesinti başlığında mahalleden çok bilinen semt/cadde adı öne. [ÖNERİ, n=1]
-- Maç sonucu Reels'i en iyi tutma (n=3: FB, BJK, TS atlama %42-47, 9-17 sn; maç önü %65-69). Maç önü videosunu kısalt/azalt, sonuç videosunu koru. FB 1-0 atlama %44, ort. 17,4 sn (diğerleri %57-73, 3,7-7,2 sn). Skor ilk karede, kısa video tutuyor. "Bugün maç var" ön videoları zayıf (126-182 erişim, atlama %65-69). [VERİ, n=2]
-- Konser/etkinlik Reels'i (Tersane, 134 erişim, atlama %73) ve karuseller (3-34 erişim) şu an en zayıf. Karusel yalnızca takipçiye gidiyor; konser karuselini hikâyeyle destekle, Reels kotasını haber/ulaşıma ayır. [VERİ, n=2]
-- Hikâyeler takipçilerin ~%35'ine ulaşıyor (22-29); konser hikâyesinde çıkış 13/22 (en yüksek). Konser hikâyesinde tek öne çıkan konser + saat göster, liste değil. [ÖNERİ]
-- 02.12 fırtına/sarı kod Reels'i hesabın en iyi yerel haberi (1.830-2.768 erişim, 5-25 paylaşım, 7 kayıt, ort. 5,8-7,2 sn): HAVA UYARISI (sarı/turuncu kod, fırtına, kar) A seviyesi gibi hızla verilir; ilk cümlede etki (vapur iptali, rüzgâr km/sa). Lang Lang konser Reels'i atlama %88, 101 erişim (en kötü). Konser/etkinlik Reels'i n=2'de zayıf. [VERİ, n=1-2]
-- HAVA SÜREN OLAYDIR: sarı kod 3 Aralık akşamına kadar sürdüğü hâlde 03.12 sabahı hava/ulaşım gelişme videosu yapılmadı. Uyarı süresi devam eden hava olayında ertesi sabah GELİŞME videosu (yağış/rüzgâr ne durumda, vapur seferleri, ne zaman bitiyor) sabahın 1. videosu olur. [VERİ, n=1]
-- AYNI HABER TEK REELS: 02.12 13.04-13.06 arası aynı fırtına haberi 4 kez paylaşıldı (eşzamanlı görev çalışmaları). Meta kopya/özgün olmayan içerik tespiti hesabın önerilmesini düşürebilir; paylaşmadan hemen önce git fetch + breaking.json'ı yeniden oku, aynı topic varsa PAYLAŞMA. [VERİ]
+## Öğrenme dönemi sonuçları (25.11–09.12, 37 gönderi) [VERİ]
+- Erişimin %98-99,9'u takip etmeyenden: her şey öneriye bağlı; paylaşım olmayan gün erişim 5-18'e düşüyor. DÜZENLİ ÜRETİM 1 numaralı kural.
+- HAVA/ULAŞIM UYARISI en güçlü yerel format: fırtına Reels'leri 1.434-2.967 erişim, 5-25 paylaşım. Lodos vapur iptali (09.12, saat 09:53) 440, atlama %63. Süren hava olayında ertesi sabah gelişme videosu (03.12'de kaçırıldı).
+- MAÇ SONUCU en iyi tutma (n=6): atlama %42-50, ort. 6,6-22 sn (GS 3-3 22,1 sn, 1.390 erişim). Skor ilk karede, kısa; KORU.
+- "BUGÜN MAÇ VAR" en kötü tutma (n=6): atlama %59-68, ort. 3,1-6,5 sn, çoğu 129-189 erişim (09.12 kesinti sonrası tek video olduğu için 1.126). Kısa tut (≤15 sn), skor tahmini sorusu yorum getirmiyor (0 yorum).
+- KESİNTİ Reels'i 140-1.240; bilinen yer adı başlıkta (İstiklal 835, Taksim etiketli Kocatepe 1.240) iyi, tanınmayan mahalle (Yahya Kahya/Bülbül) 140. Kesinti başlığında semt/cadde adı (Taksim, İstiklal, Kasımpaşa) öne.
+- KARUSEL hiç çalışmıyor: 6-43 erişim (n=10), takip getirmedi. Kesinti/konser listesi karuseli yalnızca hizmet için; Reels'in yerine geçmez, ek emek harcama.
+- KONSER/ETKİNLİK Reels'i en zayıf: Tersane 173 (atlama %71), Lang Lang 122 (%84). Etkinlik yalnızca çok büyük isimde Reels; geri kalanı karusel+hikâye.
+- Ulusal duygusal haber (Eskişehir şehitler 1.648, 59 beğeni) ve kullanıcı istekli Beşiktaş tebrik (1.126) yerelden fazla erişti ama takip getirmedi; yerel kural değişmez.
+- Saat: veri az. Gece maç sonucu (00-03) ve sabah 07:30-08:00 kesinti iyi; 21:30 destek videosu zayıf. Akşam slot üstünlüğü KANITLANMADI. [VERİ, n küçük]
+- Aynı haber tek Reels: 02.12 fırtına 4 kopya (kopyalar 1.434-2.967 aldı ama Meta özgünlük riski). Paylaşımdan önce git fetch + breaking.json kontrolü.
+- Yorum çok az (15 günde ~7); soru cümleleri yorum getirmiyor. Paylaşma çağrısı ("... birine gönder") hava/kupa videolarında paylaşım getirdi; koru.
 
 ## Formatlar
 - Son dakika Reels (yangın, kaza, olay, ulaşım durması).

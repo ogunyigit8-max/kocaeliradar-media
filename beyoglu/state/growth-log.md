@@ -63,3 +63,13 @@ Büyüme analizi görevi her gece buraya tarihli kısa kayıt ekler (metrikler, 
 ## 08.12.2026 gecesi (09.12 03:05'te, API kesintisi sonrası kısa kayıt)
 - Kesinti sürüyor: 07-08.12'de Beyoğlu'da yeni medya yok. Hesap 135 takipçi (06-08.12 değişim 0). Erişim 07.12 5, 08.12 6. AEK-Galatasaray sonucu Beyoğlu'da paylaşılmadı (main'deki son commit Kocaeli tarafında).
 - Rakip/3b araştırması ve kod değişikliği yapılmadı. Bildirim yok (kesinti 08.12 22:00'de bildirildi). 14 günlük öğrenme dönemi özeti 09.12 gecesi çalıştırmasına bırakıldı.
+
+## 09.12.2026 gece — 14 günlük öğrenme dönemi sonu
+- Hesap: 137 takipçi (25.11: 77 açılış sonrası; günlük yeni: 25.11 +102, 26.11 +3, 02.12 +19, 03.12 +4, diğer günler 0-3). Erişim (kesin): 03.12 1.679, 04.12 352, 05-07.12 5-18, 08.12 1.533, 09.12 1.426 (gün içi; takip etmeyen %98). Kocaeli 09.12: 1.298 takipçi, erişim 4.902.
+- 09.12 medya: AEK 3-3 GS sonuç Reels 1.390 erişim, atlama %44,9, ort. 22,1 sn (hesabın en iyi tutması); lodos vapur Reels 440 (atlama %63,4, 4,9 sn, 2 paylaşım); LASK-FB maç önü 1.126 (atlama %59); konser karuseli 6. Hikâyeler 17-33 erişim, çıkış 0-8, paylaşım 0.
+- Güncellenen eski veriler: Kasımpaşa kupa 411 (17 paylaşım), 04.12 Kocatepe/Taksim kesinti 1.240, fırtına kopyaları 1.434/1.920/1.964/2.967.
+- ÖĞRENME DÖNEMİ SONUCU (growth.md "Öğrenme dönemi sonuçları" bölümü yeniden yazıldı): DOĞRULANDI → düzenli üretim tek kaldıraç (erişimin %98+ öneriden); hava/ulaşım uyarısı en güçlü yerel format; maç sonucu en iyi tutma (n=6, atlama %42-50); kesinti başlığında tanınan yer adı; karusel çalışmıyor (n=10, 6-43); konser Reels'i en zayıf; aynı haber tek Reels. ÇÜRÜDÜ/DEĞİŞTİ → akşam slot üstünlüğü kanıtlanmadı; projeksiyon (1. ayda 400-700) tutmadı, Aralık sonu ~250-350 (tahmin), 1.000 en erken Mart 2027. Maç önü videosu en kötü tutma (n=6, atlama %59-68) → kısaltılması önerisi growth.md'de.
+- Yorumlar (7 gün): yeni yorum yok (09.12 medyaları 0 yorum).
+- 3b: Doğrulanmış yeni algoritma değişikliği bulunmadı; "Your Algorithm" kontrolü ana akışa da geldi (https://hypebeast.com/2026/6/instagram-your-algorithm-puts-main-feed-controls-first) → caption'da konu kelimelerini düz yazma kuralı sürer. Edits'in "First Draft" otomatik kurgu aracı (https://www.digitaltrends.com/social-media/instagrams-new-editing-tool-first-draft-turns-your-clips-into-a-reel-in-seconds/) bizim otomatik akışımıza uygulanmaz. Rakip ölçümü ve Windsor list_actions bu gece yapılmadı.
+- Açıklayıcı video kontrolü: kare incelemesi yapılmadı; lodos videosu 09.12 sabahı hızlı verildi (gelişme kuralı uygulandı).
+- Kod değişikliği yok. Bildirim: öğrenme dönemi özeti (tek seferlik).
