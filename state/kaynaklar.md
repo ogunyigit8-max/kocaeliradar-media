@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 03.12 13:35: okunabildi → ozgunkocaeli.com.tr haber sayfası (Seka Tüneli kazası 13:02). Bayat → haberler.com/kocaeli (27.10 önbellek), sondakika.com/kocaeli-izmit (en yeni 24.11).
 - 03.12 17:35: okunabildi → haberler.com haber sayfası (4 Aralık okul tatili yok, 17:20). Okunamadı (client_error) → kocaelidenge.com.
 - 03.12 22:35: okunabildi → ozgunkocaeli.com.tr (son dakika listesi 18:22, okul tatili sayfası), haberler.com/kocaeli (güncel, 19:02).
 - 04.12 05:35: okunabildi → ozgunkocaeli.com.tr son dakika listesi (yalnızca 3.12 18:22'ye kadar, bayat) ve haber sayfası.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 09.12 08:40 (sabah): okunabildi → kocaelikentgazetesi.com (SEDAŞ listesi 07:23), sabirgazetesi.com (SEDAŞ listesi 02:10, eksik), golcukpostasi.com haber sayfaları, mavikocaeli.com.tr, ozgunkocaeli.com.tr (fırtına), gebzeyenigun.com, kocaelimeydan.com, 41havadis.com (bayat). Okunamadı (client_error) → seskocaeli, cagdaskocaeli, kocaelitv, iha.com.tr, gundemkocaeli, kocaelidenge, kocaelibarisgazetesi; PROVENANCE → golcukpostasi.com ana sayfa.
 - 09.12 09:35: okunabildi → haberler.com/kocaeli (kısmen güncel), sondakika.com/kocaeli-izmit (bayat, 6.12). Okunamadı (client_error) → istekocaeli.com.
 - 09.12 10:35: okunabildi → haberler.com/gebze (bayat, 8.12), haber41.com.tr, fotomac/ajansspor/aspor/haberturk (LASK-FB). Okunamadı (client_error) → seskocaeli.com, kocaeligundem.com.
+- 09.12 12:35: okunamadı (client_error) → ozgurkocaeli.com.tr (ana sayfa + haber), istekocaeli.com, kocaelitv.com.tr.
