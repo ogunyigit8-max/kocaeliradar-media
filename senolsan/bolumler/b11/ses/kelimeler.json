@@ -1,0 +1,772 @@
+{
+  "language_code": "tur",
+  "language_probability": 1.0,
+  "text": "Paketi açtın. İçinde yedi çentikli çatlak bir kask var. Yaşlı sen bembeyaz. \"Açmamalıydın. Yedinci gece başladı.\" Sokaktaki bütün lambalar aynı anda söndü. Pencerede bu akşamki sen el sallamayı bıraktı. Apartman kapısı açıldı. Karşında bu akşamki sen, elinde aynı paket. Sen kimsin? Gerçeği söyleyecek misin? Susacak mısın? Söyle ya da sus. Yaz. 12'nci bölümü çoğunluk yazar.",
+  "words": [
+    {
+      "text": "Paketi",
+      "start": 0.1,
+      "end": 0.52,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 0.52,
+      "end": 0.6,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "açtın.",
+      "start": 0.6,
+      "end": 1.02,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 1.02,
+      "end": 1.02,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "İçinde",
+      "start": 1.52,
+      "end": 1.96,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 1.96,
+      "end": 2.02,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "yedi",
+      "start": 2.02,
+      "end": 2.24,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 2.24,
+      "end": 2.32,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "çentikli",
+      "start": 2.32,
+      "end": 3.26,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 3.26,
+      "end": 3.36,
+      "type": "spacing",
+      "logprob": -0.11
+    },
+    {
+      "text": "çatlak",
+      "start": 3.36,
+      "end": 3.78,
+      "type": "word",
+      "logprob": -0.06
+    },
+    {
+      "text": " ",
+      "start": 3.78,
+      "end": 3.82,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "bir",
+      "start": 3.82,
+      "end": 3.94,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 3.94,
+      "end": 4.0,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "kask",
+      "start": 4.0,
+      "end": 4.32,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 4.32,
+      "end": 4.38,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "var.",
+      "start": 4.38,
+      "end": 4.62,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 4.62,
+      "end": 4.62,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "Yaşlı",
+      "start": 5.98,
+      "end": 6.38,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 6.38,
+      "end": 6.44,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "sen",
+      "start": 6.46,
+      "end": 6.66,
+      "type": "word",
+      "logprob": -0.01
+    },
+    {
+      "text": " ",
+      "start": 6.66,
+      "end": 6.7,
+      "type": "spacing",
+      "logprob": -0.03
+    },
+    {
+      "text": "bembeyaz.",
+      "start": 6.7,
+      "end": 7.38,
+      "type": "word",
+      "logprob": -0.02
+    },
+    {
+      "text": " ",
+      "start": 7.38,
+      "end": 7.42,
+      "type": "spacing",
+      "logprob": -0.18
+    },
+    {
+      "text": "\"Açmamalıydın.",
+      "start": 7.42,
+      "end": 8.98,
+      "type": "word",
+      "logprob": -0.03
+    },
+    {
+      "text": " ",
+      "start": 8.98,
+      "end": 8.98,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "Yedinci",
+      "start": 9.54,
+      "end": 9.96,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 9.96,
+      "end": 10.0,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "gece",
+      "start": 10.02,
+      "end": 10.26,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 10.26,
+      "end": 10.3,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "başladı.\"",
+      "start": 10.3,
+      "end": 10.92,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 10.92,
+      "end": 10.92,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "Sokaktaki",
+      "start": 12.36,
+      "end": 12.94,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 12.94,
+      "end": 13.0,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "bütün",
+      "start": 13.0,
+      "end": 13.38,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 13.38,
+      "end": 13.44,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "lambalar",
+      "start": 13.44,
+      "end": 13.96,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 13.96,
+      "end": 14.32,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "aynı",
+      "start": 14.34,
+      "end": 14.58,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 14.58,
+      "end": 14.64,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "anda",
+      "start": 14.64,
+      "end": 14.88,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 14.88,
+      "end": 14.96,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "söndü.",
+      "start": 14.96,
+      "end": 15.44,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 15.44,
+      "end": 15.44,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "Pencerede",
+      "start": 16.8,
+      "end": 17.42,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 17.42,
+      "end": 17.46,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "bu",
+      "start": 17.46,
+      "end": 17.54,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 17.54,
+      "end": 17.62,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "akşamki",
+      "start": 17.62,
+      "end": 18.54,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 18.54,
+      "end": 18.64,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "sen",
+      "start": 18.64,
+      "end": 18.98,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 18.98,
+      "end": 19.08,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "el",
+      "start": 19.1,
+      "end": 19.28,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 19.28,
+      "end": 19.38,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "sallamayı",
+      "start": 19.38,
+      "end": 19.92,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 19.92,
+      "end": 19.96,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "bıraktı.",
+      "start": 19.96,
+      "end": 20.6,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 20.6,
+      "end": 20.6,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "Apartman",
+      "start": 22.34,
+      "end": 22.9,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 22.9,
+      "end": 22.96,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "kapısı",
+      "start": 22.96,
+      "end": 23.3,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 23.3,
+      "end": 23.38,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "açıldı.",
+      "start": 23.38,
+      "end": 23.9,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 23.9,
+      "end": 24.0,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "Karşında",
+      "start": 25.38,
+      "end": 25.9,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 25.9,
+      "end": 25.92,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "bu",
+      "start": 25.92,
+      "end": 26.0,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 26.0,
+      "end": 26.08,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "akşamki",
+      "start": 26.08,
+      "end": 26.62,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 26.62,
+      "end": 26.72,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "sen,",
+      "start": 26.72,
+      "end": 26.96,
+      "type": "word",
+      "logprob": -0.1
+    },
+    {
+      "text": " ",
+      "start": 26.96,
+      "end": 27.42,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "elinde",
+      "start": 27.42,
+      "end": 27.86,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 27.86,
+      "end": 27.98,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "aynı",
+      "start": 27.98,
+      "end": 28.24,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 28.24,
+      "end": 28.3,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "paket.",
+      "start": 28.3,
+      "end": 28.8,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 28.8,
+      "end": 28.8,
+      "type": "spacing",
+      "logprob": -0.02
+    },
+    {
+      "text": "Sen",
+      "start": 29.24,
+      "end": 29.52,
+      "type": "word",
+      "logprob": -0.02
+    },
+    {
+      "text": " ",
+      "start": 29.52,
+      "end": 29.62,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "kimsin?",
+      "start": 29.62,
+      "end": 30.18,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 30.18,
+      "end": 30.2,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "Gerçeği",
+      "start": 31.56,
+      "end": 32.02,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 32.02,
+      "end": 32.1,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "söyleyecek",
+      "start": 32.1,
+      "end": 32.659,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 32.659,
+      "end": 32.7,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "misin?",
+      "start": 32.7,
+      "end": 33.04,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 33.04,
+      "end": 33.04,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "Susacak",
+      "start": 33.54,
+      "end": 34.1,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 34.1,
+      "end": 34.14,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "mısın?",
+      "start": 34.14,
+      "end": 34.56,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 34.56,
+      "end": 34.56,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "Söyle",
+      "start": 35.52,
+      "end": 36.4,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 36.4,
+      "end": 36.5,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "ya",
+      "start": 36.5,
+      "end": 36.62,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 36.62,
+      "end": 36.68,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "da",
+      "start": 36.68,
+      "end": 36.86,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 36.86,
+      "end": 37.02,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "sus.",
+      "start": 37.02,
+      "end": 37.38,
+      "type": "word",
+      "logprob": -0.03
+    },
+    {
+      "text": " ",
+      "start": 37.38,
+      "end": 37.46,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "Yaz.",
+      "start": 38.06,
+      "end": 38.46,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 38.46,
+      "end": 38.46,
+      "type": "spacing",
+      "logprob": -0.01
+    },
+    {
+      "text": "12'nci",
+      "start": 39.04,
+      "end": 39.76,
+      "type": "word",
+      "logprob": -0.02
+    },
+    {
+      "text": " ",
+      "start": 39.76,
+      "end": 39.8,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "bölümü",
+      "start": 39.8,
+      "end": 40.42,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 40.42,
+      "end": 40.52,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "çoğunluk",
+      "start": 40.52,
+      "end": 41.02,
+      "type": "word",
+      "logprob": 0.0
+    },
+    {
+      "text": " ",
+      "start": 41.02,
+      "end": 41.08,
+      "type": "spacing",
+      "logprob": 0.0
+    },
+    {
+      "text": "yazar.",
+      "start": 41.08,
+      "end": 41.56,
+      "type": "word",
+      "logprob": 0.0
+    }
+  ],
+  "transcription_id": "v7Y7VsJBWXkz2sJ5JYqM",
+  "audio_duration_secs": 41.8525625
+}

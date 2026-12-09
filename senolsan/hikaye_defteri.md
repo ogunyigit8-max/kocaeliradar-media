@@ -108,4 +108,4 @@ Yeni bölüm yazmadan önce bu dosyanın tamamı okunur. Tutarlılık şart: isi
 - Soru: Paketi yaşlı sene verecek misin, açacak mısın? VER / AÇ.
 - Reels: https://www.instagram.com/reel/Dgfgiq3h8Go/ (hikaye de paylaşıldı). Tahmin ustası: yok (9. bölüme tahmin gelmedi).
 - Açık sırlar: gün doğarsa ne olur (yedinci tekrar mı), penceredeki "bu akşamki Emre" ile karşılaşırsa ne olur, yaşlı Emre paketi neden istiyor, paketin içinde ne var, öteki Emre neden peşlerinde.
-- Sonuç: (bekleniyor)
+- Sonuç: oy gelmedi (VER 0, AÇ 0; 9.12 17:00 itibarıyla). Hikayeyi daha gerilimli ilerleten AÇ seçildi, Emre paketi açtı. (4.12-8.12 arası bölüm çıkmadı, 11. bölüm 9.12'de geldi.)
