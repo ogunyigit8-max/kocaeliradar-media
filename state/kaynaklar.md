@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 09.12 04:35: okunabildi → mavikocaeli.com.tr haber sayfası, haberler.com haber sayfası, ozgunkocaeli.com.tr (okul tatili). Okunamadı (client_error) → seskocaeli.com, demokratkocaeli.com, cagdaskocaeli.com.tr.
 - 09.12 05:35: okunabildi → ozgunkocaeli.com.tr (okul tatili, 8.12 15:50). Okunamadı (client_error) → demokratkocaeli.com.
 - 09.12 08:40 (sabah): okunabildi → kocaelikentgazetesi.com (SEDAŞ listesi 07:23), sabirgazetesi.com (SEDAŞ listesi 02:10, eksik), golcukpostasi.com haber sayfaları, mavikocaeli.com.tr, ozgunkocaeli.com.tr (fırtına), gebzeyenigun.com, kocaelimeydan.com, 41havadis.com (bayat). Okunamadı (client_error) → seskocaeli, cagdaskocaeli, kocaelitv, iha.com.tr, gundemkocaeli, kocaelidenge, kocaelibarisgazetesi; PROVENANCE → golcukpostasi.com ana sayfa.
 - 09.12 09:35: okunabildi → haberler.com/kocaeli (kısmen güncel), sondakika.com/kocaeli-izmit (bayat, 6.12). Okunamadı (client_error) → istekocaeli.com.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 09.12 20:35: okunabildi → haberler.com haber sayfası (okul tatili 17:30), ozgunkocaeli okul tatili sayfası, milligazete.com.tr haber sayfası. Okunamadı (client_error) → kocaelitv.com.tr, bugunkocaeli.com.tr, 24saatgazetesi.com.
 - 09.12 21:35: okunabildi → haberler.com okul tatili haberi (17:30); haberler.com/kocaeli eski kopya (27.10) döndü. Okunamadı (client_error) → karamursel.tv.
 - 09.12 22:35: okunabildi → haberler.com okul tatili haberi (17:30), haberler.com/kocaeli (20:41), ozgunkocaeli okul tatili sayfası (saklı kopya).
+- 10.12 01:32: okunabildi → haberler.com okul tatili haberi (00:35 güncel), ozgunkocaeli okul tatili sayfası (saklı kopya), golcukpostasi.com haber sayfası.
