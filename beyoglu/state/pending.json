@@ -183,10 +183,11 @@
      }
     ],
     "post_after": "16:00",
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
+    "story_done": true,
+    "post_done": true,
+    "posted_at": "2026-12-09T16:48:00+03:00",
+    "media_id": "18106174322561445",
+    "story_media_id": "18117253265175784"
    },
    "note": "09.12 sabah taramasında son 24 saatte doğrulanmış yeni Beyoğlu haberi ve planlı BEDAŞ/İSKİ kesintisi bulunamadı; haber videosu üretilmedi."
   }
