@@ -59,3 +59,7 @@ Büyüme analizi görevi her gece buraya tarihli kısa kayıt ekler (metrikler, 
 - 04.12 medya: elektrik kesintisi Reels 1.234 erişim (atlama %59,8, 0 paylaşım), kesinti karuseli 19, GS-Rize maç önü Reels 126 (atlama %60,5). Kasımpaşa kupa sonucu Reels 408'e çıktı. Hafta sonu etkinlik karuseli 12. GS-Rize maç sonucu paylaşılmadı (kesinti).
 - Bulgu: kesinti Reels'i haber olmayan günde bile 1,2K erişim aldı; mahalle+saat başlıklı kesinti videosu fırtınadan sonra en güçlü yerel format. Karuseller yine çok zayıf (12-19 erişim).
 - Rakip/3b araştırması ve kod değişikliği yapılmadı (kesinti sonrası kısa kayıt). Bildirim: sistem kesintisi.
+
+## 08.12.2026 gecesi (09.12 03:05'te, API kesintisi sonrası kısa kayıt)
+- Kesinti sürüyor: 07-08.12'de Beyoğlu'da yeni medya yok. Hesap 135 takipçi (06-08.12 değişim 0). Erişim 07.12 5, 08.12 6. AEK-Galatasaray sonucu Beyoğlu'da paylaşılmadı (main'deki son commit Kocaeli tarafında).
+- Rakip/3b araştırması ve kod değişikliği yapılmadı. Bildirim yok (kesinti 08.12 22:00'de bildirildi). 14 günlük öğrenme dönemi özeti 09.12 gecesi çalıştırmasına bırakıldı.
