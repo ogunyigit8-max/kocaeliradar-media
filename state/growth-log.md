@@ -274,3 +274,29 @@
 - Algoritma: 20.11–03.12 arası doğrulanmış sıralama değişikliği yok; tek yenilik 27.11 Instagram for TV (Hindistan, ilgi alanı "kanalları") — bizi etkilemiyor.
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ (son güncelleme 27.11) · https://metricool.com/instagram-news/ (değiştirilme 01.12)
 **Bildirilen:** yok (sessiz gün).
+
+## 2026-12-09 (Çar, ~23:30 TSİ) — günlük analiz (04–08.12 analizleri çalışmadı)
+**Hesap (Windsor.ai):** 1.298 takipçi (03.12 gece 1.240 → +58 / 6 gün). Yeni takipçi 03.12 +93 · 04.12 +9 · 05.12 +6 · 06.12 +1 · 07.12 +1 · 08.12 +8. Günlük erişim 03.12 15.875 · 04.12 2.006 · 05.12 284 · 06.12 291 · 07.12 316 · 08.12 3.023 · 09.12 4.902 (takip etmeyen %94, 80 paylaşım).
+- 2. ÜRETİM KESİNTİSİ: 04.12 12:34 (Maşukiye yol kapanması) → 09.12 03:42 (AEK-GS sonucu) arası hiç gönderi yok; git'te 04.12 ~13:50 – 08.12 22:00 arası görev commit'i yok (Beyoğlu büyüme görevi de aynı kesintiyi kaydetti ve bildirdi). Erişim ~300/gün'e, büyüme ~0'a indi; üretim dönünce erişim yine 3–5 bin.
+| Saat (TSİ) | İçerik | Erişim | Atlama | Ort. izl. | Payl.+Kayıt/Erişim |
+|---|---|---|---|---|---|
+| 03.12 08:08 | Kesinti Reels (güncel) | 17.301 | %45,4 | 10,4 | %2,4 |
+| 03.12 08:40 | Kesinti karuseli (güncel) | 428 | – | – | %3,5 (0 takip, 3 profil) |
+| 03.12 18:34 | İSU 22 km altyapı (güncel) | 2.290 | %48,7 | 7,3 | %0,3 |
+| 04.12 08:06 | Kesinti Reels "Gebze'de 9 mahalle, en uzun Kandıra Pınarlı 9 saat" | 1.516 | %55,8 | 7,9 | %1,0 |
+| 04.12 08:38 | Kesinti karuseli | 303 | – | – | %0,7 (2 TAKİP, 4 profil) |
+| 04.12 10:43 | Bugün maç var GS-Rize | 1.179 | %58,6 | 5,8 | %0 |
+| 04.12 12:34 | Kartepe Maşukiye yol 7 gün kapalı | 397 | %62,8 | 5,1 | %0 |
+| 09.12 03:42 | AEK 3-3 GS sonucu | 1.404 | %49,2 | 9,8 | %0 |
+| 09.12 08:19 | Kesinti Reels "8 ilçede, en uzun 8 saat" (erken) | 3.601 | %51,2 | 11,2 | %3,2 (101 payl.) |
+| 09.12 08:51 | Kesinti karuseli (erken) | 167 | – | – | %0,6 (0 takip) |
+| 09.12 10:37 | Bugün maç var LASK-FB | 173 | %55,6 | 6,7 | %0 |
+| 09.12 12:33 | Bugün fırtına, rüzgar 90 km | 1.388 | %56,8 | 5,7 | %0,3 |
+| 09.12 15:34 | Valilik: dolandırıcılara dikkat (erken) | 1.364 | %50,4 | 5,2 | %0,1 |
+- Bulgular: (1) "en uzun" başlıkta yer adı olmadan (09.12) kesinti Reels'i yine en iyi video ama 03.12'nin çok altında; viral günün ertesi (04.12) benzer kalıp 1,5 bin → art arda tekrar kuralı tekrar doğrulandı; growth.md'ye "en uzun + YER ADI şart" eklendi. (2) İlk karusel takipleri (04.12: 2). (3) "Bugün" fırtına uyarısı atlama %56,8 — "bugün" hava zayıflığı sürüyor. (4) Sabah maç programı 173 (aynı tip 04.12 1,2 bin).
+- Yorumlar (7 gün, 4): hepsi kesinti Reels'inde mahalle/ilçe kontrolü ("beylikbağı yok", "Derince", "Yook") — soru/şikâyet/doğruluk itirazı yok.
+- Hikâye/kitle verisi çekilmedi (Pazar değil). Rakip: hypeauditor @kocaeligundem sayfası okunamadı (client error) — rakam yok.
+- Algoritma: 02.12.2026 etiketsiz gerçekçi AI içeriği öneri uygunluğunu kaybediyor (keywordseverywhere, son güncelleme 06.12) — harita/simülasyon videolarımızı etkilemiyor; growth.md Keşfet bölümüne not eklendi. Metricool'da 28.11 sonrası tarihli değişiklik yok.
+- Kod değişikliği yok (kalite sinyali yok; kesinti sonrası kota korunuyor). growth.md 137 → 131 satır (hashtag/kaçınılacaklar sıkıştırıldı).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://metricool.com/instagram-news/
+**Bildirilen:** yok (kesinti Beyoğlu görevince zaten bildirildi; yeni karar gerektiren öneri yok).

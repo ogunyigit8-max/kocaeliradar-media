@@ -1,14 +1,14 @@
 # Kocaeli Radar — Büyüme Kuralları (güncel)
-Son güncelleme: 2026-12-03 (Perşembe) gece. Diğer görevler bu dosyayı okuyup uygular.
+Son güncelleme: 2026-12-09 (Çarşamba) gece. Diğer görevler bu dosyayı okuyup uygular.
 Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KAYNAK] 3. taraf veri · [ÖNERİ] test edilecek.
 
 ## Durum ve hedef
-- 03.12 gece: 1.240 takipçi (02.12 gece 1.122 → +118 / ~1 gün). 02.12 +50 (günlük erişim 7,3 bin, takip etmeyen %94); 03.12 erişim 14,4 bin, 318 paylaşım. [VERİ]
-- 27.11–01.12 üretim durdu (kullanım limiti) → erişim 119–259/gün, büyüme 0. Üretim dönünce 2 günde toparlandı: hesap öneriden düşmemişti; ANA KALDIRAÇ DÜZENLİ ÜRETİM. [VERİ]
-- 03.12 08:08 kesinti Reels'i (6 ilçe, "en uzun Gebze Tatlıkuyu 8 saat") 16,6 bin erişim, 379 paylaşım + 34 kayıt (%2,5), atlama %45,5, 10,4 sn → serinin 2. en iyisi. Aynı gün diğer Reels 438–1.856. [VERİ]
-- Seyir: 15.11 ~107 → 18.11 511 → 22.11 846 → 25.11 1.052 → 26.11 1.109 → 02.12 1.122 → 03.12 1.240. Viral gün (20 bin+ erişim) +150–270; normal aktif gün +30–80; paylaşımsız gün ~0. [VERİ]
+- 09.12: 1.298 takipçi (03.12 gece 1.240 → +58 / 6 gün ≈ +10/gün). Günlük yeni: 03.12 +93 · 04.12 +9 · 05.12 +6 · 06–07.12 +1 · 08.12 +8. [VERİ]
+- 2. ÜRETİM KESİNTİSİ: 04.12 12:34 → 09.12 03:42 hiç gönderi yok (tüm görevler durdu; ilki 27.11–01.12). Erişim 284–316/gün'e indi, büyüme ~0. Üretim dönünce erişim yine 3–5 bin/gün → hesap öneriden düşmüyor; ANA KALDIRAÇ DÜZENLİ ÜRETİM. [VERİ]
+- 03.12 08:08 kesinti Reels'i ("6 ilçede, en uzun Gebze Tatlıkuyu 8 saat") 17,3 bin erişim, 388 paylaşım + 33 kayıt, atlama %45,4, 10,4 sn. [VERİ]
+- Seyir: 15.11 ~107 → 22.11 846 → 25.11 1.052 → 02.12 1.122 → 03.12 1.240 → 09.12 1.298. Viral gün +90–270; normal aktif gün +30–80; paylaşımsız gün ~0. [VERİ]
 - Düzenli paylaşım ana kaldıraç: 2,1 mn gönderi analizinde haftada 3–5 gönderi 1–2'ye göre takipçi büyüme hızını ~2 kat, 10+ ~5 kat; gönderisiz haftalar hesabın kendi ortalamasının altında büyüyor (korelasyon). [KAYNAK: Buffer 2025]
-- Projeksiyon (TAHMİN, 03.12): günde 3–4 Reels sürerse ~+30–60/gün, haftada 1 viral kesinti günü +100–150 → 2.000 ≈ 15–25.12; Aralık sonu ~2–2,5 bin. Üretim yine aksarsa 1.300–1.400. 06.12'de yeniden hesapla. [VERİ+TAHMİN]
+- Projeksiyon (TAHMİN, 09.12): 18 günde 2 kesinti (9 gün kayıp) → gerçekleşen ort. ~+10/gün. Kesintisiz günde 3–4 Reels + haftada 1 viral gün: ~+40/gün → Aralık sonu ~1.900–2.100, 2.000 ≈ 28.12–05.01. Kesintiler sürerse Aralık sonu ~1.450–1.550. [VERİ+TAHMİN]
 - En iyi video: 21.11 08:01 kesinti Reels'i 28,7 bin erişim, 459 paylaşım. Hedefler: ilk 3 sn atlama < %40, ort. izlenme ≥ 10 sn, paylaşım+kayıt/erişim ≥ %1. [VERİ]
 
 ## Kitle (Instagram Insights, 22.11, 664 takipçi kırılımı) [VERİ]
@@ -19,7 +19,8 @@ Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KA
 - Hikâye: 22.11 erişim 33–80, paylaşım 0 (21.11 19–452 (en iyi 2 hikâye 404/452 — viral gün takipçi artışıyla), paylaşım hep 0) → büyüme kanalı değil, takipçiye hatırlatma. [VERİ]
 
 ## Karusel + kesinti Reels (HİBRİT — 20.11 kullanıcı onayı, veriye göre)
-- 03.12 [VERİ]: kesinti Reels 16,6 bin / 379 paylaşım; aynı günün karuseli 362 erişim, 15 paylaşım (%4,1 — karuselin en iyi oranı), 0 takip, 2 profil. Karusel toplamı (9 adet, 20.11–03.12): 0 takip → karusel hizmet, büyüme Reels'ten.
+- Karusel [VERİ]: 03.12 428 erişim/15 paylaşım/0 takip; 04.12 303/2 payl./İLK 2 TAKİP (4 profil); 09.12 167 (erken). 11 karuselde toplam 2 takip → karusel hizmet, büyüme Reels'ten.
+- Kesinti Reels başlığı [VERİ]: "en uzun" yazıldıysa YER ADI şart. 09.12 "8 ilçede, en uzun 8 saat" (yer yok) 3,6 bin (~16 sa) vs 03.12 "en uzun Gebze Tatlıkuyu 8 saat" 17,3 bin. 04.12 (viral günün ertesi, benzer kalıp) 1,5 bin → art arda tekrar kuralı yine doğrulandı.
 - Şablon yorulması GÜNLÜK tekrarla ilgili: "N ilçede, en uzun X 8 saat" 23→25.11 art arda 6,4→1,7 bin düştü, ama 6 günlük aradan sonra (03.12) aynı kalıp 16,6 bin aldı. Kural: aynı başlık kalıbını iki gün üst üste KULLANMA; dönüşümlü açılar: (a) en uzun kesinti "en uzun Gebze Tatlıkuyu 8 saat", (b) en kalabalık ilçe+mahalle sayısı "Darıca'da 10 mahallede elektrik yok", (c) mahalle adı önde "Nenehatun ve Kazımkarabekir 09.30-17.00". (c-saat) "sabah 9'dan akşam 5'e" 26.11'de zayıftı (373). [VERİ]
 - Kesinti günlerinde sabah 1. video KISA KESİNTİ REELS'i (18–25 sn, 3–4 sahne, outage sim): ilk sahnede ilçe sayısı + en uzun/en kalabalık kesinti, her gün FARKLI açı (dünkü başlığı tekrarlama), son sahne "Tüm mahalle listesi profilimizde". Keşfet erişimi buradan gelir.
 - Tam mahalle listesi AYRICA karusel (Reels'ten ≥30 dk sonra) — takipçiye ve aramaya hizmet; büyüme kanalı değil.
@@ -30,7 +31,7 @@ Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KA
 - Ölçüm: karuselde media_follows / media_profile_visits ölçülebiliyor (Reels'te değil) → hangi içeriğin takip getirdiğini buradan öğren.
 
 ## Yorumlar
-- 25.11: yorum cevapları başladı (okul tatili sorusuna "Valilik açıklarsa ilk buradan" — iyi). "Takip ettim sende beni et" tipi takip-takas yorumlarına cevap/takip YOK (spam sayılır, kitle kalitesini bozar). [ÖNERİ]
+- Takip-takas yorumlarına ("takip ettim sende beni et") cevap/takip YOK (spam). 03–09.12: 4 yorum, hepsi kesinti Reels'inde mahalle/ilçe kontrolü ("beylikbağı yok", "Derince", "Yook"). [VERİ+ÖNERİ]
 - Kötü hava günlerinde en çok sorulan: okul tatili (22–23.11, n=2). Valilik kararı çıkarsa (A) hemen ver; çıkmadıysa caption'da "Valilikten okul tatili kararı henüz yok" yaz. Kesinti Reels'inde mahalle adı geçen yorumlar ("bide tam Nenehatun") → kalabalık mahalle adı ilk sahnede tutuyor. [VERİ]
 - 21.11 viral kesinti Reels'inde 13 yorum: "Nenehatun var mı", "Erenler var mı" (mahalle sorusu → cevap: "Tam liste profildeki kaydırmalı gönderide"), "kesilmedi / gitti" durum bildirimi, ve "Bugün yerine tarih deseniz daha iyi olur" → ekrandaki başlıkta ve ilk cümlede "bugün" yerine/yanında TARİH yaz ("21 Kasım'da 10 ilçede…"); video ertesi gün de öneriliyor. [VERİ n=1 + ÖNERİ]
 - Yorumlardaki SORULARA kısa, doğrulanmış, nazik cevap (ör. "Derince'de bugün Çenedağ ve Çınarlı'da 09.00-17.00; net bilgi SEDAŞ 186"); hakaret/polemik/siyasete cevap yok. Kesinti iptal/kayma şikâyeti ("Yoo kesilmedi", "kesilmedi?") tekrarlıyor → caption'da "SEDAŞ planı; çalışma iptal/kayabilir" notu ekle. [VERİ + ÖNERİ] Otomatik cevap HENÜZ AKTİF DEĞİL — kullanıcının açık onayı bekleniyor. [ÖNERİ]
@@ -49,6 +50,7 @@ Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KA
 - Siyasi içerik (yasa, seçim, hükümet, parti tartışmaları) takip etmeyenlere varsayılan olarak ÖNERİLMEZ. Belediye haberini "hizmet/etki" açısıyla ver (yol, su, ulaşım, kesinti), siyasi polemik/demeç yapma. [META]
 - Tıklama tuzağı, etkileşim dilenciliği ("beğen, takip et, paylaş" zorlaması), yanıltıcı başlık öneri dışı bırakılır. [META]
 - Görünür başka uygulama filigranı yok. 3 dakikadan uzun Reels yok. [META]
+- 02.12.2026: etiketsiz GERÇEKÇİ yapay zekâ içeriği öneri uygunluğunu kaybediyor; AI fotoğraf etiket ister. Harita/simülasyon videolarımız ("TEMSİLİ CANLANDIRMA" etiketli) etkilenmez; gerçekçi AI görsel kullanılırsa Instagram'ın AI etiketini aç. [META, ikincil: keywordseverywhere 06.12]
 - Tazelik: önerilen Reels'in ~%45'i 1 günden yeni (Meta 3. çeyrek 2026 bilançosu) → haberi aynı gün, mümkünse ilk saatlerde ver; dünkü haberi ertesi gün yeniden paketleme. [META]
 - Profesyonel panel > Hesap Durumu'nu haftada bir kontrol et (kullanıcıya hatırlat).
 
@@ -64,8 +66,7 @@ Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KA
 
 ## Hook kuralları (ilk sahne, ilk 2 sn)
 - İlk karede başlık tam görünür (news.py yapıyor); EN ÇARPICI SAYI/ETKİ ilk sahnede. [VERİ: sayılı başlıklar en düşük atlama]
-- İlk cümle doğrudan olay: "Gebze'de 19 kişi yaralandı." Selamlama/giriş YOK.
-- Rutin içerikte hook = değişim veya etki ("Yarın sabah yağmur, işe gidiş saatine denk geliyor").
+- İlk cümle doğrudan olay: "Gebze'de 19 kişi yaralandı." Selamlama/giriş YOK. Rutin içerikte hook = değişim/etki ("Yarın sabah yağmur, işe gidiş saatine denk geliyor").
 - Toplam süre 20–35 sn; 35 sn'yi geçme (18.11 elektrik 38,8 sn: atlama %47, 2,2 bin erişim). [VERİ zayıf + ÖNERİ]
 - Konuşma ilk 3 sn'de başlamalı (news.py 0,3 sn'de başlatıyor ✓): Emplifi çalışmasına göre ilk 3 sn'de konuşma 10 sn tutmayı ~%25 artırıyor (ikincil: Social Media Today, Mar 2026). [KAYNAK]
 - Hook'ta izleyiciye doğrudan soru/etki: "Mahallen listede mi?" gibi ilk 2 sn'de kişisel bağ kur; liste okuma ile açma. [ÖNERİ]
@@ -79,13 +80,9 @@ Kaynak: "Kaynak: AA, DHA" — her zaman.
 Son: hashtag seti (EN FAZLA 5 etiket — Instagram Aralık 2025'ten beri gönderi başına 5 hashtag sınırı uyguluyor).
 
 ## Hashtag setleri (TOPLAM ≤5; her sete EN İLGİLİ TEK İLÇE etiketi eklenir: #izmit #gebze #darıca #çayırova #dilovası #körfez #derince #gölcük #karamürsel #başiskele #kartepe #kandıra)
-- Son dakika: #kocaeli #kocaeliradar #sondakika #kocaelihaber + ilçe
-- Trafik/ulaşım: #kocaeli #kocaeliradar #kocaelitrafik #d100 + ilçe (TEM ise #tem)
-- Ekonomi: #kocaeli #kocaeliradar #ekonomi #kocaeliesnaf + ilçe
-- Hava: #kocaeli #kocaeliradar #havadurumu #kocaelihavadurumu + ilçe
-- Belediye/hizmet: #kocaeli #kocaeliradar #kocaelibüyükşehir #kocaelihaber + ilçe
-- Kesinti/servis: #kocaeli #kocaeliradar #elektrikkesintisi (veya #sukesintisi) + ilçe
-- Spor: #kocaeli #kocaeliradar #kocaelispor + ilçe
+Hepsi #kocaeli #kocaeliradar + ilçe ile başlar; ek etiketler:
+- Son dakika: #sondakika #kocaelihaber · Trafik: #kocaelitrafik #d100 (TEM ise #tem) · Ekonomi: #ekonomi #kocaeliesnaf
+- Hava: #havadurumu #kocaelihavadurumu · Belediye: #kocaelibüyükşehir #kocaelihaber · Kesinti: #elektrikkesintisi (veya #sukesintisi) · Spor: #kocaelispor
 - Hashtag dağıtım kanalı değil, konu etiketi. Instagram sınırı 5: 6+ etiket yazma (17.11 elektrik ve fırtına caption'larında 6 vardı). Birden çok ilçe varsa ilçe adlarını caption metninde düz yaz (arama caption'ı okur). [KAYNAK: Social Media Today/Business Today, Ara 2025]
 
 ## En iyi paylaşım saatleri
@@ -97,13 +94,13 @@ Son: hashtag seti (EN FAZLA 5 etiket — Instagram Aralık 2025'ten beri gönder
 2. Halkı etkileyen ekonomik/yerel veri (esnaf, kira, fiyat DEĞİŞİMİ) [VERİ: en çok paylaşım+kayıt]
 3. Servis: elektrik/su kesintisi, yol kapanması, resmî uyarılar [VERİ: 17.11 elektrik 6,7 bin erişim/52 paylaşım; fırtına uyarısı 3,4 bin]
 4. Seri formatlar: "Kocaeli'de bugün: 3 başlık" (sabah), "Akşam trafik/yol durumu" — alışkanlık yaratır. [ÖNERİ]
-- Tekrarlayan günlük format yorulması: elektrik kesintisi 17.11 9,1 bin → 18.11 2,4 bin → 19.11 1,9 bin (atlama %43→%47→%55). [VERİ, n=3, doğrulandı] Günlük kesintiyi her gün 1. video yapma; yalnızca geniş/uzun (≥5 ilçe veya ≥8 saat, ya da kalabalık ilçe Gebze/İzmit merkez) ise ver, başlığı her gün farklı açıyla kur (en uzun kesinti/en kalabalık mahalle önde). [VERİ, n=2]
+- Tekrarlayan günlük format yorulması: elektrik kesintisi 17.11 9,1 bin → 18.11 2,4 bin → 19.11 1,9 bin (atlama %43→%47→%55). [VERİ, n=3, doğrulandı] Günlük kesintiyi her gün 1. video yapma; yalnızca geniş/uzun (≥5 ilçe veya ≥8 saat, ya da kalabalık ilçe Gebze/İzmit merkez) ise ver, başlığı her gün farklı açıyla kur (en uzun kesinti/en kalabalık mahalle önde). [VERİ, n=2] Aynı gün aynı konuyu iki kez Reels yapma (yalnızca yeni gelişme varsa).
 - Paylaşım üretmeyen konular: baraj doluluk (0 paylaşım, 1,7 bin), spor maç önü (2 paylaşım) → bilgi iyi ama "birine gönder" sebebi yok. Servis/uyarı haberleri (elektrik, hat değişikliği, fırtına) paylaşımın asıl kaynağı (Darıca hatları %1,7 paylaşım+kayıt/erişim, en iyi oran). [VERİ]
+- 09.12 [VERİ]: "bugün fırtına 90 km" 1,4 bin, atlama %56,8, 2 paylaşım; Valilik dolandırıcılık uyarısı 1,4 bin; sabah 10:37 maç programı 173 (04.12'de 1,2 bin) → maç önü videosu zayıf; maç sonucu (gece) 1,4 bin ama 0 paylaşım.
 - Hava: "yarın/bu gece" uyarısı + durumsal gönder çağrısı en iyi oran (19.11 17:38 fırtına 5,3 bin, 91 paylaşım; 22.11 18:38 %2,1); "bugün" uyarıları atlama %53–60, genel sıcaklık tahmini %65,6 → hava yalnız uyarı (fırtına/sağanak/kar) ve olaydan ÖNCEKİ akşam; ilk sahnede etkilenen saat/yer ve eşik. [VERİ]
 - Okul/MEB takvimi gibi "yarın ne değişiyor" aile haberi: 22.11 12:34 "yarın okul var" 2,3 bin erişim, 55 paylaşım + 10 kayıt = %2,9 paylaşım+kayıt/erişim → haftanın EN İYİ oranı. Aile/okul (tatil, servis, takvim) haberleri öncelikli. [VERİ n=1]
 - Akaryakıt fiyatı zayıf: 16.11 273 erişim, 21.11 benzin indirimi 360 erişim (viral videodan 3,5 sa sonra) → yalnızca büyük değişimde (≥2 TL) ve 1. video değilse kısa ver. Maç sonucu da paylaşım getirmedi (21.11 2-2: 1,1 bin, 0 paylaşım; maç önü 1,4 bin) → spor haftada 1. [VERİ]
 - Kurumsal denetim/istatistik haberleri (servis denetimi 19.11: 1,3 bin, 1 paylaşım) ve Kocaeli'ye özgü olmayan ulusal düzenlemeler (23.11 tapuda güvenli ödeme: 295 erişim, atlama %59,5) zayıf → ulusal haberi yalnızca Kocaeli'den somut rakam/yerle ver. [VERİ]
-- Aynı gün aynı konuyu iki kez Reels yapma (19.11 iki fırtına videosu); ikinci kez yalnızca yeni gelişme varsa. [VERİ + ÖNERİ]
 - Kocaeli dışı ulusal/spor içerik (25.11) [VERİ]: Eskişehir şehit haberi 1,3 bin erişim, atlama %74,6, 0 paylaşım; GS–Aston Villa sonucu 1,2 bin / 0 paylaşım; FB maç programı 1,1 bin / 1 paylaşım. Aynı akşam Kocaeli'ye özgü İzmit kurşunlama/tutuklama 2,0 bin, 27 paylaşım (2 dk önce atılan öğretmen konutu 212'de kaldı). Kocaeli'ye özgü haber her zaman önce; ulusal haber yalnızca kullanıcı isteğiyle ve Kocaeli açısıyla.
 - Fatura/zam (hane bütçesi): 27.11 'suya %25 zam, 1 Ocak'ta' 1.386 erişim, 21 paylaşım (%1,5) — erişimin çöktüğü günde bile paylaşım aldı; atlama %60 → ilk sahnede kişisel etkiyi ver ('faturanız ne kadar artacak'). [VERİ n=1]
 - 03.12 [VERİ]: İSU 'Gebze, Darıca, Çayırova'ya 22 km altyapı: hangi mahalleler?' 1.856 erişim (atlama %49) — mahalle adı listeli belediye hizmet haberi tutuyor; 'Pazartesi karla karışık yağmur' (4 gün önceden) 515; otoyolda ters yön alkollü çekici 438, 0 paylaşım. Kar/hava uyarısını olaydan ÖNCEKİ akşam ver.
@@ -119,13 +116,10 @@ Son: hashtag seti (EN FAZLA 5 etiket — Instagram Aralık 2025'ten beri gönder
 
 ## Rakip/örnek sayfalar (izlenecek)
 - Ulusal: @bpthaber (~3,2 mn), @trthaber (~3,15 mn, ER %0,16), @tvahaber (~1,74 mn), @tvgundemi (~569 bin, ER %0,85), @sondakika.turkiye (~340 bin, ER %0,69).
-- Yerel: @kocaeligundem (doğrudan rakip; analiz siteleri 17–24.11 okunamadı, rakam yok), @igdir_havadis (~54,6 bin), @polatlihaberleri (~50,7 bin), @hayaleturkcom (Bursa, ~24,6 bin). Kaynak: socialveins/livecounts (Nisan 2026). [KAYNAK]
+- Yerel: @kocaeligundem (doğrudan rakip; analiz siteleri 17.11–09.12 okunamadı (hypeauditor da), rakam yok), @igdir_havadis (~54,6 bin), @polatlihaberleri (~50,7 bin), @hayaleturkcom (Bursa, ~24,6 bin). Kaynak: socialveins/livecounts (Nisan 2026). [KAYNAK]
 
 ## Kaçınılacaklar
-- Peş peşe Reels (min. 60 dk kuralı).
-- Clickbait, abartı, doğrulanmamış bilgi, kaynaksız haber; siyasi polemik.
-- Başkasının videosunu yeniden yüklemek; görünür filigran.
-- 3 dk'dan uzun Reels; 5'ten fazla / alakasız hashtag.
+- Peş peşe Reels (min. 60 dk); clickbait, abartı, doğrulanmamış/kaynaksız haber, siyasi polemik; başkasının videosunu yeniden yüklemek, görünür filigran; 3 dk'dan uzun Reels; 5'ten fazla/alakasız hashtag; etiketsiz gerçekçi yapay zekâ görseli.
 
 ## Kullanıcı kararları (25.11.2026, kullanıcı açıkça onayladı)
 - Yorumlar: TÜM gönderilerdeki yorumlara samimi, kısa, doğru cevap verilir (state/comment_replies.json; saatlik görev adım 0f). Küfür/hakaret, siyaset, spam, suçlama/tartışma, anlamsız tek kelime cevapsız kalır.
