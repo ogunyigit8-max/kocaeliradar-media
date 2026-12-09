@@ -48,3 +48,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 09.12 10:35: okunabildi → haberler.com/gebze (bayat, 8.12), haber41.com.tr, fotomac/ajansspor/aspor/haberturk (LASK-FB). Okunamadı (client_error) → seskocaeli.com, kocaeligundem.com.
 - 09.12 12:35: okunamadı (client_error) → ozgurkocaeli.com.tr (ana sayfa + haber), istekocaeli.com, kocaelitv.com.tr.
 - 09.12 14:35: okunabildi → sporx.com haber sayfası, haberler.com/kocaeli (kısmen). Okunamadı (client_error) → istekocaeli.com.
+- 09.12 15:35: okunabildi → sondakika.com/kocaeli-izmit (bayat, 6.12), haberler.com/kocaeli (9.12 13:47), sporx haber sayfası. Okunamadı (client_error) → istekocaeli.com.
