@@ -251,10 +251,11 @@
      "Kocaeli 9 Aralık elektrik kesintisi: Derince Akpınar, Çınarlı, Kocatepe, Mersincik, Şirintepe 13.00-15.00. Başiskele Fatih, Paşadağ 09.00-17.00. İzmit Bekirdere, Tavşantepe 09.00-17.00. Körfez Güney 09.30-17.30; Fatih, Güney 14.00-17.30.",
      "Kocaeli 9 Aralık elektrik kesintisi: listeyi mahallesi olan birine gönder, kaydet, takip et. Arıza bildirimi: SEDAŞ 186."
     ],
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
+    "story_done": true,
+    "post_done": true,
+    "posted_at": "2026-12-09T08:50:00+03:00",
+    "media_id": "18144180058623291",
+    "story_media_id": "18122650399785805"
    }
   }
  ]
