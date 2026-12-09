@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 02.12 22:35: okunabildi → gzt.com, yenisafak.com (okul tatili haberleri); okunamadı (client_error) → sanayigazetesi.com.tr.
 - 03.12 00:35: okunabildi → 12punto.com.tr (okul tatili 23:09), haberler.com haber sayfası. Okunamadı → kocaeli.gov.tr (ROBOTS_UNREACHABLE), seskocaeli.com, bugunkocaeli.com.tr (client_error).
 - 03.12 03:35: okunamadı (client_error) → enkocaeli.com haber sayfası.
 - 03.12 08:20 (sabah): okunabildi → turkiyegazetesi.com.tr, sabirgazetesi.com (SEDAŞ listesi), gzt.com, kocaelimeydan.com, gebzehaber.net, golcukpostasi.com, beloud.com (Kocaeli Gazetesi özeti), timeturk.com, mavikocaeli.com.tr. Okunamadı (client_error) → kocaelitv, kocaeligazetesi, cagdaskocaeli, seskocaeli, kocaelidenge, kocaelibarisgazetesi, bugunkocaeli, demokratkocaeli, hedefgazetesi, karamursel.tv; PROVENANCE → ozgunkocaeli, kocaelikentgazetesi, yerel-haberler.haberturk.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 04.12 13:33: okunabildi → sabah.com.tr, gazetebirlik.com (valilik trafik uyarısı, 15.10 tarihli/eski). Okunamadı (client_error) → istekocaeli.com, ozgurkocaeli.com.tr.
 - 09.12 04:00: okunabildi → ajansspor, aspor, fotomac, hurriyet sporarena (AEK-GS), haberler.com (okul tatili), kocaelimeydan, gebzeyenigun, mavikocaeli, sporx tvdebugun (yalnızca seçili gün). Okunamadı (client_error) → seskocaeli, enkocaeli; PROVENANCE → sporx tvdebugun ?date= sayfaları.
 - 09.12 04:35: okunabildi → mavikocaeli.com.tr haber sayfası, haberler.com haber sayfası, ozgunkocaeli.com.tr (okul tatili). Okunamadı (client_error) → seskocaeli.com, demokratkocaeli.com, cagdaskocaeli.com.tr.
+- 09.12 05:35: okunabildi → ozgunkocaeli.com.tr (okul tatili, 8.12 15:50). Okunamadı (client_error) → demokratkocaeli.com.
