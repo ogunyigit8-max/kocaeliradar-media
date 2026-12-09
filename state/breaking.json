@@ -1281,6 +1281,16 @@
    "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/resmi aramalar: can kayıplı kaza/yangın/patlama, Kocaeli'de hissedilen M4+ deprem, TEM/D-100 uzun kapanma, okul tatili, yeni valilik kararı yok; 'Valilik: zorunlu olmadıkça trafiğe çıkmayın' haberleri 15.10.2026 tarihli, eski; İzmit bar/eğlence mekanlarına 15 gün süre (okunamadı, B kapsamı dışı), Gebze cinayet davası kararı, Hatay depremi (Kocaeli dışı) sıradan; istekocaeli/enkocaeli yangın başlıkları tarihsiz/eski). Spor: GS-Çaykur Rizespor 20.00 (program 10:43'te paylaşıldı); bitmiş takip maçı yok. Maç sonu kontrolü akşam çalışmasında planlanacak. 0b/0c (13:xx slot yok)/0d/0e yok. Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-09",
+   "time": "04:05",
+   "topic": "maç sonucu 2026-12-08: AEK 3-3 Galatasaray (UEFA Şampiyonlar Ligi 6. hafta, AEK Arena Atina; GS: Torreira 41', Barış Alper Yılmaz 49', 69'; AEK: Jovic 25' pen., Zini 66', 90+2'; kırmızı: Barış Alper Yılmaz, Rota; GS 10 puan; sıradaki Feyenoord 19.01.2027) (Ajansspor, A Spor, Fotomaç, Hürriyet). Kocaeli hesabında 04.12 13:33'ten beri görev kesintisi vardı; sonuç gecikmeli paylaşıldı. Tarama: yeni A olayı yok (9 Aralık Kocaeli okul tatili kararı yok - haberler.com 00:44; Çayırova lojistik deposu yangını 7-8.12, yaralı yok, eski). Bugün LASK-Fenerbahçe 23.00 TRT 1 (sporx; program videosu 10:00 sonrası).",
+   "level": "C",
+   "voice": "emre",
+   "sim": false,
+   "file": "v/2026-12-09-spor-galatasaray-aek.mp4",
+   "reel_posted_at": null
   }
  ]
 }
