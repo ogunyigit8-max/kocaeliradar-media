@@ -213,7 +213,17 @@
    "story_media_id": "18132378808869605",
    "reel_media_id": "18110107292255759"
   },
-  "2026-12-09 Bu akşam Beyoğlu konserleri karuseli (AKM Puccini gala, AKM Ahmet Kaya portresi, Nardis Modal Caz Quartet)"
+  "2026-12-09 Bu akşam Beyoğlu konserleri karuseli (AKM Puccini gala, AKM Ahmet Kaya portresi, Nardis Modal Caz Quartet)",
+  {
+   "date": "2026-12-09",
+   "time": "09:58",
+   "topic": "Lodos nedeniyle Şehir Hatları sefer iptalleri 9 Aralık sabah (Bostancı-Moda-Karaköy-Kabataş, Kadıköy-Haliç, Kadıköy-Kabataş, Kadıköy-Beşiktaş hatları; Harem-Sirkeci arabalı vapur, İDO/BUDO bazı seferler) (Cumhuriyet, TGRT Haber, DHA/Hürriyet)",
+   "level": "B",
+   "voice": "emre",
+   "sim": true,
+   "file": "beyoglu/v/2026-12-09-sondakika-lodos-vapur.mp4",
+   "reel_posted_at": null
+  }
  ],
  "reel_posted_at": [
   "2026-11-25T10:38:00+03:00",
