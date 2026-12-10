@@ -239,8 +239,60 @@
     "posted_at": null,
     "media_id": null
    },
-   "weekend_carousel": null,
-   "concert_carousel": null
+   "weekend_carousel": {
+    "dir": "beyoglu/c/2026-12-10-haftasonu",
+    "slides": [
+     "beyoglu/c/2026-12-10-haftasonu/01.jpg",
+     "beyoglu/c/2026-12-10-haftasonu/02.jpg",
+     "beyoglu/c/2026-12-10-haftasonu/03.jpg",
+     "beyoglu/c/2026-12-10-haftasonu/04.jpg"
+    ],
+    "caption": "🎭 Beyoğlu'nda bu hafta sonu: Cumartesi AKM'de Queen For Strings, Pera Müzesi'nde Nomad Groove Collective\nCuma AKM'de Allaturca 80'ler, İDSO konseri ve Lysistrata; Cumartesi Nardis'te Ece Göksu Quintet.\nPazar AKM'de Müziğin Parfümü ve Milli Reasürans Oda Orkestrası 30. yıl konseri.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin.\n\nHafta sonu hangisine gidiyorsunuz?\nHafta sonu planı yapan birine gönder.\n\nKaynaklar: AKM programı (İndigo Dergisi, 5 Aralık 2026), Onedio (7 Aralık 2026)\n@akmistanbul\nReklam değildir.\n\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #taksim",
+    "alt_texts": [
+     "Beyoğlu'nda bu hafta sonu, 11-13 Aralık 2026: Cumartesi AKM'de Queen For Strings 21.30",
+     "Cuma 11 Aralık: Allaturca 80'ler AKM Çok Amaçlı Salon 19.30; İDSO DenizBank Konserleri AKM Opera Salonu 20.00; Lysistrata AKM Tiyatro Salonu 20.00. Cumartesi 12 Aralık: Nomad Groove Collective Pera Müzesi 20.00; Queen For Strings AKM Opera Salonu 21.30",
+     "Cumartesi: Ece Göksu Quintet Nardis Jazz Club 21.30. Pazar 13 Aralık: Müziğin Parfümü AKM Tiyatro Salonu 15.00; Milli Reasürans Oda Orkestrası 30. Yıl Konseri AKM 20.30",
+     "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin"
+    ],
+    "user_tags": [
+     {
+      "username": "akmistanbul",
+      "x": 0.5,
+      "y": 0.5
+     }
+    ],
+    "post_after": "19:00",
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   },
+   "concert_carousel": {
+    "dir": "beyoglu/c/2026-12-10-konser",
+    "slides": [
+     "beyoglu/c/2026-12-10-konser/01.jpg",
+     "beyoglu/c/2026-12-10-konser/02.jpg",
+     "beyoglu/c/2026-12-10-konser/03.jpg"
+    ],
+    "caption": "🎶 Bu akşam Beyoğlu'nda 2 konser: AKM'de 'Edusa' operası ve Nardis'te Cemre Necefbaş Quartet\nAKM Türk Telekom Opera Salonu (Taksim): Edusa (opera), 20.00\nNardis Jazz Club (Galata): Cemre Necefbaş Quartet\nHangisine gidiyorsunuz?\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. @akmistanbul\nReklam değildir.\nKaynaklar: AKM programı (İndigo Dergisi), nardisjazz.com · 10 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #konser #taksim",
+    "alt_texts": [
+     "Bu akşam Beyoğlu'nda 2 konser, 10 Aralık 2026: AKM'de Edusa operası 20.00",
+     "AKM Türk Telekom Opera Salonu: Edusa (opera) 20.00. Nardis Jazz Club Galata: Cemre Necefbaş Quartet",
+     "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin"
+    ],
+    "user_tags": [
+     {
+      "username": "akmistanbul",
+      "x": 0.5,
+      "y": 0.5
+     }
+    ],
+    "post_after": "16:00",
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   }
   }
  ]
 }
