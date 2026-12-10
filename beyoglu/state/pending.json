@@ -207,9 +207,38 @@
      "posted_at": "2026-12-10T07:39:57+03:00",
      "reel_media_id": "18143011030555386",
      "story_media_id": "18131833804894297"
+    },
+    {
+     "file": "beyoglu/v/2026-12-10-cihangir-elektrik.mp4",
+     "title": "Cihangir'de 8 saatlik elektrik kesintisi",
+     "caption": "⚡ Cihangir'de 10 Aralık'ta 8 saatlik elektrik kesintisi\nBEDAŞ programına göre Cihangir, Kılıçali Paşa ve Pürtelaş Hasan Efendi mahallelerinde elektrik 09.00-17.00 arasında kesilecek. Örnek adresler: Bakraç, Lenger, Kumrulu ve Samanyolu.\n\nTüm liste profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir, konumlar yaklaşıktır.\nKaynak: BEDAŞ programı (nnchaber, dokuzeylul) · 10 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #cihangir",
+     "voice": "aylin",
+     "sim": true,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
     }
    ],
-   "carousel": null,
+   "carousel": {
+    "dir": "beyoglu/c/2026-12-10-elektrik",
+    "slides": [
+     "beyoglu/c/2026-12-10-elektrik/01.jpg",
+     "beyoglu/c/2026-12-10-elektrik/02.jpg",
+     "beyoglu/c/2026-12-10-elektrik/03.jpg",
+     "beyoglu/c/2026-12-10-elektrik/04.jpg"
+    ],
+    "caption": "⚡ Beyoğlu elektrik kesintisi 10 Aralık: 3 mahallede 09.00-17.00\nCihangir, Kılıçali Paşa ve Pürtelaş Hasan Efendi'de planlı kesinti var. Örnek adresler: Bakraç, Lenger, Kumrulu, Samanyolu.\n\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ programı (nnchaber, dokuzeylul) · 10 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #cihangir",
+    "alt_texts": [
+     "Beyoğlu 10 Aralık 2026 elektrik kesintisi kapak: Cihangir'de 8 saatlik kesinti, 3 mahallede 09.00-17.00",
+     "Beyoğlu 10 Aralık elektrik kesintisi özet: 3 mahalle, 09.00-17.00",
+     "Beyoğlu 10 Aralık elektrik kesintisi: Cihangir 09.00-17.00, Kılıçali Paşa 09.00-17.00, Pürtelaş Hasan Efendi 09.00-17.00",
+     "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186"
+    ],
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   },
    "weekend_carousel": null,
    "concert_carousel": null
   }
