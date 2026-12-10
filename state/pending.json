@@ -278,6 +278,7 @@
      "posted_at": "2026-12-10T07:55:00+03:00",
      "story_media_id": "18234139792335441",
      "reel_media_id": "18429799390152401"
+<<<<<<< HEAD
     },
     {
      "file": "v/2026-12-10-kesinti.mp4",
@@ -337,6 +338,11 @@
     "media_id": "18081448661774151",
     "story_media_id": "17904393876674448"
    }
+=======
+    }
+   ],
+   "carousel": null
+>>>>>>> 106407a (Regaip Kandili videosu paylaşıldı (10.12))
   }
  ]
 }
