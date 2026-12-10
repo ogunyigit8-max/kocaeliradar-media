@@ -300,3 +300,24 @@
 - Kod değişikliği yok (kalite sinyali yok; kesinti sonrası kota korunuyor). growth.md 137 → 131 satır (hashtag/kaçınılacaklar sıkıştırıldı).
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://metricool.com/instagram-news/
 **Bildirilen:** yok (kesinti Beyoğlu görevince zaten bildirildi; yeni karar gerektiren öneri yok).
+
+## 2026-12-10 (Per, ~23:30 TSİ) — günlük analiz
+**Hesap (Windsor.ai):** 1.325 takipçi (09.12 gece 1.298 → +27). 09.12: +33 yeni, erişim 7.477 (takip etmeyen %95), 89 paylaşım. 10.12: erişim 5.476 (%96), 39 paylaşım, 88 etkileşen hesap. Üretim sürüyor, viral yok.
+| Saat (TSİ) | İçerik | Erişim | Atlama | Ort. izl. | Payl.+Kayıt/Erişim |
+|---|---|---|---|---|---|
+| 09.12 08:19 | Kesinti Reels "8 ilçede, en uzun 8 saat" (güncel) | 4.032 | %50,9 | 11,3 | %3,0 (107 payl.) |
+| 09.12 12:33 | Fırtına 90 km (güncel) | 1.478 | %55,2 | 6,0 | %0,4 |
+| 09.12 15:34 | Valilik dolandırıcı uyarısı (güncel) | 1.440 | %50,8 | 5,3 | %0,1 |
+| 10.12 01:00 | FB 2-2 LASK | 1.377 | %41,6 | 11,2 | %0 |
+| 10.12 07:55 | Regaip Kandili (özel gün) | 1.143 | %84,0 | 3,1 | %0,3 |
+| 10.12 08:27 | Kesinti karuseli (Reels'ten önce) | 126 | – | – | %0 |
+| 10.12 10:37 | Bugün maç var TS/BJK | 1.196 | %51,1 | 8,3 | %0,3 |
+| 10.12 12:33 | Kesinti Reels "10 ilçede, en uzun İzmit Gündoğdu 8 saat" | 1.739 | %59,7 | 6,8 | %1,1 |
+| 10.12 15:33 | Gebze 1175. Sokak 3 ay kapalı | 190 | %63,0 | 4,8 | %0 |
+| 10.12 18:35 | Pazar 9 derece düşüyor (hafta sonu hava) | 2.193 | %55,5 | 7,8 | %0,7 (12 payl.) |
+- Bulgular: (1) Özel gün Reels'i (kandil) %84 atlama — 1.000 kutlamasıyla aynı; takip etmeyene gitmiyor. ozel-gunler.md kuralı gereği sabah ilk slotu aldı, kesinti Reels'i 12:33'e kaydı ve 1,7 bin'de kaldı (art arda 2. kesinti günü etkisiyle karışık). Karusel de Reels'ten önce gitti (126). (2) "Olaydan önce" hava uyarısı (hafta sonu soğuk) günün en iyi videosu — kural yine doğrulandı. (3) Gebze sokak kapanması 190: dar kapsamlı tek sokak haberi zayıf. (4) Maç sonucu videoları ~1,4 bin, 0 paylaşım (değişmedi).
+- Yorumlar (7 gün, 4): kesinti mahalle kontrolü ("Derince", "Yook"), maç tahmini, hava videosunda "Kar yağacak mı?" → soğuk hava haberinde kar ihtimalini (var/yok) açıkça yaz. Şikâyet/doğruluk itirazı yok.
+- Kod değişikliği yok (atlama artışı konu/zamanlama kaynaklı; ses/görüntü sinyali yok).
+- Algoritma: keywordseverywhere (son güncelleme 09.12) "doğrulanmış sıralama değişikliği yok"; 08.12 Instagram for TV 7 ülkeye (TR yok); 02.12 etiketsiz gerçekçi AI kuralı zaten growth.md'de.
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/
+**Bildirilen:** özel gün Reels'inin sabah ilk slotu alması (kesinti Reels'ini 12:33'e itiyor) → öneri: özel gün mesajı hikâye/tek görsel ya da kesinti Reels'inden sonra (~10:30).
