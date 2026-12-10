@@ -267,13 +267,15 @@
     "2026-12-10 Beyoğlu'nda bu hafta sonu karuseli 11-13 Aralık (AKM Queen For Strings, Allaturca 80'ler, İDSO, Lysistrata, Müziğin Parfümü, Milli Reasürans; Pera Müzesi Nomad Groove; Nardis Ece Göksu)",
     {
       "date": "2026-12-10",
-      "time": "23:08",
+      "time": "22:53",
       "topic": "maç sonucu 2026-12-10: Trabzonspor 2-0 Jablonec (UEFA Konferans Ligi 5. hafta, Papara Park; TS: Onuachu 34', Fabinho 90+2' pen.; TS 12, Jablonec 5 puan) (NTV Spor, Fotomaç, Ajansspor)",
       "level": "C",
       "voice": "aylin",
       "sim": false,
       "file": "beyoglu/v/2026-12-10-spor-trabzonspor-jablonec.mp4",
-      "reel_posted_at": null
+      "reel_posted_at": "2026-12-10T22:53:00+03:00",
+      "story_media_id": "17936014083423349",
+      "reel_media_id": "17947411104096994"
     }
   ],
   "reel_posted_at": [
