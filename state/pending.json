@@ -261,6 +261,26 @@
     "media_id": "18144180058623291",
     "story_media_id": "18122650399785805"
    }
+  },
+  {
+   "date": "2026-12-10",
+   "created_at": "2026-12-10T07:55:00+03:00",
+   "status": "scheduled",
+   "videos": [
+    {
+     "file": "v/ozel-2026-12-10-regaip-kandili.mp4",
+     "title": "Regaip Kandiliniz mübarek olsun",
+     "caption": "🌙 Regaip Kandiliniz mübarek olsun!\nİzmit'ten Gebze'ye, Kandıra'dan Karamürsel'e 12 ilçemizin tüm hanelerine huzur, sağlık ve bereket dileriz.\nBu mübarek gecede dualarınız kabul olsun.\n\nKandil mesajını yorumlara yaz 👇\n\n#kocaeli #kocaeliradar #regaipkandili #kandil #hayırlıkandiller",
+     "voice": "emre",
+     "sim": false,
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-10T07:55:00+03:00",
+     "story_media_id": "18234139792335441",
+     "reel_media_id": "18429799390152401"
+    }
+   ],
+   "carousel": null
   }
  ]
 }
