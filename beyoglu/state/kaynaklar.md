@@ -35,8 +35,6 @@ Beyoğlu Belediyesi resmi hesabı, İstanbul son dakika ve trafik sayfaları. Ku
 growth.md'deki kurala uy: siyasi haberden Reels yok; büyük gelişmede en fazla bir sade hikâye/karusel.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 09.12.2026 11:46: Grup 1-3 + deprem/metro-vapur + spor aramaları yeni Beyoğlu A/B olayı göstermedi (sondakika.com/beyoglu en yeni 8.12 PTS = asayiş; NTV deprem 9.12 sayfası 8.12 23:31'e kadar, İstanbul/Marmara M4+ yok). istanbul.gov.tr WebFetch robots okunamıyor. Son Reels 10:55 → bu saat yalnızca A/C.
-- 09.12.2026 12:46: Grup 1-3 + lodos/deprem/İstiklal + spor aramaları yeni Beyoğlu A/B olayı göstermedi. CNN Türk lodos (07:49) = sabahki iptaller, yeni gelişme yok. Agbadou kırığı 8.12 12:36 (Fanatik) >24 saat → video yok. fanatik, fotomac, cnnturk WebFetch ile okunuyor. Windsor media listesi önbellekte (son Reels 10:53).
 - 09.12.2026 13:47: Grup 1-3 + deprem/lodos/Taksim-metro + spor aramaları yeni Beyoğlu A/B olayı göstermedi (lodos = sabahki iptaller; Reha Beyoğlu haberi oyuncu adı, semt değil). Fotomaç 9.12 06:50: GS-Eyüpspor Cumartesi Kasımpaşa RTE Stadı'nda (tarih/saat yok; o günkü maç programı/yol işi için). LASK-FB 23:00, sonuç gece.
 - 09.12.2026 14:46: Grup 1-3 + deprem/lodos/Taksim-metro + spor aramaları yeni Beyoğlu A/B olayı göstermedi (Reha Beyoğlu kartopu = oyuncu adı; BEDAŞ 9.12 listesi sabah görevinin işi; lodos = sabahki iptaller; deprem Ege/Bolu, İstanbul değil). LASK-FB 23:00, sonuç gece.
 - 09.12.2026 16:46: Grup 1-3 + deprem/Taksim-metro-vapur + spor aramaları yeni Beyoğlu A/B olayı göstermedi (Taksim M2/F1 kapanış X gönderisi 25.11'e ait = eski; deprem Ege/Bodrum, İstanbul değil). 16:48 konser karuseli paylaşıldı. LASK-FB 23:00, sonuç gece.
