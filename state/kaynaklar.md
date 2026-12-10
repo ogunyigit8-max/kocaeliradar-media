@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 09.12 14:35: okunabildi → sporx.com haber sayfası, haberler.com/kocaeli (kısmen). Okunamadı (client_error) → istekocaeli.com.
 - 09.12 15:35: okunabildi → sondakika.com/kocaeli-izmit (bayat, 6.12), haberler.com/kocaeli (9.12 13:47), sporx haber sayfası. Okunamadı (client_error) → istekocaeli.com.
 - 09.12 16:35: okunabildi → haberler.com/kocaeli (kısmen, 13:47). Okunamadı (client_error) → seskocaeli.com, kocaeligundem.com.
 - 09.12 17:35: okunabildi → sondakika.com/kocaeli-izmit (bayat, 6.12). Okunamadı (client_error) → istekocaeli.com, cagdaskocaeli.com.tr, kocaelihalkgazetesi.com.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 10.12 08:15 (sabah): okunabildi → kocaelibarisgazetesi.com (kesinti listesi, gündem, hava — en iyi yerel kaynak), dokuzeylul.com, turkiyegazetesi.com.tr, ntv.com.tr/hava-durumu, haberler.com okul tatili. Okunamadı → kocaelikentgazetesi.com, kocaeligazetesi.com.tr, kocaelitv, cagdaskocaeli, kocaelidenge, seskocaeli, kocaelikoz (client_error); kocaeli.gov.tr (robots); sedas.com (ağ izni yok).
 - 10.12 08:35: okunabildi → ntvspor.net galeri haberi (01.12 eski), sporx.com/futbol-kocaelispor (tarihsiz başlıklar).
 - 10.12 10:35: okunabildi → aspor.com.tr, ajansspor.com, haberturk.com maç sayfaları, korfezgazetesi.com.tr (2024 eski), sondakika.com, haberler.com okul tatili (00:35). Okunamadı (client_error) → trtspor.com.tr, cagdaskocaeli.com.tr.
+- 10.12 13:35: okunabildi → sporx.com, fanatik.com.tr haber sayfaları. Okunamadı (client_error) → demokratkocaeli.com.
