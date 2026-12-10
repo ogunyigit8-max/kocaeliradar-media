@@ -190,6 +190,28 @@
     "story_media_id": "18117253265175784"
    },
    "note": "09.12 sabah taramasında son 24 saatte doğrulanmış yeni Beyoğlu haberi ve planlı BEDAŞ/İSKİ kesintisi bulunamadı; haber videosu üretilmedi."
+  },
+  {
+   "date": "2026-12-10",
+   "created_at": "2026-12-10T07:39:57+03:00",
+   "status": "scheduled",
+   "videos": [
+    {
+     "file": "beyoglu/v/ozel-2026-12-10-regaip-kandili.mp4",
+     "title": "Regaip Kandiliniz mübarek olsun",
+     "caption": "🌙 Regaip Kandiliniz mübarek olsun.\nKasımpaşa'dan Cihangir'e, Galata'dan Hasköy'e tüm Beyoğlu'nun kandilini kutluyoruz.\nBu güzel gecenin evlerimize huzur, sağlık ve bereket getirmesini diliyoruz.\n\nKandil mesajını yorumlara yaz 👇\n\n#beyoğlu #beyogluradar #istanbul #regaipkandili #kandil",
+     "voice": "aylin",
+     "sim": false,
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-10T07:39:57+03:00",
+     "reel_media_id": "18143011030555386",
+     "story_media_id": "18131833804894297"
+    }
+   ],
+   "carousel": null,
+   "weekend_carousel": null,
+   "concert_carousel": null
   }
  ]
 }
