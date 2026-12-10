@@ -1,344 +1,346 @@
 {
- "batches": [
-  {
-   "date": "2026-11-27",
-   "created_at": "2026-11-27T08:04:44+03:00",
-   "status": "published",
-   "videos": [
+  "batches": [
     {
-     "file": "v/2026-11-27-kesinti.mp4",
-     "title": "27 Kasım: Gebze Osman Yılmaz ve Hürriyet'te elektrik kesintisi (8 ilçe)",
-     "caption": "⚡ Kocaeli elektrik kesintisi 27 Kasım: 8 ilçede, Gebze Osman Yılmaz ve Hürriyet'te de var\nGebze'de Osman Yılmaz (09.00-17.00) ve Hürriyet (09.00-14.00) mahallelerinin bazı sokaklarında elektrik kesilecek. Darıca Kazımkarabekir 08.30-16.00, Çayırova Akse 11.00-14.00; Kandıra'da 34 yerleşim 09.00-17.00.\nİzmit, Derince, Körfez ve Dilovası da listede.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ, Özgün Kocaeli\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
-     "voice": "emre",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-11-27T08:07:39+03:00",
-     "media_id": "18112889996265551"
+      "date": "2026-11-27",
+      "created_at": "2026-11-27T08:04:44+03:00",
+      "status": "published",
+      "videos": [
+        {
+          "file": "v/2026-11-27-kesinti.mp4",
+          "title": "27 Kasım: Gebze Osman Yılmaz ve Hürriyet'te elektrik kesintisi (8 ilçe)",
+          "caption": "⚡ Kocaeli elektrik kesintisi 27 Kasım: 8 ilçede, Gebze Osman Yılmaz ve Hürriyet'te de var\nGebze'de Osman Yılmaz (09.00-17.00) ve Hürriyet (09.00-14.00) mahallelerinin bazı sokaklarında elektrik kesilecek. Darıca Kazımkarabekir 08.30-16.00, Çayırova Akse 11.00-14.00; Kandıra'da 34 yerleşim 09.00-17.00.\nİzmit, Derince, Körfez ve Dilovası da listede.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ, Özgün Kocaeli\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
+          "voice": "emre",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-11-27T08:07:39+03:00",
+          "media_id": "18112889996265551"
+        },
+        {
+          "file": "v/2026-11-27-su-zammi.mp4",
+          "title": "Kocaeli'de suya %25 zam: yeni tarife 1 Ocak 2027'de",
+          "caption": "💧 Kocaeli'de suya %25 zam: yeni tarife 1 Ocak 2027'de başlıyor\nİSU Genel Kurulu'nda kabul edilen kararla metreküp üzerinden ücretlendirilen su tarifeleri yüzde 25 artacak.\nBağ ve bahçe sulamasında ilk 5 metreküpün birim fiyatı 50 TL olacak; aylık TÜFE güncellemeleri sürecek.\nSu faturanız aylık ortalama ne kadar geliyor?\nKaynak: İSU Genel Kurulu, Pozitif Kocaeli\n\n#kocaeli #kocaeliradar #ekonomi #kocaelibüyükşehir #izmit",
+          "voice": "aylin",
+          "sim": false,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-11-27T12:34:48+03:00",
+          "story_media_id": "18107221163030377",
+          "reel_media_id": "18575845324076287"
+        }
+      ],
+      "carousel": {
+        "dir": "c/2026-11-27-elektrik",
+        "slides": [
+          "c/2026-11-27-elektrik/01.jpg",
+          "c/2026-11-27-elektrik/02.jpg",
+          "c/2026-11-27-elektrik/03.jpg",
+          "c/2026-11-27-elektrik/04.jpg",
+          "c/2026-11-27-elektrik/05.jpg",
+          "c/2026-11-27-elektrik/06.jpg",
+          "c/2026-11-27-elektrik/07.jpg"
+        ],
+        "caption": "⚡ Kocaeli elektrik kesintisi 27 Kasım: 8 ilçede, en uzun Körfez 09.30-17.30\nMahallen listede mi? Kaydır 👉\nGebze 8, Darıca 2, Çayırova 1, İzmit 3, Derince 4, Körfez 5, Dilovası 2 mahalle ve Kandıra'da 34 yerleşim.\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ, Özgün Kocaeli\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze #kandıra",
+        "alt_texts": [
+          "Kocaeli 27 Kasım 2026 elektrik kesintisi: 8 ilçe — Gebze, Darıca, Çayırova, İzmit, Derince, Körfez, Dilovası, Kandıra. Kandıra'da 34 yerleşim 09.00-17.00.",
+          "Kocaeli 27 Kasım 2026 elektrik kesintisi özeti: Gebze 8 mahalle 01.00-17.00, Darıca 2 mahalle 08.30-16.00, Çayırova 1 mahalle 11.00-14.00, İzmit 3 mahalle 09.00-17.00, Derince 4 mahalle 09.00-16.45, Körfez 5 mahalle 09.30-17.30, Dilovası 2 mahalle 09.00-15.00, Kandıra 34 yerleşim 09.00-17.00.",
+          "Kocaeli 27 Kasım 2026 elektrik kesintisi: Gebze Pelitli 01.00-02.00; Kirazpınar 09.00-17.00; Osman Yılmaz 09.00-17.00; Hürriyet 09.00-14.00; Akse, Atatürk, Özgürlük, Şekerpınar 10.00-12.00; Darıca Kazımkarabekir 08.30-16.00.",
+          "Kocaeli 27 Kasım 2026 elektrik kesintisi: Darıca Bağlarbaşı 09.00-16.00; Çayırova Akse 11.00-14.00; İzmit Yassıbağ, Çubuklubala, Kısalar 09.00-17.00; Derince İbnisina 09.00-12.00, Çınarlı ve Deniz 12.15-14.15.",
+          "Kocaeli 27 Kasım 2026 elektrik kesintisi: Derince Çenedağ ve Deniz 14.30-15.30, Deniz 15.45-16.45; Körfez Karayakuplu, Kutluca, Osmanlı, Şemsettin, Sevindikli 09.30-17.30; Dilovası Çerkeşli 09.00-15.00, Çerkeşli ve Tavşancıl 10.00-12.00; Kandıra Ağaçağıl, Ahmethacılar, Akçakese 09.00-17.00.",
+          "Kocaeli 27 Kasım 2026 elektrik kesintisi, Kandıra 09.00-17.00: Akmeşe Atatürk, Akmeşe Cumhuriyet, Ambarcı, Bağlıca, Çalyer, Çavuşoğlu, Dalca, Deliveli, Düğmeciler, Elmacık, Goncaaydın, Güvercinlik, Hıdırlar, Karadavutlu, Karadivan, Kaymaz, Kaymaz Erikli, Kısalar, Kocakaymas, Nasuhlar, Ömerli, Pirceler, Şahinler, Sarışeyh, Sarnıçlar, Selimköy, Şerefsungur, Terziler, Üğümce, Yenice, Yusufça.",
+          "Kocaeli Radar: listede mahallesi olan birine gönder, kaydet, takip et. Arıza bildirimi SEDAŞ 186."
+        ],
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-11-27T08:39:17+03:00",
+        "media_id": "18104912978537328"
+      }
     },
     {
-     "file": "v/2026-11-27-su-zammi.mp4",
-     "title": "Kocaeli'de suya %25 zam: yeni tarife 1 Ocak 2027'de",
-     "caption": "💧 Kocaeli'de suya %25 zam: yeni tarife 1 Ocak 2027'de başlıyor\nİSU Genel Kurulu'nda kabul edilen kararla metreküp üzerinden ücretlendirilen su tarifeleri yüzde 25 artacak.\nBağ ve bahçe sulamasında ilk 5 metreküpün birim fiyatı 50 TL olacak; aylık TÜFE güncellemeleri sürecek.\nSu faturanız aylık ortalama ne kadar geliyor?\nKaynak: İSU Genel Kurulu, Pozitif Kocaeli\n\n#kocaeli #kocaeliradar #ekonomi #kocaelibüyükşehir #izmit",
-     "voice": "aylin",
-     "sim": false,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-11-27T12:34:48+03:00",
-     "story_media_id": "18107221163030377",
-     "reel_media_id": "18575845324076287"
+      "date": "2026-12-03",
+      "created_at": "2026-12-03T08:25:00+03:00",
+      "status": "published",
+      "videos": [
+        {
+          "file": "v/2026-12-03-kesinti.mp4",
+          "title": "Gebze'de 11 mahalle: 3 Aralık'ta 6 ilçede elektrik kesintisi",
+          "caption": "⚡ Kocaeli elektrik kesintisi 3 Aralık: 6 ilçede, en uzun Gebze Tatlıkuyu 8 saat\nSEDAŞ'ın planlı çalışmaları nedeniyle bugün Gebze, Çayırova, Darıca, İzmit, Kandıra ve Körfez'de kesinti var.\nGebze'de 11 mahalle listede: Tatlıkuyu'da 09.30-17.30, Osmangazi ve Yenikent'te 08.30-12.00. Çayırova İnönü 09.00-17.00, Darıca Abdi İpekçi ve Fevziçakmak 12.00-16.00.\n\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\n\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ planlı kesinti listesi (Sabır Gazetesi, Türkiye Gazetesi)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
+          "voice": "aylin",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-03T08:08:22+03:00",
+          "story_media_id": "18111819596249265",
+          "reel_media_id": "18430794976155276"
+        },
+        {
+          "file": "v/2026-12-03-ters-yon-cekici.mp4",
+          "title": "İzmit'te otoyolda ters yönde çekici: 2,19 promil, 140 bin TL ceza",
+          "caption": "🚗 İzmit'te otoyolda ters yönde çekici: sürücü 2,19 promil alkollü çıktı\nKuzey Marmara Otoyolu'nun İzmit kesiminde ters yönde ilerleyen bir çekiciyi otoyol jandarması güvenli şekilde durdurdu.\nSürücüye 140 bin TL idari para cezası kesildi, ehliyetine 2 yıl 60 gün el konuldu ve hakkında adli işlem başlatıldı.\n\nOtoyolda ters yönde araç görürseniz 112'yi arayın. Bu yolu kullanan birine gönder.\nGörseller temsilidir.\nKaynak: Jandarma Genel Komutanlığı (AA, Gölcük Postası)\n\n#kocaeli #kocaeliradar #kocaelitrafik #kuzeymarmaraotoyolu #izmit",
+          "voice": "aylin",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-03T12:34:50+03:00",
+          "story_media_id": "18139183933747102",
+          "reel_media_id": "18139546451500120"
+        },
+        {
+          "file": "v/2026-12-03-kar-hazirlik.mp4",
+          "title": "Kocaeli'de Pazartesi karla karışık yağmur: Büyükşehir 478 araçla hazır",
+          "caption": "🌨️ Kocaeli'de Pazartesi karla karışık yağmur: Büyükşehir 478 araçla hazır\nMeteoroloji'ye göre Kocaeli'de bugün akşam 18.00'e kadar yağmur, Cuma yağış, Pazartesi (7 Aralık) karla karışık yağmur bekleniyor.\nBüyükşehir 2.407 km'lik yol ağında 478 araç ve iş makinesi, 1.200 personel ve 50 bin ton tuzla 7/24 görevde. Kartepe, Körfez İlimtepe ve Umuttepe'de tuzlama başladı.\n\nYolda sorun görürseniz: 112 ve 153. Pazartesi erken yola çıkacak birine gönder.\nGörseller temsilidir.\nKaynak: MGM (GZT), Kocaeli Büyükşehir Belediyesi (İHA, Kocaeli Meydan)\n\n#kocaeli #kocaeliradar #havadurumu #kocaelihavadurumu #kartepe",
+          "voice": "emre",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-03T15:35:01+03:00",
+          "story_media_id": "18077376320493400",
+          "reel_media_id": "17920569063520397"
+        },
+        {
+          "file": "v/2026-12-03-gebze-altyapi.mp4",
+          "title": "Gebze, Darıca ve Çayırova'ya 22 km altyapı: hangi mahalleler?",
+          "caption": "💧 Gebze, Darıca ve Çayırova'ya 22 km altyapı: hangi mahalleler?\nİSU, üç ilçede 12.140 m içme suyu, 6.176 m kanalizasyon, 3.590 m yağmur suyu hattı ve 340 m trapez kanal çalışması yürütüyor.\nGebze: Arapçeşme, Muallimköy, Mevlana, Beylikbağı. Darıca: Fevzi Çakmak, Osman Gazi, Kazım Karabekir. Çayırova: Özgürlük, Şekerpınar.\n\nMahallenizde çalışma ekiplerini gördünüz mü?\nKaynak: Kocaeli Büyükşehir Belediyesi İSU (Gebze Haber)\n\n#kocaeli #kocaeliradar #kocaelibüyükşehir #kocaelihaber #gebze",
+          "voice": "emre",
+          "sim": false,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-03T18:34:38+03:00",
+          "story_media_id": "18143609800714775",
+          "reel_media_id": "18084566027391294"
+        }
+      ],
+      "carousel": {
+        "dir": "c/2026-12-03-elektrik",
+        "slides": [
+          "c/2026-12-03-elektrik/01.jpg",
+          "c/2026-12-03-elektrik/02.jpg",
+          "c/2026-12-03-elektrik/03.jpg",
+          "c/2026-12-03-elektrik/04.jpg",
+          "c/2026-12-03-elektrik/05.jpg",
+          "c/2026-12-03-elektrik/06.jpg"
+        ],
+        "caption": "⚡ Kocaeli elektrik kesintisi 3 Aralık: 6 ilçede, en uzun Gebze Tatlıkuyu 8 saat\nMahallen listede mi? Kaydır 👉\nGebze 11, Kandıra 6, Çayırova 5, Körfez 5, İzmit 3, Darıca 2 mahalle.\n\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ planlı kesinti listesi (Sabır Gazetesi, Türkiye Gazetesi)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
+        "alt_texts": [
+          "Kocaeli 3 Aralık 2026 elektrik kesintisi: 6 ilçe (Gebze, Çayırova, Darıca, Kandıra, Körfez, İzmit); Gebze'de 11 mahalle, en uzun Gebze Tatlıkuyu 09.30-17.30.",
+          "Kocaeli 3 Aralık 2026 elektrik kesintisi özeti: Gebze 11 mahalle 01.00-17.30, Çayırova 5 mahalle 09.00-17.00, Darıca 2 mahalle 12.00-16.00, Kandıra 6 mahalle 09.00-17.00, Körfez 5 mahalle 11.00-17.00, İzmit 3 mahalle 09.00-17.00.",
+          "Kocaeli 3 Aralık 2026 elektrik kesintisi: Gebze Tatlıkuyu 09.30-17.30; Osmangazi, Yenikent 08.30-12.00; Eskihisar, İstasyon 09.00-14.00; Gaziler, Mevlana, Yavuz Selim 13.00-17.00; Ulus 13.30-17.00; Barış, Tatlıkuyu, İstasyon, Kazımkarabekir 01.00-02.00. Çayırova İnönü 09.00-17.00.",
+          "Kocaeli 3 Aralık 2026 elektrik kesintisi: Çayırova Özgürlük 09.30-13.30 ve 10.00-14.00; Emek, İnönü, Mimar Sinan, Yavuz Selim 14.00-17.00. Darıca Abdi İpekçi, Fevziçakmak 12.00-16.00. Kandıra Akçabeyli, Arıfağa, Emekevler, Karaağaç, Pınardüzü 09.00-15.30; Çalköy 09.00-17.00.",
+          "Kocaeli 3 Aralık 2026 elektrik kesintisi: Körfez Atalar, Mimar Sinan 11.00-12.30; Hacı Osman, Mimar Sinan 13.00-15.00; Kirazlıyalı, Şirinyalı 15.00-17.00. İzmit Balören, Kozluca, Orhaniye 09.00-17.00.",
+          "Kocaeli 3 Aralık 2026 elektrik kesintisi: listede mahallesi olan birine gönder, kaydet, Kocaeli Radar'ı takip et. Arıza bildirimi: SEDAŞ 186."
+        ],
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-03T08:40:41+03:00",
+        "media_id": "17960053383293484",
+        "story_media_id": "18139270033659879"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "created_at": "2026-12-04T08:25:00+03:00",
+      "status": "published",
+      "videos": [
+        {
+          "file": "v/2026-12-04-kesinti.mp4",
+          "title": "Gebze'de 9 mahalle: 4 Aralık'ta 9 ilçede elektrik kesintisi",
+          "caption": "⚡ Kocaeli elektrik kesintisi 4 Aralık: Gebze'de 9 mahalle, en uzun Kandıra Pınarlı 9 saat\nSEDAŞ'ın planlı çalışmaları nedeniyle bugün Gebze, Darıca, Çayırova, İzmit, Kandıra, Başiskele, Gölcük, Karamürsel ve Kartepe'de kesinti var.\nGebze'de Mimar Sinan, Yavuz Selim, İnönü, Ulus ve Özgürlük dahil 9 mahalle listede; İzmit Çubuklubala, Çubukluosmaniye, Orhaniye ve Yassıbağ'da 09.00-17.00. Darıca Fevziçakmak 10.00-14.00, Çayırova Atatürk 14.00-17.00.\n\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\n\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ planlı kesinti listesi (Kocaeli Kent Gazetesi, Haberler.com, Özgün Kocaeli)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
+          "voice": "aylin",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-04T08:06:00+03:00",
+          "story_media_id": "18133187992846948",
+          "reel_media_id": "18197639566403922"
+        },
+        {
+          "file": "v/2026-12-04-masukiye-yol.mp4",
+          "title": "Kartepe Maşukiye'de Sapanca Yolu Caddesi 7 gün kapalı",
+          "caption": "🚧 Kartepe Maşukiye'de Sapanca Yolu Caddesi 7 gün trafiğe kapalı\nKocaeli Büyükşehir'in altyapı çalışması nedeniyle yol 4 Aralık Cuma ile 10 Aralık Perşembe arasında her gün 09.30-16.30 saatlerinde kapalı olacak.\nSürücüler Akçakese Sokak, Manavgat Caddesi ve Bostancı Caddesi güzergâhını kullanacak; 261, 262 ve 265 numaralı otobüs hatları da çalışma saatlerinde alternatif güzergâhtan gidecek.\n\nBu yolu kullanan birine gönder.\nGörseller temsilidir.\nKaynak: Kocaeli Büyükşehir Belediyesi (Mavi Kocaeli)\n\n#kocaeli #kocaeliradar #kocaelitrafik #kocaelibüyükşehir #kartepe",
+          "voice": "emre",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-04T12:34:35+03:00",
+          "story_media_id": "18105131288436775",
+          "reel_media_id": "18103234703555259"
+        }
+      ],
+      "carousel": {
+        "dir": "c/2026-12-04-elektrik",
+        "slides": [
+          "c/2026-12-04-elektrik/01.jpg",
+          "c/2026-12-04-elektrik/02.jpg",
+          "c/2026-12-04-elektrik/03.jpg",
+          "c/2026-12-04-elektrik/04.jpg",
+          "c/2026-12-04-elektrik/05.jpg",
+          "c/2026-12-04-elektrik/06.jpg",
+          "c/2026-12-04-elektrik/07.jpg"
+        ],
+        "caption": "⚡ Kocaeli elektrik kesintisi 4 Aralık: 9 ilçede, en uzun Kandıra Pınarlı 9 saat\nGebze, Darıca, Çayırova, İzmit, Kandıra, Başiskele, Gölcük, Karamürsel ve Kartepe'de planlı kesinti var.\nMahallen listede mi? Kaydır 👉\nListede mahallesi olan birine gönder.\n\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ planlı kesinti listesi (Kocaeli Kent Gazetesi, Haberler.com, Özgün Kocaeli)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
+        "alt_texts": [
+          "Kocaeli 4 Aralık 2026 elektrik kesintisi: 9 ilçede planlı kesinti (Gebze, Darıca, Çayırova, İzmit, Kandıra, Başiskele, Gölcük, Karamürsel, Kartepe); en uzun Kandıra Pınarlı 09.00-18.00, 9 saat.",
+          "Kocaeli 4 Aralık elektrik kesintisi özeti: GEBZE 9 mahalle; İZMİT 4 mahalle; DARICA 3 mahalle; ÇAYIROVA 3 mahalle; KANDIRA 4 mahalle; BAŞİSKELE 14 mahalle; GÖLCÜK 4 mahalle; KARTEPE 6 mahalle; KARAMÜRSEL 2 mahalle",
+          "Kocaeli 4 Aralık elektrik kesintisi: GEBZE: Beylikbağı, Cumhuriyet, İstasyon, Mimar Sinan 02.30-04.00; İnönü 08.30-12.00; Ulus, Yavuz Selim 09.00-11.00; Adem Yavuz 10.00-10.30; Adem Yavuz, Özgürlük 10.30-11.00; Mimar Sinan, Yavuz Selim 11.00-14.00; Mimar Sinan 13.00-17.00 | İZMİT: Çubuklubala, Çubukluosmaniye, Orhaniye, Yassıbağ 09.00-17.00",
+          "Kocaeli 4 Aralık elektrik kesintisi: İZMİT: Çubuklubala, Çubukluosmaniye, Orhaniye, Yassıbağ 09.00-17.00 | DARICA: Cumhuriyet 08.30-09.30; Fevziçakmak 10.00-14.00; Abdi İpekçi, Fevziçakmak 10.30-14.00 | ÇAYIROVA: Yeni 09.00-13.00; Atatürk 14.00-17.00; Özgürlük 14.30-17.00",
+          "Kocaeli 4 Aralık elektrik kesintisi: KANDIRA: Akçabeyli, Cebeci, Kefken 09.00-15.30; Pınarlı 09.00-18.00 | BAŞİSKELE: Atakent, Bahçecik Kılıçarslan, Ferhadiye, Havuzlubahçe, Nüzhetiye, Panayır, Servetiye Karşı, Seymen, Yeniköy Merkez 01.00-02.00; Doğantepe, Karatepe, Paşadağ, Rahmiye 02.00-03.00; Doğantepe, Paşadağ 09.00-11.00; Doğantepe 11.00-13.00; Yaylacık 13.00-16.00",
+          "Kocaeli 4 Aralık elektrik kesintisi: GÖLCÜK: Hisareyn Merkez, Karaköprü, Yazlık Merkez, Yazlık Yeni 09.00-17.00 | KARTEPE: Eşme, Esmeahmediye, Havluburun, Uzuntarla 09.00-12.00; İbrikdere, Ketenciler 09.00-16.00 | KARAMÜRSEL: Karapınar, Pazarköy 09.30-11.00; Karapınar, Pazarköy 12.30-14.30",
+          "Kocaeli 4 Aralık elektrik kesintisi: listeyi gönder, kaydet, takip et. Arıza bildirimi: SEDAŞ 186."
+        ],
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-04T08:38:00+03:00",
+        "media_id": "18157524529493357",
+        "story_media_id": "18098174807692998"
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "created_at": "2026-12-09T08:15:00+03:00",
+      "status": "published",
+      "videos": [
+        {
+          "file": "v/2026-12-09-kesinti.mp4",
+          "title": "9 Aralık: Kocaeli'de 8 ilçede elektrik kesintisi, Gebze'de 8 mahalle",
+          "caption": "⚡ Kocaeli elektrik kesintisi 9 Aralık: 8 ilçede, en uzun 8 saat\nGebze'de 8 mahallede kesinti var: Kargalı, Yağcılar ve Duraklı 09.00-17.00, Yenikent 08.30-12.00, Arapçeşme 09.30-15.00, Gaziler, Mevlana ve Yavuz Selim 13.00-16.00.\nİzmit Tavşantepe ve Bekirdere, Gölcük Yazlık ve Hisareyn, Körfez Güney, Kartepe, Karamürsel, Derince ve Başiskele'de de planlı çalışma var.\n\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ, Kocaeli Kent Gazetesi\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
+          "voice": "aylin",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-09T08:19:00+03:00",
+          "story_media_id": "18589506337077846",
+          "reel_media_id": "18006215774796710"
+        },
+        {
+          "file": "v/2026-12-09-firtina.mp4",
+          "title": "Kocaeli'de bugün fırtına: rüzgar 90 km'ye çıkabilir",
+          "caption": "🌬️ Kocaeli'de bugün fırtına: rüzgar 90 km'ye çıkabilir\nKocaeli Valiliği, MGM verilerine göre bugün (9 Aralık) batı ve güneybatıdan saatte 50-75 km, yer yer 90 km hızla fırtına uyarısı yaptı. Öğle saatlerinde rüzgar kuzeybatıya dönecek.\nFırtınanın bölgenin batısında bu akşam, doğusunda Perşembe öğle saatlerinde etkisini yitirmesi bekleniyor; ulaşımda aksamalar yaşanabilir.\n\nBugün yola çıkacak birine gönder.\nKaynak: Kocaeli Valiliği, MGM\n\n#kocaeli #kocaeliradar #havadurumu #kocaelihavadurumu #izmit",
+          "voice": "emre",
+          "sim": false,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-09T12:33:28+03:00",
+          "story_media_id": "18345976201261787",
+          "reel_media_id": "18006872487008826"
+        },
+        {
+          "file": "v/2026-12-09-dolandiricilik-uyarisi.mp4",
+          "title": "Valilikten uyarı: Vali adına para isteyen dolandırıcılara dikkat",
+          "caption": "🚨 Kocaeli Valiliği uyardı: Vali adına para isteyen dolandırıcılara dikkat\nSon günlerde Vali, Vali Yardımcıları, Kaymakamlar ve müdürlüklerin adı kullanılarak Kocaeli'de ve il dışında hayırsever vatandaşlardan ve şirketlerden yardım parası istendiği tespit edildi.\nValilik: Hiçbir devlet kurumu veya görevlisi vatandaştan bu şekilde para talep edemez. İtibar etmeyin, ödeme yapmayın, hemen ihbar edin.\n\nBu uyarıyı ailendeki büyüklere gönder.\nKaynak: Kocaeli Valiliği (Gölcük Postası)\n\n#kocaeli #kocaeliradar #sondakika #kocaelihaber #izmit",
+          "voice": "aylin",
+          "sim": false,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-09T15:34:20+03:00",
+          "story_media_id": "17966577516249815",
+          "reel_media_id": "18380988202212132"
+        }
+      ],
+      "carousel": {
+        "dir": "c/2026-12-09-elektrik",
+        "slides": [
+          "c/2026-12-09-elektrik/01.jpg",
+          "c/2026-12-09-elektrik/02.jpg",
+          "c/2026-12-09-elektrik/03.jpg",
+          "c/2026-12-09-elektrik/04.jpg",
+          "c/2026-12-09-elektrik/05.jpg",
+          "c/2026-12-09-elektrik/06.jpg"
+        ],
+        "caption": "⚡ Kocaeli elektrik kesintisi 9 Aralık: 8 ilçede, en uzun 8 saat\nMahallen listede mi? Kaydır 👉\nGebze (8 mahalle), Gölcük, Kartepe, Karamürsel, Derince, Başiskele, İzmit ve Körfez'de SEDAŞ planlı çalışması var; saatler mahalleye göre 08.30 ile 17.30 arasında.\n\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ, Kocaeli Kent Gazetesi\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
+        "alt_texts": [
+          "Kocaeli 9 Aralık 2026 elektrik kesintisi kapağı: 8 ilçede (Gebze, Gölcük, Kartepe, Karamürsel, Derince, Başiskele, İzmit, Körfez) planlı kesinti, Gebze'de 8 mahalle, en uzun 8 saat.",
+          "Kocaeli 9 Aralık elektrik kesintisi özeti: Gebze 8 mahalle 08.30-17.00, Gölcük 7 mahalle 09.00-17.00, Kartepe 6 mahalle 09.00-17.30, Karamürsel 6 mahalle 09.00-17.00, Derince 5 mahalle 09.00-15.00, Başiskele 2 mahalle 09.00-17.00, İzmit 2 mahalle 09.00-17.00, Körfez 2 mahalle 09.30-17.30.",
+          "Kocaeli 9 Aralık elektrik kesintisi: Gebze Yenikent 08.30-12.00; Kargalı, Yağcılar, Duraklı 09.00-17.00; Arapçeşme 09.30-15.00; Gaziler, Mevlana, Yavuz Selim 13.00-16.00. Gölcük Hisareyn Merkez, Karaköprü, Yazlık Merkez, Yazlık Yeni 09.00-17.00; Atatürk, Topçular, Yukarı 09.00-16.00. Kartepe Ataevler 09.00-11.30.",
+          "Kocaeli 9 Aralık elektrik kesintisi: Kartepe Akmeşe Atatürk, Akmeşe Cumhuriyet 09.00-17.00; Ataevler, Emekevler, Sarımeşe 12.00-14.30; Uzunçiftlik 15.00-17.30. Karamürsel Avcıköy, Çamdibi, Fulacık, Kızderbent, Semetler, Yalakdere 09.00-17.00. Derince Çınarlı 09.00-11.00; Akpınar, Çınarlı, Kocatepe, Mersincik, Şirintepe 11.00-13.00.",
+          "Kocaeli 9 Aralık elektrik kesintisi: Derince Akpınar, Çınarlı, Kocatepe, Mersincik, Şirintepe 13.00-15.00. Başiskele Fatih, Paşadağ 09.00-17.00. İzmit Bekirdere, Tavşantepe 09.00-17.00. Körfez Güney 09.30-17.30; Fatih, Güney 14.00-17.30.",
+          "Kocaeli 9 Aralık elektrik kesintisi: listeyi mahallesi olan birine gönder, kaydet, takip et. Arıza bildirimi: SEDAŞ 186."
+        ],
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-09T08:50:00+03:00",
+        "media_id": "18144180058623291",
+        "story_media_id": "18122650399785805"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "created_at": "2026-12-10T07:55:00+03:00",
+      "status": "scheduled",
+      "videos": [
+        {
+          "file": "v/ozel-2026-12-10-regaip-kandili.mp4",
+          "title": "Regaip Kandiliniz mübarek olsun",
+          "caption": "🌙 Regaip Kandiliniz mübarek olsun!\nİzmit'ten Gebze'ye, Kandıra'dan Karamürsel'e 12 ilçemizin tüm hanelerine huzur, sağlık ve bereket dileriz.\nBu mübarek gecede dualarınız kabul olsun.\n\nKandil mesajını yorumlara yaz 👇\n\n#kocaeli #kocaeliradar #regaipkandili #kandil #hayırlıkandiller",
+          "voice": "emre",
+          "sim": false,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-10T07:55:00+03:00",
+          "story_media_id": "18234139792335441",
+          "reel_media_id": "18429799390152401"
+        },
+        {
+          "file": "v/2026-12-10-kesinti.mp4",
+          "title": "52 mahallede elektrik yok: 10 Aralık'ta 10 ilçede kesinti",
+          "caption": "⚡ Kocaeli elektrik kesintisi 10 Aralık: 10 ilçede, en uzun İzmit Gündoğdu 8 saat\nSEDAŞ'ın planlı çalışmaları nedeniyle bugün 10 ilçede 52 mahallede kesinti var. Kandıra'da 14, Dilovası'nda 9 mahalle ile İzmit Gündoğdu ve Yeşilova'da 09.00-17.00.\nGebze Mimar Sinan 13.00-16.00, Kartepe Acısu 15.00-17.30; Darıca Nenehatun, Kazımkarabekir ve Gebze İnönü 08.30-12.00. Körfez, Gölcük, Karamürsel ve Başiskele de listede.\n\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ planlı kesinti listesi (Kocaeli Barış Gazetesi)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #izmit",
+          "voice": "aylin",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-10T12:33:31+03:00",
+          "story_media_id": "18121866404517888",
+          "reel_media_id": "18148199326606939"
+        },
+        {
+          "file": "v/2026-12-10-gebze-yol.mp4",
+          "title": "Gebze'de 1175. Sokak 3 ay trafiğe kapalı",
+          "caption": "🚧 Gebze'de 1175. Sokak 3 ay trafiğe kapalı\nKocaeli Büyükşehir'in duyurusuna göre Gebze Millet Bahçesi yapım işi kapsamındaki kavşak çalışması nedeniyle 1175. Sokak 9 Aralık'tan 9 Mart 2027'ye kadar araç trafiğine kapalı.\nSanayi sitesi girişindeki 1180. Sokak yalnızca kuzey yönüne (Kirazpınar istikameti) açık. Sanayi sitesine girişler TEM yan yoldan Hasköy Sanayi Sitesi üzerinden, diğer çıkışlar D-100 üst geçidinin altından yapılacak.\n\nBu güzergâhı kullanan birine gönder.\nGörseller temsilidir.\nKaynak: Kocaeli Büyükşehir Belediyesi (Kocaeli Barış Gazetesi)\n\n#kocaeli #kocaeliradar #gebze #kocaelitrafik #kocaelibüyükşehir",
+          "voice": "emre",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-10T15:33:41+03:00",
+          "story_media_id": "18103162937420005",
+          "reel_media_id": "18081113981465188"
+        },
+        {
+          "file": "v/2026-12-10-hava-hafta-sonu.mp4",
+          "title": "Kocaeli'de Pazar sıcaklık 9 derece düşüyor",
+          "caption": "🌧️ Kocaeli'de Pazar sıcaklık 9 derece düşüyor: Cumartesi 15°, Pazar 6°\nMeteoroloji verilerine göre bu akşam 18.00'den sonra yağmur yeniden başlıyor. Cumartesi sağanak, Pazar yağmur bekleniyor; en yüksek sıcaklık Cumartesi 15, Pazar 6 derece.\nPazartesi en düşük sıcaklık -1 dereceye iniyor; sabah erken çıkacaklar buzlanmaya dikkat.\n\nHafta sonu dışarıda plan yapan birine gönder.\nGörseller temsilidir.\nKaynak: MGM (Kocaeli Barış Gazetesi, NTV Hava Durumu)\n\n#kocaeli #kocaeliradar #izmit #havadurumu #kocaelihavadurumu",
+          "voice": "aylin",
+          "sim": true,
+          "story_done": false,
+          "reel_done": false,
+          "posted_at": null
+        }
+      ],
+      "carousel": {
+        "dir": "c/2026-12-10-elektrik",
+        "slides": [
+          "c/2026-12-10-elektrik/01.jpg",
+          "c/2026-12-10-elektrik/02.jpg",
+          "c/2026-12-10-elektrik/03.jpg",
+          "c/2026-12-10-elektrik/04.jpg",
+          "c/2026-12-10-elektrik/05.jpg",
+          "c/2026-12-10-elektrik/06.jpg",
+          "c/2026-12-10-elektrik/07.jpg"
+        ],
+        "caption": "⚡ Kocaeli elektrik kesintisi 10 Aralık: 10 ilçede, en uzun İzmit Gündoğdu ve Yeşilova 8 saat\nMahallen listede mi? Kaydır 👉\nKandıra'da 14, Dilovası'nda 9, Kartepe'de 7 mahalle; Gebze, Darıca, Körfez, Gölcük, Karamürsel ve Başiskele de listede.\n\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ planlı kesinti listesi (Kocaeli Barış Gazetesi)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #izmit",
+        "alt_texts": [
+          "Kocaeli 10 Aralık 2026 elektrik kesintisi: 10 ilçede planlı kesinti; en uzun İzmit Gündoğdu ve Yeşilova 09.00-17.00 (8 saat). Etkilenen ilçeler: Kandıra, Dilovası, Kartepe, Körfez, Gölcük, Karamürsel, İzmit, Başiskele, Gebze, Darıca.",
+          "Kocaeli 10 Aralık 2026 elektrik kesintisi özeti: Kandıra 14 mahalle 09.00-17.00; Dilovası 9 mahalle 09.00-17.00; Kartepe 7 mahalle 09.00-17.30; Körfez 4 mahalle 09.30-17.00; Gölcük 4 mahalle 09.00-14.45; Karamürsel 6 mahalle 09.00-17.00; İzmit 2 mahalle 09.00-17.00; Başiskele 2 mahalle 09.00-17.00; Gebze 2 mahalle 08.30-16.00; Darıca 2 mahalle 08.30-12.00.",
+          "Kocaeli 10 Aralık 2026 elektrik kesintisi: Kandıra Döngelli, Kırkarmut, Sinanlıbilalli, Sucuali, Yusufça 09.00-17.00; Çakırcaali, Ferizli, İncecik, Mancarlar, Mülküsehsuvar, Pelitpınarı, Selimköy, Seyitaliler, Süllü 09.00-17.00. Dilovası Ahatlı, Alihocalar, Duraklı, Elbizli, Emek, Hatipler, Kargalı, Tepemanayır 09.00-17.00; Kargalı, Yağcılar 09.00-17.00.",
+          "Kocaeli 10 Aralık 2026 elektrik kesintisi: Kartepe İbrikdere, Maşukiye 09.00-17.00; Balaban, Çepni, Suadiye 09.00-17.00; İstasyon 09.00-11.30; Çepni, Suadiye 12.00-14.30; İbrikdere 12.00-14.30; Acısu 15.00-17.30. Körfez Alihocalar, Cuma, Dikenli, Karagöllü 09.30-17.00.",
+          "Kocaeli 10 Aralık 2026 elektrik kesintisi: Gölcük Dumlupınar 09.00-10.30; Çiftlik 11.00-12.15; İpek Yolu, Piyalepaşa 12.45-14.45. Karamürsel Akpınar, Safiye, Suludere 09.00-17.00; Dumlupınar 11.00-13.00; Ulaşlı Yalı, Ulaşlı 14.00-15.30. İzmit Gündoğdu, Yeşilova 09.00-17.00.",
+          "Kocaeli 10 Aralık 2026 elektrik kesintisi: Başiskele Aydınkent, Yeşilyurt 09.00-17.00. Gebze İnönü 08.30-12.00; Mimar Sinan 13.00-16.00. Darıca Kazımkarabekir, Nenehatun 08.30-12.00.",
+          "Kocaeli 10 Aralık 2026 elektrik kesintisi: listeyi mahallesi olan birine gönder, kaydet, Kocaeli Radar'ı takip et. Arıza bildirimi: SEDAŞ 186."
+        ],
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-10T08:26:00+03:00",
+        "media_id": "18081448661774151",
+        "story_media_id": "17904393876674448"
+      }
     }
-   ],
-   "carousel": {
-    "dir": "c/2026-11-27-elektrik",
-    "slides": [
-     "c/2026-11-27-elektrik/01.jpg",
-     "c/2026-11-27-elektrik/02.jpg",
-     "c/2026-11-27-elektrik/03.jpg",
-     "c/2026-11-27-elektrik/04.jpg",
-     "c/2026-11-27-elektrik/05.jpg",
-     "c/2026-11-27-elektrik/06.jpg",
-     "c/2026-11-27-elektrik/07.jpg"
-    ],
-    "caption": "⚡ Kocaeli elektrik kesintisi 27 Kasım: 8 ilçede, en uzun Körfez 09.30-17.30\nMahallen listede mi? Kaydır 👉\nGebze 8, Darıca 2, Çayırova 1, İzmit 3, Derince 4, Körfez 5, Dilovası 2 mahalle ve Kandıra'da 34 yerleşim.\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ, Özgün Kocaeli\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze #kandıra",
-    "alt_texts": [
-     "Kocaeli 27 Kasım 2026 elektrik kesintisi: 8 ilçe — Gebze, Darıca, Çayırova, İzmit, Derince, Körfez, Dilovası, Kandıra. Kandıra'da 34 yerleşim 09.00-17.00.",
-     "Kocaeli 27 Kasım 2026 elektrik kesintisi özeti: Gebze 8 mahalle 01.00-17.00, Darıca 2 mahalle 08.30-16.00, Çayırova 1 mahalle 11.00-14.00, İzmit 3 mahalle 09.00-17.00, Derince 4 mahalle 09.00-16.45, Körfez 5 mahalle 09.30-17.30, Dilovası 2 mahalle 09.00-15.00, Kandıra 34 yerleşim 09.00-17.00.",
-     "Kocaeli 27 Kasım 2026 elektrik kesintisi: Gebze Pelitli 01.00-02.00; Kirazpınar 09.00-17.00; Osman Yılmaz 09.00-17.00; Hürriyet 09.00-14.00; Akse, Atatürk, Özgürlük, Şekerpınar 10.00-12.00; Darıca Kazımkarabekir 08.30-16.00.",
-     "Kocaeli 27 Kasım 2026 elektrik kesintisi: Darıca Bağlarbaşı 09.00-16.00; Çayırova Akse 11.00-14.00; İzmit Yassıbağ, Çubuklubala, Kısalar 09.00-17.00; Derince İbnisina 09.00-12.00, Çınarlı ve Deniz 12.15-14.15.",
-     "Kocaeli 27 Kasım 2026 elektrik kesintisi: Derince Çenedağ ve Deniz 14.30-15.30, Deniz 15.45-16.45; Körfez Karayakuplu, Kutluca, Osmanlı, Şemsettin, Sevindikli 09.30-17.30; Dilovası Çerkeşli 09.00-15.00, Çerkeşli ve Tavşancıl 10.00-12.00; Kandıra Ağaçağıl, Ahmethacılar, Akçakese 09.00-17.00.",
-     "Kocaeli 27 Kasım 2026 elektrik kesintisi, Kandıra 09.00-17.00: Akmeşe Atatürk, Akmeşe Cumhuriyet, Ambarcı, Bağlıca, Çalyer, Çavuşoğlu, Dalca, Deliveli, Düğmeciler, Elmacık, Goncaaydın, Güvercinlik, Hıdırlar, Karadavutlu, Karadivan, Kaymaz, Kaymaz Erikli, Kısalar, Kocakaymas, Nasuhlar, Ömerli, Pirceler, Şahinler, Sarışeyh, Sarnıçlar, Selimköy, Şerefsungur, Terziler, Üğümce, Yenice, Yusufça.",
-     "Kocaeli Radar: listede mahallesi olan birine gönder, kaydet, takip et. Arıza bildirimi SEDAŞ 186."
-    ],
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-11-27T08:39:17+03:00",
-    "media_id": "18104912978537328"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "created_at": "2026-12-03T08:25:00+03:00",
-   "status": "published",
-   "videos": [
-    {
-     "file": "v/2026-12-03-kesinti.mp4",
-     "title": "Gebze'de 11 mahalle: 3 Aralık'ta 6 ilçede elektrik kesintisi",
-     "caption": "⚡ Kocaeli elektrik kesintisi 3 Aralık: 6 ilçede, en uzun Gebze Tatlıkuyu 8 saat\nSEDAŞ'ın planlı çalışmaları nedeniyle bugün Gebze, Çayırova, Darıca, İzmit, Kandıra ve Körfez'de kesinti var.\nGebze'de 11 mahalle listede: Tatlıkuyu'da 09.30-17.30, Osmangazi ve Yenikent'te 08.30-12.00. Çayırova İnönü 09.00-17.00, Darıca Abdi İpekçi ve Fevziçakmak 12.00-16.00.\n\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\n\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ planlı kesinti listesi (Sabır Gazetesi, Türkiye Gazetesi)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
-     "voice": "aylin",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-03T08:08:22+03:00",
-     "story_media_id": "18111819596249265",
-     "reel_media_id": "18430794976155276"
-    },
-    {
-     "file": "v/2026-12-03-ters-yon-cekici.mp4",
-     "title": "İzmit'te otoyolda ters yönde çekici: 2,19 promil, 140 bin TL ceza",
-     "caption": "🚗 İzmit'te otoyolda ters yönde çekici: sürücü 2,19 promil alkollü çıktı\nKuzey Marmara Otoyolu'nun İzmit kesiminde ters yönde ilerleyen bir çekiciyi otoyol jandarması güvenli şekilde durdurdu.\nSürücüye 140 bin TL idari para cezası kesildi, ehliyetine 2 yıl 60 gün el konuldu ve hakkında adli işlem başlatıldı.\n\nOtoyolda ters yönde araç görürseniz 112'yi arayın. Bu yolu kullanan birine gönder.\nGörseller temsilidir.\nKaynak: Jandarma Genel Komutanlığı (AA, Gölcük Postası)\n\n#kocaeli #kocaeliradar #kocaelitrafik #kuzeymarmaraotoyolu #izmit",
-     "voice": "aylin",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-03T12:34:50+03:00",
-     "story_media_id": "18139183933747102",
-     "reel_media_id": "18139546451500120"
-    },
-    {
-     "file": "v/2026-12-03-kar-hazirlik.mp4",
-     "title": "Kocaeli'de Pazartesi karla karışık yağmur: Büyükşehir 478 araçla hazır",
-     "caption": "🌨️ Kocaeli'de Pazartesi karla karışık yağmur: Büyükşehir 478 araçla hazır\nMeteoroloji'ye göre Kocaeli'de bugün akşam 18.00'e kadar yağmur, Cuma yağış, Pazartesi (7 Aralık) karla karışık yağmur bekleniyor.\nBüyükşehir 2.407 km'lik yol ağında 478 araç ve iş makinesi, 1.200 personel ve 50 bin ton tuzla 7/24 görevde. Kartepe, Körfez İlimtepe ve Umuttepe'de tuzlama başladı.\n\nYolda sorun görürseniz: 112 ve 153. Pazartesi erken yola çıkacak birine gönder.\nGörseller temsilidir.\nKaynak: MGM (GZT), Kocaeli Büyükşehir Belediyesi (İHA, Kocaeli Meydan)\n\n#kocaeli #kocaeliradar #havadurumu #kocaelihavadurumu #kartepe",
-     "voice": "emre",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-03T15:35:01+03:00",
-     "story_media_id": "18077376320493400",
-     "reel_media_id": "17920569063520397"
-    },
-    {
-     "file": "v/2026-12-03-gebze-altyapi.mp4",
-     "title": "Gebze, Darıca ve Çayırova'ya 22 km altyapı: hangi mahalleler?",
-     "caption": "💧 Gebze, Darıca ve Çayırova'ya 22 km altyapı: hangi mahalleler?\nİSU, üç ilçede 12.140 m içme suyu, 6.176 m kanalizasyon, 3.590 m yağmur suyu hattı ve 340 m trapez kanal çalışması yürütüyor.\nGebze: Arapçeşme, Muallimköy, Mevlana, Beylikbağı. Darıca: Fevzi Çakmak, Osman Gazi, Kazım Karabekir. Çayırova: Özgürlük, Şekerpınar.\n\nMahallenizde çalışma ekiplerini gördünüz mü?\nKaynak: Kocaeli Büyükşehir Belediyesi İSU (Gebze Haber)\n\n#kocaeli #kocaeliradar #kocaelibüyükşehir #kocaelihaber #gebze",
-     "voice": "emre",
-     "sim": false,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-03T18:34:38+03:00",
-     "story_media_id": "18143609800714775",
-     "reel_media_id": "18084566027391294"
-    }
-   ],
-   "carousel": {
-    "dir": "c/2026-12-03-elektrik",
-    "slides": [
-     "c/2026-12-03-elektrik/01.jpg",
-     "c/2026-12-03-elektrik/02.jpg",
-     "c/2026-12-03-elektrik/03.jpg",
-     "c/2026-12-03-elektrik/04.jpg",
-     "c/2026-12-03-elektrik/05.jpg",
-     "c/2026-12-03-elektrik/06.jpg"
-    ],
-    "caption": "⚡ Kocaeli elektrik kesintisi 3 Aralık: 6 ilçede, en uzun Gebze Tatlıkuyu 8 saat\nMahallen listede mi? Kaydır 👉\nGebze 11, Kandıra 6, Çayırova 5, Körfez 5, İzmit 3, Darıca 2 mahalle.\n\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ planlı kesinti listesi (Sabır Gazetesi, Türkiye Gazetesi)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
-    "alt_texts": [
-     "Kocaeli 3 Aralık 2026 elektrik kesintisi: 6 ilçe (Gebze, Çayırova, Darıca, Kandıra, Körfez, İzmit); Gebze'de 11 mahalle, en uzun Gebze Tatlıkuyu 09.30-17.30.",
-     "Kocaeli 3 Aralık 2026 elektrik kesintisi özeti: Gebze 11 mahalle 01.00-17.30, Çayırova 5 mahalle 09.00-17.00, Darıca 2 mahalle 12.00-16.00, Kandıra 6 mahalle 09.00-17.00, Körfez 5 mahalle 11.00-17.00, İzmit 3 mahalle 09.00-17.00.",
-     "Kocaeli 3 Aralık 2026 elektrik kesintisi: Gebze Tatlıkuyu 09.30-17.30; Osmangazi, Yenikent 08.30-12.00; Eskihisar, İstasyon 09.00-14.00; Gaziler, Mevlana, Yavuz Selim 13.00-17.00; Ulus 13.30-17.00; Barış, Tatlıkuyu, İstasyon, Kazımkarabekir 01.00-02.00. Çayırova İnönü 09.00-17.00.",
-     "Kocaeli 3 Aralık 2026 elektrik kesintisi: Çayırova Özgürlük 09.30-13.30 ve 10.00-14.00; Emek, İnönü, Mimar Sinan, Yavuz Selim 14.00-17.00. Darıca Abdi İpekçi, Fevziçakmak 12.00-16.00. Kandıra Akçabeyli, Arıfağa, Emekevler, Karaağaç, Pınardüzü 09.00-15.30; Çalköy 09.00-17.00.",
-     "Kocaeli 3 Aralık 2026 elektrik kesintisi: Körfez Atalar, Mimar Sinan 11.00-12.30; Hacı Osman, Mimar Sinan 13.00-15.00; Kirazlıyalı, Şirinyalı 15.00-17.00. İzmit Balören, Kozluca, Orhaniye 09.00-17.00.",
-     "Kocaeli 3 Aralık 2026 elektrik kesintisi: listede mahallesi olan birine gönder, kaydet, Kocaeli Radar'ı takip et. Arıza bildirimi: SEDAŞ 186."
-    ],
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-12-03T08:40:41+03:00",
-    "media_id": "17960053383293484",
-    "story_media_id": "18139270033659879"
-   }
-  },
-  {
-   "date": "2026-12-04",
-   "created_at": "2026-12-04T08:25:00+03:00",
-   "status": "published",
-   "videos": [
-    {
-     "file": "v/2026-12-04-kesinti.mp4",
-     "title": "Gebze'de 9 mahalle: 4 Aralık'ta 9 ilçede elektrik kesintisi",
-     "caption": "⚡ Kocaeli elektrik kesintisi 4 Aralık: Gebze'de 9 mahalle, en uzun Kandıra Pınarlı 9 saat\nSEDAŞ'ın planlı çalışmaları nedeniyle bugün Gebze, Darıca, Çayırova, İzmit, Kandıra, Başiskele, Gölcük, Karamürsel ve Kartepe'de kesinti var.\nGebze'de Mimar Sinan, Yavuz Selim, İnönü, Ulus ve Özgürlük dahil 9 mahalle listede; İzmit Çubuklubala, Çubukluosmaniye, Orhaniye ve Yassıbağ'da 09.00-17.00. Darıca Fevziçakmak 10.00-14.00, Çayırova Atatürk 14.00-17.00.\n\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\n\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ planlı kesinti listesi (Kocaeli Kent Gazetesi, Haberler.com, Özgün Kocaeli)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
-     "voice": "aylin",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-04T08:06:00+03:00",
-     "story_media_id": "18133187992846948",
-     "reel_media_id": "18197639566403922"
-    },
-    {
-     "file": "v/2026-12-04-masukiye-yol.mp4",
-     "title": "Kartepe Maşukiye'de Sapanca Yolu Caddesi 7 gün kapalı",
-     "caption": "🚧 Kartepe Maşukiye'de Sapanca Yolu Caddesi 7 gün trafiğe kapalı\nKocaeli Büyükşehir'in altyapı çalışması nedeniyle yol 4 Aralık Cuma ile 10 Aralık Perşembe arasında her gün 09.30-16.30 saatlerinde kapalı olacak.\nSürücüler Akçakese Sokak, Manavgat Caddesi ve Bostancı Caddesi güzergâhını kullanacak; 261, 262 ve 265 numaralı otobüs hatları da çalışma saatlerinde alternatif güzergâhtan gidecek.\n\nBu yolu kullanan birine gönder.\nGörseller temsilidir.\nKaynak: Kocaeli Büyükşehir Belediyesi (Mavi Kocaeli)\n\n#kocaeli #kocaeliradar #kocaelitrafik #kocaelibüyükşehir #kartepe",
-     "voice": "emre",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-04T12:34:35+03:00",
-     "story_media_id": "18105131288436775",
-     "reel_media_id": "18103234703555259"
-    }
-   ],
-   "carousel": {
-    "dir": "c/2026-12-04-elektrik",
-    "slides": [
-     "c/2026-12-04-elektrik/01.jpg",
-     "c/2026-12-04-elektrik/02.jpg",
-     "c/2026-12-04-elektrik/03.jpg",
-     "c/2026-12-04-elektrik/04.jpg",
-     "c/2026-12-04-elektrik/05.jpg",
-     "c/2026-12-04-elektrik/06.jpg",
-     "c/2026-12-04-elektrik/07.jpg"
-    ],
-    "caption": "⚡ Kocaeli elektrik kesintisi 4 Aralık: 9 ilçede, en uzun Kandıra Pınarlı 9 saat\nGebze, Darıca, Çayırova, İzmit, Kandıra, Başiskele, Gölcük, Karamürsel ve Kartepe'de planlı kesinti var.\nMahallen listede mi? Kaydır 👉\nListede mahallesi olan birine gönder.\n\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ planlı kesinti listesi (Kocaeli Kent Gazetesi, Haberler.com, Özgün Kocaeli)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
-    "alt_texts": [
-     "Kocaeli 4 Aralık 2026 elektrik kesintisi: 9 ilçede planlı kesinti (Gebze, Darıca, Çayırova, İzmit, Kandıra, Başiskele, Gölcük, Karamürsel, Kartepe); en uzun Kandıra Pınarlı 09.00-18.00, 9 saat.",
-     "Kocaeli 4 Aralık elektrik kesintisi özeti: GEBZE 9 mahalle; İZMİT 4 mahalle; DARICA 3 mahalle; ÇAYIROVA 3 mahalle; KANDIRA 4 mahalle; BAŞİSKELE 14 mahalle; GÖLCÜK 4 mahalle; KARTEPE 6 mahalle; KARAMÜRSEL 2 mahalle",
-     "Kocaeli 4 Aralık elektrik kesintisi: GEBZE: Beylikbağı, Cumhuriyet, İstasyon, Mimar Sinan 02.30-04.00; İnönü 08.30-12.00; Ulus, Yavuz Selim 09.00-11.00; Adem Yavuz 10.00-10.30; Adem Yavuz, Özgürlük 10.30-11.00; Mimar Sinan, Yavuz Selim 11.00-14.00; Mimar Sinan 13.00-17.00 | İZMİT: Çubuklubala, Çubukluosmaniye, Orhaniye, Yassıbağ 09.00-17.00",
-     "Kocaeli 4 Aralık elektrik kesintisi: İZMİT: Çubuklubala, Çubukluosmaniye, Orhaniye, Yassıbağ 09.00-17.00 | DARICA: Cumhuriyet 08.30-09.30; Fevziçakmak 10.00-14.00; Abdi İpekçi, Fevziçakmak 10.30-14.00 | ÇAYIROVA: Yeni 09.00-13.00; Atatürk 14.00-17.00; Özgürlük 14.30-17.00",
-     "Kocaeli 4 Aralık elektrik kesintisi: KANDIRA: Akçabeyli, Cebeci, Kefken 09.00-15.30; Pınarlı 09.00-18.00 | BAŞİSKELE: Atakent, Bahçecik Kılıçarslan, Ferhadiye, Havuzlubahçe, Nüzhetiye, Panayır, Servetiye Karşı, Seymen, Yeniköy Merkez 01.00-02.00; Doğantepe, Karatepe, Paşadağ, Rahmiye 02.00-03.00; Doğantepe, Paşadağ 09.00-11.00; Doğantepe 11.00-13.00; Yaylacık 13.00-16.00",
-     "Kocaeli 4 Aralık elektrik kesintisi: GÖLCÜK: Hisareyn Merkez, Karaköprü, Yazlık Merkez, Yazlık Yeni 09.00-17.00 | KARTEPE: Eşme, Esmeahmediye, Havluburun, Uzuntarla 09.00-12.00; İbrikdere, Ketenciler 09.00-16.00 | KARAMÜRSEL: Karapınar, Pazarköy 09.30-11.00; Karapınar, Pazarköy 12.30-14.30",
-     "Kocaeli 4 Aralık elektrik kesintisi: listeyi gönder, kaydet, takip et. Arıza bildirimi: SEDAŞ 186."
-    ],
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-12-04T08:38:00+03:00",
-    "media_id": "18157524529493357",
-    "story_media_id": "18098174807692998"
-   }
-  },
-  {
-   "date": "2026-12-09",
-   "created_at": "2026-12-09T08:15:00+03:00",
-   "status": "published",
-   "videos": [
-    {
-     "file": "v/2026-12-09-kesinti.mp4",
-     "title": "9 Aralık: Kocaeli'de 8 ilçede elektrik kesintisi, Gebze'de 8 mahalle",
-     "caption": "⚡ Kocaeli elektrik kesintisi 9 Aralık: 8 ilçede, en uzun 8 saat\nGebze'de 8 mahallede kesinti var: Kargalı, Yağcılar ve Duraklı 09.00-17.00, Yenikent 08.30-12.00, Arapçeşme 09.30-15.00, Gaziler, Mevlana ve Yavuz Selim 13.00-16.00.\nİzmit Tavşantepe ve Bekirdere, Gölcük Yazlık ve Hisareyn, Körfez Güney, Kartepe, Karamürsel, Derince ve Başiskele'de de planlı çalışma var.\n\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ, Kocaeli Kent Gazetesi\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
-     "voice": "aylin",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-09T08:19:00+03:00",
-     "story_media_id": "18589506337077846",
-     "reel_media_id": "18006215774796710"
-    },
-    {
-     "file": "v/2026-12-09-firtina.mp4",
-     "title": "Kocaeli'de bugün fırtına: rüzgar 90 km'ye çıkabilir",
-     "caption": "🌬️ Kocaeli'de bugün fırtına: rüzgar 90 km'ye çıkabilir\nKocaeli Valiliği, MGM verilerine göre bugün (9 Aralık) batı ve güneybatıdan saatte 50-75 km, yer yer 90 km hızla fırtına uyarısı yaptı. Öğle saatlerinde rüzgar kuzeybatıya dönecek.\nFırtınanın bölgenin batısında bu akşam, doğusunda Perşembe öğle saatlerinde etkisini yitirmesi bekleniyor; ulaşımda aksamalar yaşanabilir.\n\nBugün yola çıkacak birine gönder.\nKaynak: Kocaeli Valiliği, MGM\n\n#kocaeli #kocaeliradar #havadurumu #kocaelihavadurumu #izmit",
-     "voice": "emre",
-     "sim": false,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-09T12:33:28+03:00",
-     "story_media_id": "18345976201261787",
-     "reel_media_id": "18006872487008826"
-    },
-    {
-     "file": "v/2026-12-09-dolandiricilik-uyarisi.mp4",
-     "title": "Valilikten uyarı: Vali adına para isteyen dolandırıcılara dikkat",
-     "caption": "🚨 Kocaeli Valiliği uyardı: Vali adına para isteyen dolandırıcılara dikkat\nSon günlerde Vali, Vali Yardımcıları, Kaymakamlar ve müdürlüklerin adı kullanılarak Kocaeli'de ve il dışında hayırsever vatandaşlardan ve şirketlerden yardım parası istendiği tespit edildi.\nValilik: Hiçbir devlet kurumu veya görevlisi vatandaştan bu şekilde para talep edemez. İtibar etmeyin, ödeme yapmayın, hemen ihbar edin.\n\nBu uyarıyı ailendeki büyüklere gönder.\nKaynak: Kocaeli Valiliği (Gölcük Postası)\n\n#kocaeli #kocaeliradar #sondakika #kocaelihaber #izmit",
-     "voice": "aylin",
-     "sim": false,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-09T15:34:20+03:00",
-     "story_media_id": "17966577516249815",
-     "reel_media_id": "18380988202212132"
-    }
-   ],
-   "carousel": {
-    "dir": "c/2026-12-09-elektrik",
-    "slides": [
-     "c/2026-12-09-elektrik/01.jpg",
-     "c/2026-12-09-elektrik/02.jpg",
-     "c/2026-12-09-elektrik/03.jpg",
-     "c/2026-12-09-elektrik/04.jpg",
-     "c/2026-12-09-elektrik/05.jpg",
-     "c/2026-12-09-elektrik/06.jpg"
-    ],
-    "caption": "⚡ Kocaeli elektrik kesintisi 9 Aralık: 8 ilçede, en uzun 8 saat\nMahallen listede mi? Kaydır 👉\nGebze (8 mahalle), Gölcük, Kartepe, Karamürsel, Derince, Başiskele, İzmit ve Körfez'de SEDAŞ planlı çalışması var; saatler mahalleye göre 08.30 ile 17.30 arasında.\n\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ, Kocaeli Kent Gazetesi\n\n#kocaeli #kocaeliradar #elektrikkesintisi #gebze",
-    "alt_texts": [
-     "Kocaeli 9 Aralık 2026 elektrik kesintisi kapağı: 8 ilçede (Gebze, Gölcük, Kartepe, Karamürsel, Derince, Başiskele, İzmit, Körfez) planlı kesinti, Gebze'de 8 mahalle, en uzun 8 saat.",
-     "Kocaeli 9 Aralık elektrik kesintisi özeti: Gebze 8 mahalle 08.30-17.00, Gölcük 7 mahalle 09.00-17.00, Kartepe 6 mahalle 09.00-17.30, Karamürsel 6 mahalle 09.00-17.00, Derince 5 mahalle 09.00-15.00, Başiskele 2 mahalle 09.00-17.00, İzmit 2 mahalle 09.00-17.00, Körfez 2 mahalle 09.30-17.30.",
-     "Kocaeli 9 Aralık elektrik kesintisi: Gebze Yenikent 08.30-12.00; Kargalı, Yağcılar, Duraklı 09.00-17.00; Arapçeşme 09.30-15.00; Gaziler, Mevlana, Yavuz Selim 13.00-16.00. Gölcük Hisareyn Merkez, Karaköprü, Yazlık Merkez, Yazlık Yeni 09.00-17.00; Atatürk, Topçular, Yukarı 09.00-16.00. Kartepe Ataevler 09.00-11.30.",
-     "Kocaeli 9 Aralık elektrik kesintisi: Kartepe Akmeşe Atatürk, Akmeşe Cumhuriyet 09.00-17.00; Ataevler, Emekevler, Sarımeşe 12.00-14.30; Uzunçiftlik 15.00-17.30. Karamürsel Avcıköy, Çamdibi, Fulacık, Kızderbent, Semetler, Yalakdere 09.00-17.00. Derince Çınarlı 09.00-11.00; Akpınar, Çınarlı, Kocatepe, Mersincik, Şirintepe 11.00-13.00.",
-     "Kocaeli 9 Aralık elektrik kesintisi: Derince Akpınar, Çınarlı, Kocatepe, Mersincik, Şirintepe 13.00-15.00. Başiskele Fatih, Paşadağ 09.00-17.00. İzmit Bekirdere, Tavşantepe 09.00-17.00. Körfez Güney 09.30-17.30; Fatih, Güney 14.00-17.30.",
-     "Kocaeli 9 Aralık elektrik kesintisi: listeyi mahallesi olan birine gönder, kaydet, takip et. Arıza bildirimi: SEDAŞ 186."
-    ],
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-12-09T08:50:00+03:00",
-    "media_id": "18144180058623291",
-    "story_media_id": "18122650399785805"
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "created_at": "2026-12-10T07:55:00+03:00",
-   "status": "scheduled",
-   "videos": [
-    {
-     "file": "v/ozel-2026-12-10-regaip-kandili.mp4",
-     "title": "Regaip Kandiliniz mübarek olsun",
-     "caption": "🌙 Regaip Kandiliniz mübarek olsun!\nİzmit'ten Gebze'ye, Kandıra'dan Karamürsel'e 12 ilçemizin tüm hanelerine huzur, sağlık ve bereket dileriz.\nBu mübarek gecede dualarınız kabul olsun.\n\nKandil mesajını yorumlara yaz 👇\n\n#kocaeli #kocaeliradar #regaipkandili #kandil #hayırlıkandiller",
-     "voice": "emre",
-     "sim": false,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-10T07:55:00+03:00",
-     "story_media_id": "18234139792335441",
-     "reel_media_id": "18429799390152401"
-    },
-    {
-     "file": "v/2026-12-10-kesinti.mp4",
-     "title": "52 mahallede elektrik yok: 10 Aralık'ta 10 ilçede kesinti",
-     "caption": "⚡ Kocaeli elektrik kesintisi 10 Aralık: 10 ilçede, en uzun İzmit Gündoğdu 8 saat\nSEDAŞ'ın planlı çalışmaları nedeniyle bugün 10 ilçede 52 mahallede kesinti var. Kandıra'da 14, Dilovası'nda 9 mahalle ile İzmit Gündoğdu ve Yeşilova'da 09.00-17.00.\nGebze Mimar Sinan 13.00-16.00, Kartepe Acısu 15.00-17.30; Darıca Nenehatun, Kazımkarabekir ve Gebze İnönü 08.30-12.00. Körfez, Gölcük, Karamürsel ve Başiskele de listede.\n\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ planlı kesinti listesi (Kocaeli Barış Gazetesi)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #izmit",
-     "voice": "aylin",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-10T12:33:31+03:00",
-     "story_media_id": "18121866404517888",
-     "reel_media_id": "18148199326606939"
-    },
-    {
-     "file": "v/2026-12-10-gebze-yol.mp4",
-     "title": "Gebze'de 1175. Sokak 3 ay trafiğe kapalı",
-     "caption": "🚧 Gebze'de 1175. Sokak 3 ay trafiğe kapalı\nKocaeli Büyükşehir'in duyurusuna göre Gebze Millet Bahçesi yapım işi kapsamındaki kavşak çalışması nedeniyle 1175. Sokak 9 Aralık'tan 9 Mart 2027'ye kadar araç trafiğine kapalı.\nSanayi sitesi girişindeki 1180. Sokak yalnızca kuzey yönüne (Kirazpınar istikameti) açık. Sanayi sitesine girişler TEM yan yoldan Hasköy Sanayi Sitesi üzerinden, diğer çıkışlar D-100 üst geçidinin altından yapılacak.\n\nBu güzergâhı kullanan birine gönder.\nGörseller temsilidir.\nKaynak: Kocaeli Büyükşehir Belediyesi (Kocaeli Barış Gazetesi)\n\n#kocaeli #kocaeliradar #gebze #kocaelitrafik #kocaelibüyükşehir",
-     "voice": "emre",
-     "sim": true,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
-    },
-    {
-     "file": "v/2026-12-10-hava-hafta-sonu.mp4",
-     "title": "Kocaeli'de Pazar sıcaklık 9 derece düşüyor",
-     "caption": "🌧️ Kocaeli'de Pazar sıcaklık 9 derece düşüyor: Cumartesi 15°, Pazar 6°\nMeteoroloji verilerine göre bu akşam 18.00'den sonra yağmur yeniden başlıyor. Cumartesi sağanak, Pazar yağmur bekleniyor; en yüksek sıcaklık Cumartesi 15, Pazar 6 derece.\nPazartesi en düşük sıcaklık -1 dereceye iniyor; sabah erken çıkacaklar buzlanmaya dikkat.\n\nHafta sonu dışarıda plan yapan birine gönder.\nGörseller temsilidir.\nKaynak: MGM (Kocaeli Barış Gazetesi, NTV Hava Durumu)\n\n#kocaeli #kocaeliradar #izmit #havadurumu #kocaelihavadurumu",
-     "voice": "aylin",
-     "sim": true,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
-    }
-   ],
-   "carousel": {
-    "dir": "c/2026-12-10-elektrik",
-    "slides": [
-     "c/2026-12-10-elektrik/01.jpg",
-     "c/2026-12-10-elektrik/02.jpg",
-     "c/2026-12-10-elektrik/03.jpg",
-     "c/2026-12-10-elektrik/04.jpg",
-     "c/2026-12-10-elektrik/05.jpg",
-     "c/2026-12-10-elektrik/06.jpg",
-     "c/2026-12-10-elektrik/07.jpg"
-    ],
-    "caption": "⚡ Kocaeli elektrik kesintisi 10 Aralık: 10 ilçede, en uzun İzmit Gündoğdu ve Yeşilova 8 saat\nMahallen listede mi? Kaydır 👉\nKandıra'da 14, Dilovası'nda 9, Kartepe'de 7 mahalle; Gebze, Darıca, Körfez, Gölcük, Karamürsel ve Başiskele de listede.\n\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ planlı kesinti listesi (Kocaeli Barış Gazetesi)\n\n#kocaeli #kocaeliradar #elektrikkesintisi #izmit",
-    "alt_texts": [
-     "Kocaeli 10 Aralık 2026 elektrik kesintisi: 10 ilçede planlı kesinti; en uzun İzmit Gündoğdu ve Yeşilova 09.00-17.00 (8 saat). Etkilenen ilçeler: Kandıra, Dilovası, Kartepe, Körfez, Gölcük, Karamürsel, İzmit, Başiskele, Gebze, Darıca.",
-     "Kocaeli 10 Aralık 2026 elektrik kesintisi özeti: Kandıra 14 mahalle 09.00-17.00; Dilovası 9 mahalle 09.00-17.00; Kartepe 7 mahalle 09.00-17.30; Körfez 4 mahalle 09.30-17.00; Gölcük 4 mahalle 09.00-14.45; Karamürsel 6 mahalle 09.00-17.00; İzmit 2 mahalle 09.00-17.00; Başiskele 2 mahalle 09.00-17.00; Gebze 2 mahalle 08.30-16.00; Darıca 2 mahalle 08.30-12.00.",
-     "Kocaeli 10 Aralık 2026 elektrik kesintisi: Kandıra Döngelli, Kırkarmut, Sinanlıbilalli, Sucuali, Yusufça 09.00-17.00; Çakırcaali, Ferizli, İncecik, Mancarlar, Mülküsehsuvar, Pelitpınarı, Selimköy, Seyitaliler, Süllü 09.00-17.00. Dilovası Ahatlı, Alihocalar, Duraklı, Elbizli, Emek, Hatipler, Kargalı, Tepemanayır 09.00-17.00; Kargalı, Yağcılar 09.00-17.00.",
-     "Kocaeli 10 Aralık 2026 elektrik kesintisi: Kartepe İbrikdere, Maşukiye 09.00-17.00; Balaban, Çepni, Suadiye 09.00-17.00; İstasyon 09.00-11.30; Çepni, Suadiye 12.00-14.30; İbrikdere 12.00-14.30; Acısu 15.00-17.30. Körfez Alihocalar, Cuma, Dikenli, Karagöllü 09.30-17.00.",
-     "Kocaeli 10 Aralık 2026 elektrik kesintisi: Gölcük Dumlupınar 09.00-10.30; Çiftlik 11.00-12.15; İpek Yolu, Piyalepaşa 12.45-14.45. Karamürsel Akpınar, Safiye, Suludere 09.00-17.00; Dumlupınar 11.00-13.00; Ulaşlı Yalı, Ulaşlı 14.00-15.30. İzmit Gündoğdu, Yeşilova 09.00-17.00.",
-     "Kocaeli 10 Aralık 2026 elektrik kesintisi: Başiskele Aydınkent, Yeşilyurt 09.00-17.00. Gebze İnönü 08.30-12.00; Mimar Sinan 13.00-16.00. Darıca Kazımkarabekir, Nenehatun 08.30-12.00.",
-     "Kocaeli 10 Aralık 2026 elektrik kesintisi: listeyi mahallesi olan birine gönder, kaydet, Kocaeli Radar'ı takip et. Arıza bildirimi: SEDAŞ 186."
-    ],
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-12-10T08:26:00+03:00",
-    "media_id": "18081448661774151",
-    "story_media_id": "17904393876674448"
-   }
-  }
- ]
+  ]
 }
