@@ -234,18 +234,11 @@
      "Beyoğlu 10 Aralık elektrik kesintisi: Cihangir 09.00-17.00, Kılıçali Paşa 09.00-17.00, Pürtelaş Hasan Efendi 09.00-17.00",
      "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186"
     ],
-<<<<<<< HEAD
     "story_done": true,
     "post_done": true,
     "posted_at": "2026-12-10T08:06:49+03:00",
     "media_id": "18121955149812951",
     "story_media_id": "18104546375443222"
-=======
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
->>>>>>> 106407a (Regaip Kandili videosu paylaşıldı (10.12))
    },
    "weekend_carousel": {
     "dir": "beyoglu/c/2026-12-10-haftasonu",
