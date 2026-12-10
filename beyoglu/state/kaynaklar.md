@@ -35,7 +35,6 @@ Beyoğlu Belediyesi resmi hesabı, İstanbul son dakika ve trafik sayfaları. Ku
 growth.md'deki kurala uy: siyasi haberden Reels yok; büyük gelişmede en fazla bir sade hikâye/karusel.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 09.12.2026 08:46: Grup 1-2 + Taksim/metro-vapur + deprem/AKOM aramaları yeni Beyoğlu A/B olayı göstermedi (sonuçlar eski/bilinen: Taksim metro/F1 kapanışı 25.11, evde ölüm, uyuşturucu = asayiş). AKOM 8.12 tahmini: 12.12 Cmt kuvvetli sağanak, renk kodu yok. LASK-FB bu akşam (TRT 1, TRT Spor); program videosu 10:00 sonrası.
 - 09.12.2026 09:15 (hikâye): windbornesystems İstanbul 'As of 8.12 13:57' (bugün değil) → buluttan.com Beyoğlu kullanıldı (9.12 09:00, min/max, mm). truncgil Update_Date 8.12 13:30, TCMB bülteni 8.12 (USD/EUR sapma <%0,2).
 - 09.12.2026 09:46: Lodos: Şehir Hatları iptal listesi Cumhuriyet (09:30) ve TGRT (09:01) okunuyor; Hürriyet/habererk DHA haberi (İDO/BUDO, Harem-Sirkeci). sehirhatlari.istanbul curl ile açılmıyor. Deprem: İstanbul/Marmara M4+ yok. LASK-FB bu akşam; program videosu 10:00 sonrası.
 - 09.12.2026 10:50 (son dakika): okunuyor → fotomac.com.tr ve ajansspor.com maç sayfaları, sporx.com/tvdebugun (günlük TV yayın listesi), dha.com.tr haber sayfası.
@@ -50,3 +49,4 @@ growth.md'deki kurala uy: siyasi haberden Reels yok; büyük gelişmede en fazla
 - 09.12.2026 20:46: Grup 1-3 + deprem + spor aramaları yeni Beyoğlu A/B olayı göstermedi (DHA Beyoğlu listesi en yeni 8.12 PTS = asayiş; metruk bina çökmesi 6.12 = eski; deprem Ege/Tunceli, İstanbul değil). LASK-FB 23:00 (TRT 1); sonuç 23:46/00:46 çalışmasında.
 - 09.12.2026 21:46: Grup 1-3 + deprem/Taksim-metro + spor aramaları yeni Beyoğlu A/B olayı göstermedi (kartopu-oyuncu = eski; Taksim M2 kapanışı 25.11 = eski; deprem Ege/Tunceli, İstanbul değil). LASK-FB 23:00 (TRT 1); sonuç 23:46/00:46 çalışmasında.
 - 09.12.2026 22:47: Grup 1-3 + deprem/Taksim-metro + spor aramaları yeni Beyoğlu A/B olayı göstermedi (DHA Beyoğlu listesi en yeni 9.12 Reha Beyoğlu = Beylikdüzü, oyuncu adı; Sözcü Taksim metro yangını 14.04 = eski; deprem Ege, İstanbul değil). LASK-FB 23:00 (TRT 1), bitiş ~00:55 → 23:46 çalışması maç bitimi takibini kurar.
+- 10.12.2026 05:47: Grup 1-3 + deprem + spor aramaları yeni Beyoğlu A olayı göstermedi (Reha Beyoğlu = Beylikdüzü asayiş, oyuncu adı). Gece: yalnızca A/C; bitmiş maç yok (LASK-FB 2-2 paylaşıldı). Perşembe UEFA programı 10:00 sonrası kontrol edilecek.
