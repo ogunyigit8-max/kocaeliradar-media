@@ -279,13 +279,15 @@
     },
     {
       "date": "2026-12-11",
-      "time": "00:56",
+      "time": "01:22",
       "topic": "maç sonucu 2026-12-10: Bayer Leverkusen 4-0 Beşiktaş (UEFA Avrupa Ligi 6. hafta; Moreira 18', Kofane 55', Quansah 86', 90+1'; BJK 10, Leverkusen 15 puan) (Fotomaç, A Spor, Sporx)",
       "level": "C",
       "voice": "emre",
       "sim": false,
       "file": "beyoglu/v/2026-12-10-spor-besiktas-leverkusen.mp4",
-      "reel_posted_at": null
+      "reel_posted_at": "2026-12-11T01:22:00+03:00",
+      "story_media_id": "17884678197548699",
+      "reel_media_id": "18182122702478784"
     }
   ],
   "reel_posted_at": [
