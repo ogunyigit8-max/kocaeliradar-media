@@ -1,15 +1,15 @@
 # Beyoğlu Radar — Büyüme Kuralları (güncel)
-Son güncelleme: 2026-12-09 (14 günlük öğrenme dönemi bitti; bkz. growth-log). Diğer görevler bu dosyayı okuyup uygular.
+Son güncelleme: 2026-12-10 (14 günlük öğrenme dönemi 09.12'de bitti; bkz. growth-log). Diğer görevler bu dosyayı okuyup uygular.
 Etiketler: [VERİ-K] Kocaeli Radar'da doğrulandı · [VERİ] Beyoğlu metrikleri · [META] Meta/Instagram kaynaklı · [ÖNERİ] test edilecek.
 Kocaeli'nin genel kuralları (state/growth.md) burada özetlendi; Beyoğlu'na özel rakamlar ilk 2 haftada Beyoğlu verisiyle öğrenilecek.
 
 ## Durum ve hedef
 - Hesap: Instagram @beyogluradar34 (25.11.2026 açıldı). İlk 14 gün öğrenme dönemi: her gece metrikleri oku, bu dosyayı güncelle.
-- İlk gün (25.11): 77 takipçi; hesap erişimi 8.856, görüntülenme 10.034, erişimin %99,9'u takip etmeyen (Keşfet/öneri), 32 paylaşım, 10 kayıt, 119 etkileşen hesap. Kocaeli aynı gün 9.555 erişim / 1.056 takipçi. [VERİ, n=1 gün]
 - 25.11 kesin veri: erişim 12.500 (%99,96 takip etmeyen), görüntülenme 14.304, 43 paylaşım, 13 kayıt, 146 etkileşen. 26.11 sonu: 106 takipçi (2 günde +106). 26.11 gün içi hesap erişimi yalnızca 744 (önbellek, eksik olabilir); ilk gün öneri patlaması 2. gün sürmedi. [VERİ, n=2 gün]
 - 27.11-01.12 paylaşım yok (görevler limit hatasıyla kesildi): erişim günde 9-18'e düştü, 6 günde +6 takipçi. 02.12 paylaşım dönünce erişim 6.438 (%99,5 takip etmeyen), 45 paylaşım, 128 takipçi (+16). Büyüme tamamen düzenli Reels'e bağlı. [VERİ]
 - 03.12: tek Reels (Kasımpaşa kupa sonucu) + hafta sonu karuseli → erişim 605'e düştü (02.12: 7.572), 135 takipçi. Haber olmayan gün = erişim yok. [VERİ]
 - 04.12 11:00 → 09.12 03:00 2. üretim kesintisi: erişim 5-18/gün, takipçi 135'te kaldı. 09.12: 137 takipçi; 15 günde 11 gün ~0 erişim. Takipçinin %75'i tek günden (25.11 +102) geldi; diğer aktif günler +3/+19/+4. [VERİ]
+- 08-10.12 üretim döndü: erişim 1.533 / 2.291 / 392+ (gün içi) ama 3 günde yalnızca +2 takipçi (137). Maç/spor içeriği erişim getiriyor, takip GETİRMİYOR; takip yalnızca yerel olay günlerinde geldi (25.11 açılış, 02.12 fırtına). [VERİ]
 - Projeksiyon (TAHMİN, 09.12, 15 güne dayanıyor): gerçekleşen ortalama ~+4/gün (kesintiler dahil). Kesintisiz günde 3-4 Reels ile normal gün +5-20, fırtına/A olay günü +20-100 → 25.12 ~200-300, Aralık sonu ~250-350; 1.000 en erken Mart 2027. Kesintiler sürerse Aralık sonu ~150-180. Önceki tahmin (1. ayda 400-700) tutmadı, düşürüldü.
 - Haber hacmi (19–21.11 taraması): 3 günde ~7 video adayı (günde 2–3), çoğu asayiş; 1 tane A seviyesi (İstiklal yangını, tramvay durdu). [VERİ, n=3 gün]
 - Başlangıç temposu (kullanıcı 25.11.2026: "gerekirse günlük haber yayınını çoğalt"): günde en fazla 5 sabah Reels'i (yeterli doğrulanmış haber yoksa daha az) + varsa kesinti karuseli + 4 günlük hikâye (hava, altın, dolar, euro). Son dakika ayrıca. [ÖNERİ]
@@ -37,6 +37,7 @@ Kocaeli'nin genel kuralları (state/growth.md) burada özetlendi; Beyoğlu'na ö
 - Özgün içerik: kendi harita/animasyon videolarımız. Başkasının videosu, fotoğrafı, ekran görüntüsü yok.
 - Clickbait, etkileşim dilenciliği, yanıltıcı başlık yok. Görünür filigran yok. 3 dk'dan uzun Reels yok.
 - Tazelik: haberi aynı gün, mümkünse ilk saatlerde ver.
+- Gerçekçi yapay zekâ görseli kullanma; kullanılırsa "AI ile oluşturuldu" etiketi zorunlu (02.12.2026'dan beri etiketsiz gerçekçi AI içerik öneriden düşüyor, tekrarda tüm profil). Harita/animasyon videolarımız bu kapsamda değil. [META]
 - Ücretli iş birliği olursa "Ücretli ortaklık" etiketi zorunlu.
 
 ## Başlık ve hook [VERİ-K]
@@ -69,6 +70,7 @@ Son: EN FAZLA 5 hashtag.
 - Ulusal duygusal haber (Eskişehir şehitler 1.648, 59 beğeni) ve kullanıcı istekli Beşiktaş tebrik (1.126) yerelden fazla erişti ama takip getirmedi; yerel kural değişmez.
 - Saat: veri az. Gece maç sonucu (00-03) ve sabah 07:30-08:00 kesinti iyi; 21:30 destek videosu zayıf. Akşam slot üstünlüğü KANITLANMADI. [VERİ, n küçük]
 - Aynı haber tek Reels: 02.12 fırtına 4 kopya (kopyalar 1.434-2.967 aldı ama Meta özgünlük riski). Paylaşımdan önce git fetch + breaking.json kontrolü.
+- Güncelleme 10.12: kısaltılmış "Bugün maç var" (10.12) atlama %48, 8,6 sn → önceki %59-68'den iyi; kısa tutma kuralı işe yarıyor. LASK 2-2 FB sonucu atlama %37 (hesabın en iyisi), 357 erişim (00:59'da). Cihangir kesinti Reels'i 554 erişim (tanınan semt başlıkta), atlama %71. [VERİ]
 - Yorum çok az (15 günde ~7); soru cümleleri yorum getirmiyor. Paylaşma çağrısı ("... birine gönder") hava/kupa videolarında paylaşım getirdi; koru.
 
 ## Formatlar
@@ -77,6 +79,7 @@ Son: EN FAZLA 5 hashtag.
 - "Yarın kapalı" uyarısı (maraton, etkinlik, yol çalışması) önceki akşam.
 - Haftalık "Beyoğlu'nda bu hafta sonu" etkinlik karuseli (Perşembe akşamı).
 - Mahalle değişimi / kira-fiyat verisi: haftada en fazla 1.
+- Özel gün/kandil tebriği Reels'i zayıf: Regaip Kandili 10.12 128 erişim, atlama %82 (n=1). Dini/özel gün tebriğinde hikâye yeterli olabilir; 2. örnekte karar ver. [VERİ, n=1]
 - Asayiş (gözaltı, operasyon): ikinci planda; günün ilk videosu yapılmaz.
 - GELİŞME videosu (büyüyen olayın takibi), KENT DÜZENİ haberi ve HIZLI KART: "Rakiplerden ayrışma" bölümü.
 
