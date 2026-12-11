@@ -35,7 +35,6 @@ Beyoğlu Belediyesi resmi hesabı, İstanbul son dakika ve trafik sayfaları. Ku
 growth.md'deki kurala uy: siyasi haberden Reels yok; büyük gelişmede en fazla bir sade hikâye/karusel.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 10.12.2026 10:47: Grup 1 + İstanbul metro/vapur/deprem + spor aramaları yeni Beyoğlu A/B olayı göstermedi (vapur iptalleri 9.12 = eski; Taksim kapanış haberleri eski). aspor ve ajansspor program sayfaları okunuyor; trtspor haber sayfası WebFetch client_error. Program: Leverkusen-BJK 23.00, TS-Jablonec 20.45 (TRT 1).
 - 10.12.2026 11:47: Grup 1-3 + deprem/metro-vapur + spor aramaları yeni Beyoğlu A/B olayı göstermedi (Reha Beyoğlu/kartopu = asayiş/eski; BEDAŞ Cihangir kesintisi sabah paylaşıldı; deprem Akdeniz, İstanbul değil; metro duyuruları eski tarihli). Maçlar: TS-Jablonec 20.45, Leverkusen-BJK 23.00 (program paylaşıldı).
 - 10.12.2026 12:47: Grup 1-3 + deprem/kar-vapur + spor aramaları yeni Beyoğlu A/B olayı göstermedi (Reha Beyoğlu/kartopu = eski asayiş; vapur iptalleri 9.12 = eski; BEDAŞ Cihangir sabah paylaşıldı; deprem listesinde İstanbul M4+ yok). Maçlar: TS-Jablonec 20.45, Leverkusen-BJK 23.00 (program paylaşıldı).
 - 10.12.2026 13:47: Grup 1-3 + deprem/Taksim-metro + Kasımpaşa aramaları yeni Beyoğlu A/B olayı göstermedi (Reha Beyoğlu = eski asayiş; Metro İstanbul X Taksim/F1 kapanışı 25.11 = eski; BEDAŞ Cihangir sabah paylaşıldı; deprem Akdeniz, İstanbul değil). Maçlar: TS-Jablonec 20.45, Leverkusen-BJK 23.00.
@@ -50,3 +49,4 @@ growth.md'deki kurala uy: siyasi haberden Reels yok; büyük gelişmede en fazla
 - 10.12.2026 22:47: Grup 1-3 + deprem + spor aramaları yeni Beyoğlu A/B olayı göstermedi. TS 2-0 Jablonec bitti (NTV Spor, Fotomaç, Ajansspor okunuyor) → sonuç Reels paylaşıldı. Leverkusen-BJK 23:00 → kontrol 00:55.
 - 11.12.2026 00:47: Grup 1-3 + deprem + spor aramaları yeni Beyoğlu A/B olayı göstermedi (sondakika.com/beyoglu: Reha Beyoğlu = asayiş; Habertürk deprem: İstanbul/Marmara yok). Leverkusen-BJK sürüyor (A Spor: Leverkusen öne geçti) → sonuç kontrolü 00:55 (22:47 çalışması) + yedek 01:25.
 - 11.12.2026 02:47: Beyoğlu/deprem/Taksim-Karaköy yangın aramaları gece A olayı göstermedi (Karaköy taksi yangını yaralısız, A değil; Reha Beyoğlu = asayiş; deprem listelerinde İstanbul M4+ yok). Takip edilen maç yok.
+- 11.12.2026 03:47: sondakika.com/beyoglu (son haber 10.12 19:40; Reha Beyoğlu = asayiş) + NTV deprem listesi (10.12, İstanbul/Marmara M4+ yok) + Taksim-Karaköy yangın aramaları gece A olayı göstermedi. Takip edilen maç yok.
