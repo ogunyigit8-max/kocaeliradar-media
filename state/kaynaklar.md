@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 09.12 21:35: okunabildi → haberler.com okul tatili haberi (17:30); haberler.com/kocaeli eski kopya (27.10) döndü. Okunamadı (client_error) → karamursel.tv.
 - 09.12 22:35: okunabildi → haberler.com okul tatili haberi (17:30), haberler.com/kocaeli (20:41), ozgunkocaeli okul tatili sayfası (saklı kopya).
 - 10.12 01:32: okunabildi → haberler.com okul tatili haberi (00:35 güncel), ozgunkocaeli okul tatili sayfası (saklı kopya), golcukpostasi.com haber sayfası.
 - 10.12 02:35: okunabildi → haberturk.com haber sayfası (Derince kaldırım, 4.12 eski), yenisafak.com galeri (8.5 eski), haberler.com okul tatili haberi (00:35).
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 10.12 21:35: okunabildi → haberler.com/kocaeli (20:36). Okunamadı (client_error) → istekocaeli.com.
 - 10.12 22:35: okunabildi → yenicaggazetesi.com (DHA), bugunkocaeli.com.tr, haberler.com/kocaeli (22:08). Okunamadı (client_error) → istekocaeli.com.
 - 11.12 04:35: okunabildi → bugunkocaeli.com.tr haber sayfası (saklı kopya), haberler.com okul tatili haberi (00:38). Okunamadı (client_error) → kocaeligundem.com.
+- 11.12 05:35: okunabildi → bugunkocaeli.com.tr (10.10 eski deprem haberi), sondakika.com/kocaeli-izmit (10.12 17:48 kopyası), haberturk.com haber sayfası. Okunamadı (client_error) → istekocaeli.com.
