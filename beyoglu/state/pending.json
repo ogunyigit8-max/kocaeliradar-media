@@ -210,9 +210,11 @@
      "caption": "🌧️ İstanbul'da 12 Aralık Cumartesi kuvvetli sağanak bekleniyor\nAKOM tahminine göre cumartesi gün boyu aralıklarla kuvvetli sağanak var; kent genelinde metrekareye 15-35 kg yağış öngörülüyor. Sıcaklık 5-10 derece. Pazar ve pazartesi yağış beklenmiyor, sıcaklıklar 2-8 derece.\n\nCumartesi Beyoğlu'na gelecek birine gönder.\nGörseller temsilidir.\nKaynak: AKOM tahmini (Cumhuriyet, Alanya Postası) · 10 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #havadurumu #taksim",
      "voice": "emre",
      "sim": true,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-11T10:49:07+03:00",
+     "story_media_id": "18138287231509179",
+     "reel_media_id": "18148732708578771"
     }
    ],
    "carousel": {
