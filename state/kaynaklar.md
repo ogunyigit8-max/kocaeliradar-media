@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 10.12 08:15 (sabah): okunabildi → kocaelibarisgazetesi.com (kesinti listesi, gündem, hava — en iyi yerel kaynak), dokuzeylul.com, turkiyegazetesi.com.tr, ntv.com.tr/hava-durumu, haberler.com okul tatili. Okunamadı → kocaelikentgazetesi.com, kocaeligazetesi.com.tr, kocaelitv, cagdaskocaeli, kocaelidenge, seskocaeli, kocaelikoz (client_error); kocaeli.gov.tr (robots); sedas.com (ağ izni yok).
 - 10.12 08:35: okunabildi → ntvspor.net galeri haberi (01.12 eski), sporx.com/futbol-kocaelispor (tarihsiz başlıklar).
 - 10.12 10:35: okunabildi → aspor.com.tr, ajansspor.com, haberturk.com maç sayfaları, korfezgazetesi.com.tr (2024 eski), sondakika.com, haberler.com okul tatili (00:35). Okunamadı (client_error) → trtspor.com.tr, cagdaskocaeli.com.tr.
 - 10.12 13:35: okunabildi → sporx.com, fanatik.com.tr haber sayfaları. Okunamadı (client_error) → demokratkocaeli.com.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 11.12 07:35: okunabildi → sabah.com.tr (Konya haberi), sondakika.com/kocaeli-izmit (07:32 güncel, son haber 10.12 17:48); sondakika.com/gebze saklı kopya (26.10, bayat). Okunamadı (client_error) → kocaeligazetesi.com.tr.
 - 11.12 08:10 (sabah): okunabildi → kocaelibarisgazetesi.com 3 günlük kesinti listesi haberi (ana sayfa client_error), gebzehaber.net haber + son-haberler, sondakika.com/kocaeli (07:53 güncel), ozgunkocaeli sondakika listesi, ntv.com.tr/hava-durumu. Okunamadı → cagdaskocaeli.com.tr (client_error), kocaeli.bel.tr (robots). bugunkocaeli/yenicag listeleri tarihsiz.
 - 11.12 08:35: okunabildi → ozgunkocaeli.com.tr haber sayfası (Bolu deprem, 08:27), fotomac.com.tr ve sporx.com haber sayfaları.
+- 11.12 09:35: okunabildi → tgrthaber.com (MGM 11.12 uyarı listesi, 07:43), hurriyet.com.tr haber sayfası (7.12 eski), ozgunkocaeli.com.tr/sondakika-haberleri (07:57 kopya). Okunamadı (client_error) → seskocaeli.com.
