@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 10.12 01:32: okunabildi → haberler.com okul tatili haberi (00:35 güncel), ozgunkocaeli okul tatili sayfası (saklı kopya), golcukpostasi.com haber sayfası.
 - 10.12 02:35: okunabildi → haberturk.com haber sayfası (Derince kaldırım, 4.12 eski), yenisafak.com galeri (8.5 eski), haberler.com okul tatili haberi (00:35).
 - 10.12 04:35: okunabildi → haberler.com okul tatili haberi (00:35). Okunamadı → halktv.com.tr (robots_disallowed), kocaeligazetesi.com.tr (client_error).
 - 10.12 08:15 (sabah): okunabildi → kocaelibarisgazetesi.com (kesinti listesi, gündem, hava — en iyi yerel kaynak), dokuzeylul.com, turkiyegazetesi.com.tr, ntv.com.tr/hava-durumu, haberler.com okul tatili. Okunamadı → kocaelikentgazetesi.com, kocaeligazetesi.com.tr, kocaelitv, cagdaskocaeli, kocaelidenge, seskocaeli, kocaelikoz (client_error); kocaeli.gov.tr (robots); sedas.com (ağ izni yok).
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 11.12 04:35: okunabildi → bugunkocaeli.com.tr haber sayfası (saklı kopya), haberler.com okul tatili haberi (00:38). Okunamadı (client_error) → kocaeligundem.com.
 - 11.12 05:35: okunabildi → bugunkocaeli.com.tr (10.10 eski deprem haberi), sondakika.com/kocaeli-izmit (10.12 17:48 kopyası), haberturk.com haber sayfası. Okunamadı (client_error) → istekocaeli.com.
 - 11.12 06:35: okunabildi → sondakika.com/kocaeli-izmit (06:25 güncel, son haber 10.12 17:48), bugunkocaeli.com.tr (24.11 eski haber). Okunamadı → seskocaeli.com (client_error), haberler.com/kocaeli (onay zaman aşımı).
+- 11.12 07:35: okunabildi → sabah.com.tr (Konya haberi), sondakika.com/kocaeli-izmit (07:32 güncel, son haber 10.12 17:48); sondakika.com/gebze saklı kopya (26.10, bayat). Okunamadı (client_error) → kocaeligazetesi.com.tr.
