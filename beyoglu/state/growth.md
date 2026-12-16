@@ -1,5 +1,5 @@
 # Beyoğlu Radar — Büyüme Kuralları (güncel)
-Son güncelleme: 2026-12-10 (14 günlük öğrenme dönemi 09.12'de bitti; bkz. growth-log). Diğer görevler bu dosyayı okuyup uygular.
+Son güncelleme: 2026-12-16 (14 günlük öğrenme dönemi 09.12'de bitti; bkz. growth-log). Diğer görevler bu dosyayı okuyup uygular.
 Etiketler: [VERİ-K] Kocaeli Radar'da doğrulandı · [VERİ] Beyoğlu metrikleri · [META] Meta/Instagram kaynaklı · [ÖNERİ] test edilecek.
 Kocaeli'nin genel kuralları (state/growth.md) burada özetlendi; Beyoğlu'na özel rakamlar ilk 2 haftada Beyoğlu verisiyle öğrenilecek.
 
@@ -10,6 +10,7 @@ Kocaeli'nin genel kuralları (state/growth.md) burada özetlendi; Beyoğlu'na ö
 - 03.12: tek Reels (Kasımpaşa kupa sonucu) + hafta sonu karuseli → erişim 605'e düştü (02.12: 7.572), 135 takipçi. Haber olmayan gün = erişim yok. [VERİ]
 - 04.12 11:00 → 09.12 03:00 2. üretim kesintisi: erişim 5-18/gün, takipçi 135'te kaldı. 09.12: 137 takipçi; 15 günde 11 gün ~0 erişim. Takipçinin %75'i tek günden (25.11 +102) geldi; diğer aktif günler +3/+19/+4. [VERİ]
 - 08-10.12 üretim döndü: erişim 1.533 / 2.291 / 392+ (gün içi) ama 3 günde yalnızca +2 takipçi (137). Maç/spor içeriği erişim getiriyor, takip GETİRMİYOR; takip yalnızca yerel olay günlerinde geldi (25.11 açılış, 02.12 fırtına). [VERİ]
+- 11.12 öğleden 16.12'ye 3. üretim kesintisi: erişim 4-9/gün, takipçi 138 (6 günde +1). Aynı kesintinin 2. gün Reels'i 135 (1. gün 604): 2. gün kart/hikâye yeter. [VERİ]
 - Projeksiyon (TAHMİN, 09.12, 15 güne dayanıyor): gerçekleşen ortalama ~+4/gün (kesintiler dahil). Kesintisiz günde 3-4 Reels ile normal gün +5-20, fırtına/A olay günü +20-100 → 25.12 ~200-300, Aralık sonu ~250-350; 1.000 en erken Mart 2027. Kesintiler sürerse Aralık sonu ~150-180. Önceki tahmin (1. ayda 400-700) tutmadı, düşürüldü.
 - Haber hacmi (19–21.11 taraması): 3 günde ~7 video adayı (günde 2–3), çoğu asayiş; 1 tane A seviyesi (İstiklal yangını, tramvay durdu). [VERİ, n=3 gün]
 - Başlangıç temposu (kullanıcı 25.11.2026: "gerekirse günlük haber yayınını çoğalt"): günde en fazla 5 sabah Reels'i (yeterli doğrulanmış haber yoksa daha az) + varsa kesinti karuseli + 4 günlük hikâye (hava, altın, dolar, euro). Son dakika ayrıca. [ÖNERİ]
