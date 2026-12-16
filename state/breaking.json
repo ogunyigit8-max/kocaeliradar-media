@@ -1828,13 +1828,23 @@
    "date": "2026-12-16",
    "time": "13:35",
    "topic": "Kiraz Deresi Köprüsü yenileme (İzmit, ~1 milyar TL, 157 m köprü, 4,5 km yol) — kullanıcı isteğiyle haber videosu",
-   "level": "B",
+   "level": null,
    "voice": "aylin",
    "sim": true,
    "file": "v/2026-12-16-kiraz-deresi-koprusu.mp4",
    "reel_posted_at": "2026-12-16T13:28:32+03:00",
    "story_media_id": "18085802426380823",
    "reel_media_id": "17939164932144364"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "13:55",
+   "topic": "2027 toplu ulaşım tarifesi teklifi (otobüs 42→50 TL, tramvay 36→43, Gebze-İzmit 141 TL) — sabah videosu olarak 15:31 slotuna planlandı",
+   "level": null,
+   "voice": "emre",
+   "sim": false,
+   "file": "v/2026-12-16-ulasim-zammi-2027.mp4",
+   "reel_posted_at": null
   }
  ]
 }
