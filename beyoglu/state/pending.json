@@ -287,9 +287,11 @@
      "caption": "🌬️ İstanbul'da fırtına geride kalıyor, hafta sonu 16 derece\nValilik, 15 Aralık akşamı başlayan kuzeyli fırtınanın 16 Aralık sabahı etkisini kaybetmesini bekliyor. AKOM'a göre 16 Aralık Çarşamba yağış yok, sıcaklık 2-7 derece. Perşembe 9, cuma 12 dereceye çıkacak sıcaklık pazar ve pazartesi 16 dereceyi bulacak.\n\nVapur kullananlar olası sefer değişiklikleri için ulaşım kuruluşlarının duyurularını takip etmeli.\nHafta sonu Beyoğlu'na gelecek birine gönder.\nKaynak: İstanbul Valiliği, AKOM tahmini (NTV) · 15 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #havadurumu #karaköy",
      "voice": "emre",
      "sim": false,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": null,
+     "reel_done": true,
+     "posted_at": "2026-12-16T10:50:00+03:00",
+     "reel_media_id": "18647748259065141",
+     "note": "create_story 60 sn zaman aşımı; doğrulama yapılamadı (Windsor okumaları durdurulmuş), tekrar gönderilmedi"
     },
     {
      "file": "beyoglu/v/2026-12-16-karakoy-korsan-otopark.mp4",
