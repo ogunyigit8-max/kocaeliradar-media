@@ -321,3 +321,12 @@
 - Algoritma: keywordseverywhere (son güncelleme 09.12) "doğrulanmış sıralama değişikliği yok"; 08.12 Instagram for TV 7 ülkeye (TR yok); 02.12 etiketsiz gerçekçi AI kuralı zaten growth.md'de.
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/
 **Bildirilen:** özel gün Reels'inin sabah ilk slotu alması (kesinti Reels'ini 12:33'e itiyor) → öneri: özel gün mesajı hikâye/tek görsel ya da kesinti Reels'inden sonra (~10:30).
+
+## 2026-12-16 (Çar, ~23:30 TSİ) — günlük analiz (11–15.12 analizleri çalışmadı)
+**Hesap:** VERİ ÇEKİLEMEDİ. Windsor.ai get_data (hesap ve medya sorguları): "reads are paused because you have 3 accounts connected (instagram: 3) and your Free plan includes 1 account" → 2 hesap ayrılmalı ya da Basic plana geçilmeli. Supermetrics yedeği de yok: IGI (Instagram Insights) bağlı değil, IGPD2 (herkese açık veri) oturum açılmamış.
+- 3. ÜRETİM KESİNTİSİ: 11.12 ~11:40 TSİ (kesinti karuseli + son dakika taraması) → 16.12 ~03:35 arası git'te Kocaeli Radar commit'i yok. 16.12'de üretim döndü (Kiraz Deresi Köprüsü, 2027 ulaşım tarifesi videoları; sabah görevi "limitte kaldı" notu var). Beyoğlu büyüme görevi de aynı aralığı 16.12 00:06'da kaydetti.
+- Yorumlar/hikâye/kitle: çekilemedi (Windsor duraklatıldı).
+- Algoritma: keywordseverywhere (son güncelleme 09.12) 10.12'den sonra yeni doğrulanmış değişiklik yok; yalnız 02.12 etiketsiz gerçekçi AI kuralı (growth.md'de zaten var) ve 17.12 Meta v. Bonta duruşması (bizi etkilemiyor). fanpagekarma: Trial Reels için 1.000+ takipçi diyor (bizde API ile deneme zaten açık). @kocaeligundem için yine herkese açık rakam bulunamadı.
+- Kod değişikliği yok (veri yok → değişikliği destekleyecek sinyal yok).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://www.fanpagekarma.com/insights/the-instagram-algorithm-2026-how-to-adapt-your-strategy/
+**Bildirilen:** Windsor.ai okuma duraklaması (Free plan / 3 Instagram hesabı) — görev metrik çekemedi; çözüm: 2 hesabı ayır veya Basic plan ya da Supermetrics IGI bağla.

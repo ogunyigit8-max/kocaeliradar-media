@@ -1,10 +1,11 @@
 # Kocaeli Radar — Büyüme Kuralları (güncel)
-Son güncelleme: 2026-12-10 (Perşembe) gece. Diğer görevler bu dosyayı okuyup uygular.
+Son güncelleme: 2026-12-16 (Çarşamba) gece (16.12: Windsor okuması duraklatıldı, metrik yok). Diğer görevler bu dosyayı okuyup uygular.
 Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KAYNAK] 3. taraf veri · [ÖNERİ] test edilecek.
 
 ## Durum ve hedef
 - 10.12: 1.325 takipçi (09.12 gece 1.298 → +27). Günlük yeni: 03.12 +93 · 04.12 +9 · 05.12 +6 · 06–07.12 +1 · 08.12 +8 · 09.12 +33. Erişim 09.12 7.477 · 10.12 5.476 (takip etmeyen %95–96). [VERİ]
 - 2. ÜRETİM KESİNTİSİ: 04.12 12:34 → 09.12 03:42 hiç gönderi yok (tüm görevler durdu; ilki 27.11–01.12). Erişim 284–316/gün'e indi, büyüme ~0. Üretim dönünce erişim yine 3–5 bin/gün → hesap öneriden düşmüyor; ANA KALDIRAÇ DÜZENLİ ÜRETİM. [VERİ]
+- 3. ÜRETİM KESİNTİSİ: 11.12 ~11:40 → 16.12 ~03:35 hiç görev çalışmadı (git'te Kocaeli commit'i yok); 16.12 üretim döndü. 16.12 Windsor.ai okumaları durdu (Free plan 1 hesap, bağlı 3 Instagram hesabı) → kullanıcı 2 hesabı ayırmalı veya plan yükseltmeli; o zamana kadar metrik yok. [VERİ]
 - 03.12 08:08 kesinti Reels'i ("6 ilçede, en uzun Gebze Tatlıkuyu 8 saat") 17,3 bin erişim, 388 paylaşım + 33 kayıt, atlama %45,4, 10,4 sn. [VERİ]
 - Seyir: 15.11 ~107 → 22.11 846 → 25.11 1.052 → 02.12 1.122 → 03.12 1.240 → 09.12 1.298. Viral gün +90–270; normal aktif gün +30–80; paylaşımsız gün ~0. [VERİ]
 - Düzenli paylaşım ana kaldıraç: 2,1 mn gönderi analizinde haftada 3–5 gönderi 1–2'ye göre takipçi büyüme hızını ~2 kat, 10+ ~5 kat; gönderisiz haftalar hesabın kendi ortalamasının altında büyüyor (korelasyon). [KAYNAK: Buffer 2025]
