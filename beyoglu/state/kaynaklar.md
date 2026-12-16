@@ -30,7 +30,6 @@ Beyoğlu Belediyesi resmi hesabı, İstanbul son dakika ve trafik sayfaları. Ku
 growth.md'deki kurala uy: siyasi haberden Reels yok; büyük gelişmede en fazla bir sade hikâye/karusel.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 10.12.2026 22:47: Grup 1-3 + deprem + spor aramaları yeni Beyoğlu A/B olayı göstermedi. TS 2-0 Jablonec bitti (NTV Spor, Fotomaç, Ajansspor okunuyor) → sonuç Reels paylaşıldı. Leverkusen-BJK 23:00 → kontrol 00:55.
 - 11.12.2026 00:47: Grup 1-3 + deprem + spor aramaları yeni Beyoğlu A/B olayı göstermedi (sondakika.com/beyoglu: Reha Beyoğlu = asayiş; Habertürk deprem: İstanbul/Marmara yok). Leverkusen-BJK sürüyor (A Spor: Leverkusen öne geçti) → sonuç kontrolü 00:55 (22:47 çalışması) + yedek 01:25.
 - 11.12.2026 02:47: Beyoğlu/deprem/Taksim-Karaköy yangın aramaları gece A olayı göstermedi (Karaköy taksi yangını yaralısız, A değil; Reha Beyoğlu = asayiş; deprem listelerinde İstanbul M4+ yok). Takip edilen maç yok.
 - 11.12.2026 03:47: sondakika.com/beyoglu (son haber 10.12 19:40; Reha Beyoğlu = asayiş) + NTV deprem listesi (10.12, İstanbul/Marmara M4+ yok) + Taksim-Karaköy yangın aramaları gece A olayı göstermedi. Takip edilen maç yok.
@@ -45,3 +44,4 @@ growth.md'deki kurala uy: siyasi haberden Reels yok; büyük gelişmede en fazla
 - 16.12.2026 04:47: Beyoğlu/Taksim/İstiklal + deprem + AKOM aramaları gece A olayı göstermedi (Sabır Gazetesi: Başakşehir 01.48 AFAD 2.2/Kandilli 2.5, hasar yok, eşik altı; AKOM turuncu kod haberleri Ekim'den, eski). Takip edilen maç yok.
 - 16.12.2026 05:47: Beyoğlu/deprem/Taksim-İstiklal-Karaköy/metro-AKOM aramaları gece A olayı göstermedi. Aydınlık (okundu): Çukur Mah. 3 katlı metruk bina 15.12 13:30'da kısmen çöktü, 1 yaralı, ölü yok, arama bitti → A değil (B adayı, 08:00 sonrası ve olaydan 24 saat dolmadan değerlendirilebilir). NTV deprem listesi (16.12 00:00): Marmara M3.5+ yok. Takip edilen maç yok.
 - 16.12.2026 08:30 sabah: AA (metruk bina, Çukurcuma/Kadın Çıkmazı yazıyor; Hürriyet/İHA 'Çukur Mahallesi'), Hürriyet, sondakika.com, NTV, istanbulticaretgazetesi okundu. Konser: nardisjazz.com okunuyor; salon.iksv.org robots hatası, saloniksv.com tarihsiz; AKM 16.12 programı boş (indigodergisi) → doğrulanmış konser 1, karusel yok.
+- 16.12.2026 08:47: Grup 1 + ulaşım + deprem/AKOM + spor aramaları yeni Beyoğlu A/B olayı göstermedi (sondakika.com: korsan otopark = zaten sabah videosu; NTV deprem listesi 07:09'a kadar: İstanbul/Marmara M3.5+ yok; Taksim metro kapanma sonuçları eski). Sporx TV 16.12: takip edilen futbol maçı yok (BJK yalnızca basketbol 20:00).
