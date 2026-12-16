@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 16.12 03:35: okunabildi → haberler.com/kocaeli (00:06), haberler.com okul tatili haberi (15.12 17:06), milligazete.com.tr okul tatili haberi (16.12 01:41), sondakika.com haber sayfası (TEM kazası); sondakika.com/kocaeli saklı kopya (27.10, bayat). Okunamadı (client_error) → istekocaeli.com, ozgurkocaeli.com.tr, kocaeligazetesi.com.tr, cagdaskocaeli.com.tr.
 - 16.12 04:35: okunabildi → haberler.com/kocaeli (04:30), sondakika.com/kocaeli (04:32), haberturk.com haber sayfası (4.12 eski); sabah.com.tr/son-depremler/kocaeli tablo boş (JS). Okunamadı (client_error) → istekocaeli.com.
 - 16.12 05:35: okunabildi → sondakika.com/kocaeli (05:32), sabah.com.tr/son-depremler/kocaeli (kayıt yok); haberler.com/kocaeli saklı kopya (27.10, bayat). Okunamadı (client_error) → istekocaeli.com, enkocaeli.com.
 - 16.12 06:35: okunabildi → bugunkocaeli.com.tr, sondakika.com/kocaeli-izmit (03:58). Bayat kopya → haberler.com/kocaeli (27.10). Okunamadı (client_error) → seskocaeli.com, kocaeligazetesi.com.tr.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 16.12 16:35: okunabildi → sondakika.com/kocaeli (16:21 güncel), haberler.com/kocaeli (15:15). Okunamadı (client_error) → enkocaeli.com.
 - 16.12 17:35: okunabildi → sondakika.com Körfez asfalt haberi (14.12). Bayat kopya → sondakika.com/kocaeli ve haberler.com/kocaeli (27.10), ozgunkocaeli.com.tr ve bugunkocaeli.com.tr ana sayfa (15.12). Okunamadı (client_error) → cagdaskocaeli.com.tr.
 - 16.12 18:35: okunabildi → sondakika.com/kocaeli (17:21 güncel), haberler.com/kocaeli (17:24), bugunkocaeli.com.tr haber sayfası.
+- 16.12 19:35: okunabildi → haberler.com/kocaeli (17:24), fotomac.com.tr maç programı (16.12), haberturk.com haber sayfası (4.12 eski). Bayat kopya → sondakika.com/kocaeli (27.10). Okunamadı (client_error) → kocaeligazetesi.com.tr.
