@@ -263,6 +263,25 @@
     "media_id": "17935616859425831",
     "story_media_id": "18159305548553951"
    }
+  },
+  {
+   "date": "2026-12-16",
+   "created_at": "2026-12-16T13:35:00+03:00",
+   "status": "scheduled",
+   "note": "Sabah görevi kullanım limiti yüzünden çalışmadı; kullanıcı isteğiyle saatlik oturumda üretildi",
+   "videos": [
+    {
+     "file": "v/2026-12-16-kiraz-deresi-koprusu.mp4",
+     "title": "İzmit'e 1 milyarlık köprü: Kiraz Deresi Köprüsü yenileniyor",
+     "caption": "🌉 İzmit'e 1 milyarlık köprü: Kiraz Deresi Köprüsü yenileniyor\nKocaeli Büyükşehir, İzmit Güney Terminali bölgesinde Kiraz Deresi Köprüsü'nü yaklaşık 1 milyar liralık projeyle yeniliyor. Yeni köprü 157 metre olacak; 4,5 kilometrelik bağlantı yolu ve köprülü kavşaklar yapılacak.\nAmaç, Güney Terminali çevresindeki trafik ışıklarını kaldırıp Ömer Türkçakal Bulvarı'nı rahatlatmak; İzmit-Gölcük arasında gidip gelenlere alternatif güzergâh, sanayi bölgesine kesintisiz ulaşım.\n\nÖmer Türkçakal Bulvarı'nı her gün kullanan birine gönder.\nGörseller temsilidir.\nKaynak: Kocaeli Büyükşehir Belediyesi (İHA)\n\n#kocaeli #kocaeliradar #izmit #kocaelitrafik #kocaelibüyükşehir",
+     "voice": "aylin",
+     "sim": true,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
+    }
+   ],
+   "carousel": null
   }
  ]
 }

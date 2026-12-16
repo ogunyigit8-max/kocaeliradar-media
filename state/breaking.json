@@ -1823,6 +1823,16 @@
    "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/Gebze/deprem/kaza/yangın/uyarı/resmi/spor aramaları; sondakika.com/kocaeli-izmit (12:32 güncel): İzmit Gazi Mustafa Kemal Bulvarı banka aracı-otomobil kazası 3 yaralı, TEM Kuruçeşme ve Anadolu Otoyolu tır-otomobil kazaları (sürücüler yaralı, yol açıldı) seviye dışı; ozgunkocaeli akışında KSO bütçesi vb. sıradan; enkocaeli 'Kandıra'da yangın 2 katlı ev küle döndü' okunamadı, can kaybı/yaralı bilgisi yok, seviye dışı; Kocaeli okul tatili/turuncu-kırmızı uyarı/M4+ deprem yok). Spor: bugün (16.12) takip edilen takımların futbol maçı yok; TFF PFDK sevkleri ceza değil, C-DİĞER dışı; Kızılyıldız-Trabzonspor 17.12 23.00. 0b yok; 0c (12:xx) bugüne ait scheduled batch yok; 0d/0e kapalı. Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-16",
+   "time": "13:35",
+   "topic": "Kiraz Deresi Köprüsü yenileme (İzmit, ~1 milyar TL, 157 m köprü, 4,5 km yol) — kullanıcı isteğiyle haber videosu",
+   "level": "B",
+   "voice": "aylin",
+   "sim": true,
+   "file": "v/2026-12-16-kiraz-deresi-koprusu.mp4",
+   "reel_posted_at": null
   }
  ]
 }
