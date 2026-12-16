@@ -275,9 +275,11 @@
      "caption": "🏚️ Beyoğlu Çukur Mahallesi'nde 3 katlı metruk bina kısmen çöktü\n15 Aralık'ta ihbar üzerine bölgeye itfaiye, sağlık ve polis ekipleri sevk edildi. Enkaz altında kalan 1 kişi kurtarılarak sağlık ekiplerine teslim edildi; arama köpekleriyle yapılan taramada enkazda başka kimse olmadığı belirlendi.\n\nMahallenizde tehlike oluşturan metruk bina var mı? Alo 153 Beyaz Masa'ya bildirebilirsiniz.\nBu mahallede yaşayan birine gönder.\nKonum yaklaşıktır.\nKaynak: AA, Hürriyet · 15 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #sondakika",
      "voice": "aylin",
      "sim": false,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-16T08:11:31+03:00",
+     "story_media_id": "18135034150871428",
+     "reel_media_id": "18090095153328797"
     }
    ],
    "carousel": null,
