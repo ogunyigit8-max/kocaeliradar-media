@@ -15,11 +15,6 @@ haberler.com/beyoglu, sondakika.com/beyoglu, sabah.com.tr, hurriyet.com.tr (list
 aa.com.tr, dha.com.tr (listesi okunamıyor; haberi haberler.com/sabah üzerinden oku), iha.com.tr
 
 ## Grup 3: Resmi kurumlar (doğrulama için en güvenilir)
-- İlçe: beyoglu.bel.tr (Belediye; Duyurular + Haberler okunuyor), beyoglu.gov.tr (Kaymakamlık)
-- İstanbul: istanbul.gov.tr (Valilik: yasaklar, okul tatili), ibb.istanbul, uym.ibb.gov.tr (trafik), akom.ibb.istanbul (afet/hava), istanbul.pol.tr
-- Ulaşım: metro.istanbul (M2, F1 Taksim-Kabataş füniküler, T2 Taksim-Tünel nostaljik tramvay, F2 Tünel), iett.istanbul, sehirhatlari.istanbul (Karaköy, Kasımpaşa iskeleleri)
-- Kesinti: bedas.com.tr (elektrik), iski.istanbul (su), igdas.istanbul (doğalgaz). Bu siteler doğrudan okunamıyor (25.11.2026): kesintiyi "Beyoğlu su kesintisi <tarih>", "BEDAŞ Beyoğlu <tarih>" aramasıyla haber sitelerinden bul; mahalle ve saat yoksa Reels yapma.
-- Afet/hava: deprem.afad.gov.tr (JavaScript; AFAD'ı aktaran haberlere bak), Kandilli, mgm.gov.tr
 
 ## Grup 4: Kültür ve etkinlik (haftalık "Beyoğlu'nda bu hafta" karuseli için)
 tersaneistanbul.com.tr (Winter Town, Salon Tersane), galataport.com, akmistanbul.gov.tr, iksv.org ve salon.iksv.org, arter.org.tr, peramuzesi.org.tr, istanbulmodern.org, nardisjazz.com, garajistanbul.org; bilet siteleri (biletix.com, passo.com.tr, biletinial.com) yalnızca tarih/saat doğrulaması için; oggusto.com/etkinlik-rehberi. Kullanıcı 25.11.2026'da etkinlik/konser haberlerinin hepsinin yayınlanmasını istedi: günde en fazla 2 etkinlik/konser Reels'i, aynı mekan haftada en fazla 2 Reels; TÜM konserler (kullanıcı 25.11.2026) her gün "Bu akşam Beyoğlu'nda konser" karuselinde; reklam tonu yok. Ücret/saat teyit edilmeden yazılmaz.
@@ -35,8 +30,6 @@ Beyoğlu Belediyesi resmi hesabı, İstanbul son dakika ve trafik sayfaları. Ku
 growth.md'deki kurala uy: siyasi haberden Reels yok; büyük gelişmede en fazla bir sade hikâye/karusel.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 10.12.2026 19:47: Grup 1-3 + deprem/metro-vapur + spor aramaları yeni Beyoğlu A/B olayı göstermedi (İstiklal patlama/Taksim bariyer = eski; deprem listesinde İstanbul M4+ yok). 0c2: hafta sonu karuseli 19:53 paylaşıldı. Maçlar: TS-Jablonec 20.45, Leverkusen-BJK 23.00.
-- 10.12.2026 20:47: Grup 1-3 + deprem/metro-vapur + yangın aramaları yeni Beyoğlu A/B olayı göstermedi (Reha Beyoğlu = asayiş; Gümüşsuyu metruk bina yangını 1.12 = eski; NTV deprem listesi 9.12 23:28'de kalmış, Marmara M3.5+ yok). TS-Jablonec 20.45'te başladı → sonuç kontrolü 22:40'a kuruldu; Leverkusen-BJK 23:00.
 - 10.12.2026 21:47: Grup 1-3 + deprem/metro-vapur + spor aramaları yeni Beyoğlu A/B olayı göstermedi (sondakika.com/beyoglu: Reha Beyoğlu tutuklama = asayiş, Astana defilesi alakasız; vapur iptalleri = lodos 9.12, eski). 0c: bugünkü videolar paylaşılmış. TS-Jablonec sürüyor (Onuachu golü), sonuç kontrolü 22:40 önceki çalışmada kurulu; Leverkusen-BJK 23:00.
 - 10.12.2026 22:47: Grup 1-3 + deprem + spor aramaları yeni Beyoğlu A/B olayı göstermedi. TS 2-0 Jablonec bitti (NTV Spor, Fotomaç, Ajansspor okunuyor) → sonuç Reels paylaşıldı. Leverkusen-BJK 23:00 → kontrol 00:55.
 - 11.12.2026 00:47: Grup 1-3 + deprem + spor aramaları yeni Beyoğlu A/B olayı göstermedi (sondakika.com/beyoglu: Reha Beyoğlu = asayiş; Habertürk deprem: İstanbul/Marmara yok). Leverkusen-BJK sürüyor (A Spor: Leverkusen öne geçti) → sonuç kontrolü 00:55 (22:47 çalışması) + yedek 01:25.
