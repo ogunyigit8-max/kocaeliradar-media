@@ -267,7 +267,7 @@
   {
    "date": "2026-12-16",
    "created_at": "2026-12-16T08:30:00+03:00",
-   "status": "scheduled",
+   "status": "published",
    "videos": [
     {
      "file": "beyoglu/v/2026-12-16-cukur-metruk-bina.mp4",
@@ -299,9 +299,11 @@
      "caption": "🚗 Karaköy'de korsan otoparkçılık: 5 şüpheli yakalandı\nBeyoğlu'nda Maliye ve Kemeraltı caddelerinde kamuya ait yol ve park alanlarını işgal ederek sürücülerden otopark ücreti isteyen 5 şüpheli, güvenlik kamerası görüntüleriyle belirlenip 14 Aralık'ta yakalandı. Ödeme yapmak istemeyenleri araçlarına zarar vermekle tehdit ettikleri belirtildi; haklarında \"korsan otoparkçılık\" suçundan adli işlem başlatıldı.\n\nKaraköy'de park ederken siz de bu sorunu yaşadınız mı?\nBu caddeleri kullanan birine gönder.\nKonum yaklaşıktır.\nKaynak: İHA (Sondakika.com), Sabah · 15 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #karaköy #tophane",
      "voice": "aylin",
      "sim": false,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-16T12:48:38+03:00",
+     "story_media_id": "17947901913393052",
+     "reel_media_id": "18005268969045851"
     }
    ],
    "carousel": null,
