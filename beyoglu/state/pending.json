@@ -309,6 +309,71 @@
    "carousel": null,
    "weekend_carousel": null,
    "concert_carousel": null
+  },
+  {
+   "date": "2026-12-17",
+   "created_at": "2026-12-17T08:05:00+03:00",
+   "status": "scheduled",
+   "videos": [
+    {
+     "file": "beyoglu/v/2026-12-17-istiklal-yarin-elektrik.mp4",
+     "title": "İstiklal çevresinde yarın 8 saat elektrik kesintisi",
+     "caption": "⚡ İstiklal çevresinde yarın 8 saat elektrik kesintisi\nBEDAŞ'ın planlı kesinti listesine göre 18 Aralık Cuma 09.00-17.00 arasında Kuloğlu ve Katip Mustafa Çelebi mahallelerinde elektrik verilmeyecek.\nListede Sadri Alışık, Ayhan Işık, Büyükparmakkapı, Hasnun Galip ve Anadolu sokakları da var.\n\nBu sokaklarda oturan ya da çalışan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir, konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Türkiye Gazetesi, kesintiler.com) · 16-17 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #taksim",
+     "voice": "emre",
+     "sim": true,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
+    }
+   ],
+   "carousel": null,
+   "concert_carousel": {
+    "dir": "beyoglu/c/2026-12-17-konser",
+    "slides": [
+     "01.jpg",
+     "02.jpg",
+     "03.jpg"
+    ],
+    "caption": "🎶 Bu akşam Beyoğlu'nda 3 konser: Ağaçkakan, Ayşe Tütüncü Quartet, Musicandle\nBlind İstanbul: Ağaçkakan, 21.00\nSent Antuan Kilisesi: Musicandle Concerts, 20.30\nNardis Jazz Club: Ayşe Tütüncü Quartet\n\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynak: Nardis Jazz Club, konserbilet.com, Haber Gazetesi · 17 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #konser #galata",
+    "alt_texts": [
+     "Bu akşam Beyoğlu'nda 3 konser, 17 Aralık 2026: Ağaçkakan Blind İstanbul 21.00, Musicandle Sent Antuan Kilisesi 20.30, Ayşe Tütüncü Quartet Nardis Jazz Club",
+     "Konser listesi: Blind İstanbul Ağaçkakan 21.00; Sent Antuan Kilisesi Musicandle Concerts 20.30; Nardis Jazz Club Ayşe Tütüncü Quartet",
+     "Gönder, kaydet, takip et; saat ve bilet bilgisini mekanın duyurusundan teyit edin"
+    ],
+    "post_after": "16:00",
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   },
+   "weekend_carousel": {
+    "dir": "beyoglu/c/2026-12-17-haftasonu",
+    "slides": [
+     "01.jpg",
+     "02.jpg",
+     "03.jpg",
+     "04.jpg"
+    ],
+    "caption": "🎭 Beyoğlu'nda bu hafta sonu: Polonya'nın Mazowsze topluluğu ve Dede Efendi'nin Hüzzam Ayini @akmistanbul'da\nCuma AKM'de İsmet İnönü'yü Anma Konseri, Nardis'te İpek Dinç Band; cumartesi AKM'de Mazowsze (20.00); pazar SALT Galata'da ücretsiz Rezonans koro konseri (16.00).\nKasımpaşa Mevlevihanesi'nde cuma 17.00'de semazen töreni var.\n\nHafta sonu planı yapan birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynak: İndigo Dergisi (AKM programı), Nardis Jazz Club, Cumhuriyet (SALT), konserbilet.com · 17 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #galata",
+    "alt_texts": [
+     "Beyoğlu'nda bu hafta sonu, 18-20 Aralık 2026: cumartesi Mazowsze AKM'de",
+     "Cuma 18 Aralık: İsmet İnönü'yü Anma Konseri AKM 20.00, İpek Dinç Band Nardis, semazen töreni Kasımpaşa Mevlevihanesi 17.00. Cumartesi 19 Aralık: Mazowsze AKM 20.00, Üç Çalgı İki Dünya kahve konseri AKM 11.00, mimari modeller söyleşisi SALT Galata 15.00",
+     "Cumartesi: Meltem Ege Band Nardis. Pazar 20 Aralık: Hüzzam Ayini AKM 11.30, Fındıkkıran Müzikali AKM 15.00, Rezonans koro konseri (ücretsiz) SALT Galata 16.00, Candela Concert Beyoğlu Sahne 19.30",
+     "Gönder, kaydet, takip et; saat ve bilet bilgisini mekanın duyurusundan teyit edin"
+    ],
+    "user_tags": [
+     {
+      "username": "akmistanbul",
+      "x": 0.5,
+      "y": 0.5
+     }
+    ],
+    "post_after": "19:00",
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   }
   }
  ]
 }
