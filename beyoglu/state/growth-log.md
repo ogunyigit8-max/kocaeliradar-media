@@ -96,3 +96,9 @@ Büyüme analizi görevi her gece buraya tarihli kısa kayıt ekler (metrikler, 
 - Bugünkü üretim (görev kayıtlarından): sabah görevi normal çalıştı; fırtına Reels 18647748259065141 ve Karaköy korsan otopark Reels 18005268969045851 + hikâye paylaşıldı. 11.12'den beri süren kesinti sona erdi.
 - 3b: Instagram 18.11'den beri hikâyede yayından sonraki 15 dk içinde metin/müzik/çıkartma düzenlemeye izin veriyor (kademeli). Hikâyede hata görülürse silip yeniden paylaşmak yerine uygulamadan düzenlenebilir (Windsor'da düzenleme işlemi yok, elle). Kaynak: https://blog.chatplace.io/en/instagram-update-what-changed/ . 02.12 AI etiketi kuralı zaten growth.md'de.
 - Rakip ölçümü, list_actions ve kod incelemesi yapılmadı. Kod değişikliği yok. Bildirim yok.
+
+## 17.12.2026 gecesi (kısa kayıt, veri yok)
+- Windsor get_data okumaları hâlâ duraklatılmış: "Free plan 1 hesap, 3 instagram hesabı bağlı" (17.12 23:38'de yeniden denendi, aynı hata). Medya, hesap, hikâye ve yorum metrikleri okunamadı; projeksiyon ve growth.md güncellenmedi. Ogün'e 16.12 sabahı bildirildi, tekrar bildirilmedi.
+- Bugünkü üretim (görev kayıtlarından): İstiklal çevresi yarınki 8 saatlik elektrik kesintisi Reels (07:47), sabah hikâyeleri (hava, altın, dolar, euro), maç programı hikâye + Reels (Kızılyıldız-Trabzonspor 23.00), konser karuseli (16:47, 3 konser), hafta sonu karuseli (19:50). Üretim ikinci gün de kesintisiz; yeni A/B olay yok.
+- 3b: iPhone in Canada'nın Instagram rehberi özeti (https://www.iphoneincanada.ca/2026/09/28/instagram-shares-ultimate-blueprint-for-viral-reels-in-2026/): 15-60 sn "ana" Reels aralığı, Reels takip etmeyenlere önerilebilir ve profilde kalıcı; altyazı için Instagram'ın otomatik altyazı çıkartması öneriliyor. Bizim videolarımız zaten 15-60 sn ve ekrana gömülü altyazılı → kural değişikliği gerekmiyor. Hook/sıralama sinyali hakkında yeni bilgi yok.
+- Rakip ölçümü, list_actions ve kod incelemesi yapılmadı (metrik yok). Kod değişikliği yok. Bildirim yok.
