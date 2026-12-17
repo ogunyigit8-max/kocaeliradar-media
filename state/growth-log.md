@@ -330,3 +330,10 @@
 - Kod değişikliği yok (veri yok → değişikliği destekleyecek sinyal yok).
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://www.fanpagekarma.com/insights/the-instagram-algorithm-2026-how-to-adapt-your-strategy/
 **Bildirilen:** Windsor.ai okuma duraklaması (Free plan / 3 Instagram hesabı) — görev metrik çekemedi; çözüm: 2 hesabı ayır veya Basic plan ya da Supermetrics IGI bağla.
+
+## 2026-12-17 (Per, ~23:30 TSİ) — günlük analiz
+**Hesap:** VERİ ÇEKİLEMEDİ (2. gün). Windsor.ai get_data yine "reads are paused … 3 accounts connected (instagram: 3), Free plan includes 1 account". Medya/hikâye/yorum/kitle verisi yok; son metrik 10.12.
+- Algoritma: keywordseverywhere (son güncelleme 09.12) ve meetedgar (13.03) — 09.12 sonrası doğrulanmış Instagram değişikliği yok; 17.12 Meta v. Bonta duruşması platform değişikliği değil. almcorp Reels tasarım güncellemesi sayfası okunamadı.
+- Kod değişikliği yok (veri yok → destekleyen sinyal yok). growth.md'de yalnız tarih/durum satırı güncellendi.
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://meetedgar.com/blog/instagram-algorithm-updates
+**Bildirilen:** Windsor duraklaması sürüyor (2. gün) — kısa hatırlatma.
