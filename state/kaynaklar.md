@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 16.12 10:35: okunabildi → sondakika.com/kocaeli (10:18 güncel, tarih gösterilmiyor), haberler.com/kocaeli (10:30 güncel, bağıl zamanlı).
 - 16.12 11:45: okunabildi → sondakika.com/kocaeli (11:45 güncel), dha.com.tr/haberleri/kocaeli-yangin (bayat, son 7.12). Okunamadı (client_error) → seskocaeli.com.
 - 16.12 12:40: okunabildi → sondakika.com/kocaeli-izmit (12:32 güncel), ozgunkocaeli.com.tr/sondakika-haberleri. Okunamadı (client_error) → enkocaeli.com.
 - 16.12 13:35: okunabildi → sondakika.com/kocaeli (12:50 güncel), haberler.com/kocaeli (12:17). Okunamadı (client_error) → istekocaeli.com, enkocaeli.com.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 16.12 22:35: okunabildi → sondakika.com/kocaeli (17:21, altbilgi 22:32), haberler.com/kocaeli (22:26 kısmen). Okunamadı (client_error) → istekocaeli.com.
 - 17.12 03:35: okunabildi → sondakika.com/kocaeli (03:33 sayfa, son haber 17:21), bugunkocaeli.com.tr haber sayfası, sabah.com.tr/son-depremler (tablo boş). Okunamadı (client_error) → istekocaeli.com.
 - 17.12 07:35: okunabildi → sondakika.com/kocaeli-izmit (07:33 sayfa, son haber 16.12 12:17), milligazete.com.tr okul tatili haberi (16.12 21:59). Bayat kopya → haberler.com/kocaeli (27.10).
+- 17.12 08:40 (sabah): okunabildi → kocaelikentgazetesi.com (17.12 kesinti, ana sayfa), ozgunkocaeli.com.tr, bugunkocaeli.com.tr, kocaelibarisgazetesi.com haber sayfaları (ana sayfa okunamadı), kocaelimeydan.com, gebzeyenigun.com (bayat). Okunamadı → kocaeligazetesi.com.tr, cagdaskocaeli.com.tr, gundemkocaeli.com.tr, seskocaeli.com, yenibolgegazetesi.com, kocaeli.gov.tr (robots); izin hatası → sondakika.com, haberler.com, kocaelidenge.com.

@@ -346,10 +346,11 @@
      "Kocaeli 17 Aralık 2026 elektrik kesintisi: Karamürsel: İnebeyli, Karaahmetli 09.00-17.00",
      "Kocaeli 17 Aralık 2026 elektrik kesintisi: listeyi kaydet, mahallesi olan birine gönder. Arıza bildirimi SEDAŞ 186."
     ],
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
+    "story_done": true,
+    "post_done": true,
+    "posted_at": "2026-12-17T08:42:31+03:00",
+    "media_id": "18143519111497058",
+    "story_media_id": "18120164630024565"
    }
   }
  ]
