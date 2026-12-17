@@ -1,381 +1,382 @@
 {
- "batches": [
-  {
-   "date": "2026-12-04",
-   "created_at": "2026-12-04T07:55:00+03:00",
-   "status": "scheduled",
-   "videos": [
+  "batches": [
     {
-     "file": "beyoglu/v/2026-12-04-beyoglu-elektrik.mp4",
-     "title": "Beyoğlu'nda 4 mahallede 8 saat elektrik kesintisi (4 Aralık)",
-     "caption": "⚡ Beyoğlu elektrik kesintisi 4 Aralık: 4 mahallede, en uzun Kocatepe ve Şehit Muhtar 8 saat\nBEDAŞ'ın planlı kesinti listesine göre 4 Aralık Cuma günü Kocatepe ve Şehit Muhtar mahallelerinde 09.30-17.30, Ömer Avni ve Örnektepe mahallelerinde 09.00-17.00 arasında elektrik kesintisi var.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Haberler.com) · 4 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #taksim",
-     "voice": "emre",
-     "sim": true,
-     "story_done": null,
-     "reel_done": true,
-     "posted_at": "2026-12-04T07:46:00+03:00",
-     "reel_media_id": "17947838838090658",
-     "note": "create_story 60 sn zaman aşımı; sonucu bilinmiyor, tekrar gönderilmedi"
-    }
-   ],
-   "carousel": {
-    "dir": "beyoglu/c/2026-12-04-elektrik",
-    "slides": [
-     "beyoglu/c/2026-12-04-elektrik/01.jpg",
-     "beyoglu/c/2026-12-04-elektrik/02.jpg",
-     "beyoglu/c/2026-12-04-elektrik/03.jpg",
-     "beyoglu/c/2026-12-04-elektrik/04.jpg"
-    ],
-    "caption": "⚡ Beyoğlu elektrik kesintisi 4 Aralık: 4 mahalle, saat saat liste\nKocatepe Mahallesi: 09.30-17.30\nŞehit Muhtar Mahallesi: 09.30-17.30\nÖmer Avni Mahallesi: 09.00-17.00\nÖrnektepe Mahallesi: 09.00-17.00\nMahalleniz listede mi?\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ planlı kesinti listesi (Haberler.com) · 4 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #taksim",
-    "alt_texts": [
-     "Beyoğlu 4 Aralık 2026 elektrik kesintisi: Kocatepe, Şehit Muhtar (09.30-17.30), Ömer Avni, Örnektepe (09.00-17.00)",
-     "Beyoğlu 4 Aralık elektrik kesintisi özeti: Kocatepe 09.30-17.30, Şehit Muhtar 09.30-17.30, Ömer Avni 09.00-17.00, Örnektepe 09.00-17.00",
-     "Beyoğlu 4 Aralık elektrik kesintisi mahalle listesi: Kocatepe Mahallesi 09.30-17.30, Şehit Muhtar Mahallesi 09.30-17.30, Ömer Avni Mahallesi 09.00-17.00, Örnektepe Mahallesi 09.00-17.00",
-     "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186."
-    ],
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-12-04T08:16:00+03:00",
-    "media_id": "18128678750021173",
-    "story_media_id": "18000180681102499"
-   },
-   "concert_carousel": null,
-   "weekend_carousel": null,
-   "note": "Bu akşam Beyoğlu'nda doğrulanmış tek konser Nardis (Kendine Has /// The Trio Improv'iste 21:30) → konser karuseli yok. Başka doğrulanmış Beyoğlu haberi bulunamadı."
-  },
-  {
-   "date": "2026-12-09",
-   "created_at": "2026-12-09T08:06:53+03:00",
-   "status": "scheduled",
-   "videos": [],
-   "carousel": null,
-   "weekend_carousel": null,
-   "concert_carousel": {
-    "dir": "beyoglu/c/2026-12-09-konser",
-    "slides": [
-     "beyoglu/c/2026-12-09-konser/01.jpg",
-     "beyoglu/c/2026-12-09-konser/02.jpg",
-     "beyoglu/c/2026-12-09-konser/03.jpg"
-    ],
-    "caption": "🎶 Bu akşam Beyoğlu'nda 3 konser: Puccini gala konseri, Ahmet Kaya portresi ve Modal Caz Quartet\nAKM Türk Telekom Opera Salonu (Taksim): Gala Konser G. Puccini, İstanbul Devlet Opera ve Balesi Orkestrası, 20.00\nAKM Tiyatro Salonu: Özgün Müzikte Bir Portre: Ahmet Kaya, İstanbul Devlet Modern Folk Müziği Topluluğu, 20.00\nNardis Jazz Club (Galata): Modal Caz Quartet, 21.30\nHangisine gidiyorsunuz?\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynaklar: AKM programı (İndigo Dergisi), nardisjazz.com · 9 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #konser #taksim",
-    "alt_texts": [
-     "Bu akşam Beyoğlu'nda 3 konser, 9 Aralık 2026: AKM'de Puccini gala konseri 20.00",
-     "AKM: Gala Konser G. Puccini 20.00, Özgün Müzikte Bir Portre: Ahmet Kaya 20.00. Nardis Jazz Club: Modal Caz Quartet 21.30",
-     "Gönder, kaydet, takip et. Saat ve bileti mekandan teyit edin."
-    ],
-    "user_tags": [
-     {
-      "username": "akmistanbul",
-      "x": 0.5,
-      "y": 0.5
-     }
-    ],
-    "post_after": "16:00",
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-12-09T16:48:00+03:00",
-    "media_id": "18106174322561445",
-    "story_media_id": "18117253265175784"
-   },
-   "note": "09.12 sabah taramasında son 24 saatte doğrulanmış yeni Beyoğlu haberi ve planlı BEDAŞ/İSKİ kesintisi bulunamadı; haber videosu üretilmedi."
-  },
-  {
-   "date": "2026-12-10",
-   "created_at": "2026-12-10T07:39:57+03:00",
-   "status": "scheduled",
-   "videos": [
-    {
-     "file": "beyoglu/v/ozel-2026-12-10-regaip-kandili.mp4",
-     "title": "Regaip Kandiliniz mübarek olsun",
-     "caption": "🌙 Regaip Kandiliniz mübarek olsun.\nKasımpaşa'dan Cihangir'e, Galata'dan Hasköy'e tüm Beyoğlu'nun kandilini kutluyoruz.\nBu güzel gecenin evlerimize huzur, sağlık ve bereket getirmesini diliyoruz.\n\nKandil mesajını yorumlara yaz 👇\n\n#beyoğlu #beyogluradar #istanbul #regaipkandili #kandil",
-     "voice": "aylin",
-     "sim": false,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-10T07:39:57+03:00",
-     "reel_media_id": "18143011030555386",
-     "story_media_id": "18131833804894297"
+      "date": "2026-12-04",
+      "created_at": "2026-12-04T07:55:00+03:00",
+      "status": "scheduled",
+      "videos": [
+        {
+          "file": "beyoglu/v/2026-12-04-beyoglu-elektrik.mp4",
+          "title": "Beyoğlu'nda 4 mahallede 8 saat elektrik kesintisi (4 Aralık)",
+          "caption": "⚡ Beyoğlu elektrik kesintisi 4 Aralık: 4 mahallede, en uzun Kocatepe ve Şehit Muhtar 8 saat\nBEDAŞ'ın planlı kesinti listesine göre 4 Aralık Cuma günü Kocatepe ve Şehit Muhtar mahallelerinde 09.30-17.30, Ömer Avni ve Örnektepe mahallelerinde 09.00-17.00 arasında elektrik kesintisi var.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir. Konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Haberler.com) · 4 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #taksim",
+          "voice": "emre",
+          "sim": true,
+          "story_done": null,
+          "reel_done": true,
+          "posted_at": "2026-12-04T07:46:00+03:00",
+          "reel_media_id": "17947838838090658",
+          "note": "create_story 60 sn zaman aşımı; sonucu bilinmiyor, tekrar gönderilmedi"
+        }
+      ],
+      "carousel": {
+        "dir": "beyoglu/c/2026-12-04-elektrik",
+        "slides": [
+          "beyoglu/c/2026-12-04-elektrik/01.jpg",
+          "beyoglu/c/2026-12-04-elektrik/02.jpg",
+          "beyoglu/c/2026-12-04-elektrik/03.jpg",
+          "beyoglu/c/2026-12-04-elektrik/04.jpg"
+        ],
+        "caption": "⚡ Beyoğlu elektrik kesintisi 4 Aralık: 4 mahalle, saat saat liste\nKocatepe Mahallesi: 09.30-17.30\nŞehit Muhtar Mahallesi: 09.30-17.30\nÖmer Avni Mahallesi: 09.00-17.00\nÖrnektepe Mahallesi: 09.00-17.00\nMahalleniz listede mi?\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ planlı kesinti listesi (Haberler.com) · 4 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #taksim",
+        "alt_texts": [
+          "Beyoğlu 4 Aralık 2026 elektrik kesintisi: Kocatepe, Şehit Muhtar (09.30-17.30), Ömer Avni, Örnektepe (09.00-17.00)",
+          "Beyoğlu 4 Aralık elektrik kesintisi özeti: Kocatepe 09.30-17.30, Şehit Muhtar 09.30-17.30, Ömer Avni 09.00-17.00, Örnektepe 09.00-17.00",
+          "Beyoğlu 4 Aralık elektrik kesintisi mahalle listesi: Kocatepe Mahallesi 09.30-17.30, Şehit Muhtar Mahallesi 09.30-17.30, Ömer Avni Mahallesi 09.00-17.00, Örnektepe Mahallesi 09.00-17.00",
+          "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186."
+        ],
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-04T08:16:00+03:00",
+        "media_id": "18128678750021173",
+        "story_media_id": "18000180681102499"
+      },
+      "concert_carousel": null,
+      "weekend_carousel": null,
+      "note": "Bu akşam Beyoğlu'nda doğrulanmış tek konser Nardis (Kendine Has /// The Trio Improv'iste 21:30) → konser karuseli yok. Başka doğrulanmış Beyoğlu haberi bulunamadı."
     },
     {
-     "file": "beyoglu/v/2026-12-10-cihangir-elektrik.mp4",
-     "title": "Cihangir'de 8 saatlik elektrik kesintisi",
-     "caption": "⚡ Cihangir'de 10 Aralık'ta 8 saatlik elektrik kesintisi\nBEDAŞ programına göre Cihangir, Kılıçali Paşa ve Pürtelaş Hasan Efendi mahallelerinde elektrik 09.00-17.00 arasında kesilecek. Örnek adresler: Bakraç, Lenger, Kumrulu ve Samanyolu.\n\nTüm liste profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir, konumlar yaklaşıktır.\nKaynak: BEDAŞ programı (nnchaber, dokuzeylul) · 10 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #cihangir",
-     "voice": "aylin",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-10T08:43:39+03:00",
-     "reel_media_id": "18025834628730354",
-     "story_media_id": "18028374953716384"
-    }
-   ],
-   "carousel": {
-    "dir": "beyoglu/c/2026-12-10-elektrik",
-    "slides": [
-     "beyoglu/c/2026-12-10-elektrik/01.jpg",
-     "beyoglu/c/2026-12-10-elektrik/02.jpg",
-     "beyoglu/c/2026-12-10-elektrik/03.jpg",
-     "beyoglu/c/2026-12-10-elektrik/04.jpg"
-    ],
-    "caption": "⚡ Beyoğlu elektrik kesintisi 10 Aralık: 3 mahallede 09.00-17.00\nCihangir, Kılıçali Paşa ve Pürtelaş Hasan Efendi'de planlı kesinti var. Örnek adresler: Bakraç, Lenger, Kumrulu, Samanyolu.\n\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ programı (nnchaber, dokuzeylul) · 10 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #cihangir",
-    "alt_texts": [
-     "Beyoğlu 10 Aralık 2026 elektrik kesintisi kapak: Cihangir'de 8 saatlik kesinti, 3 mahallede 09.00-17.00",
-     "Beyoğlu 10 Aralık elektrik kesintisi özet: 3 mahalle, 09.00-17.00",
-     "Beyoğlu 10 Aralık elektrik kesintisi: Cihangir 09.00-17.00, Kılıçali Paşa 09.00-17.00, Pürtelaş Hasan Efendi 09.00-17.00",
-     "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186"
-    ],
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-12-10T08:06:49+03:00",
-    "media_id": "18121955149812951",
-    "story_media_id": "18104546375443222"
-   },
-   "weekend_carousel": {
-    "dir": "beyoglu/c/2026-12-10-haftasonu",
-    "slides": [
-     "beyoglu/c/2026-12-10-haftasonu/01.jpg",
-     "beyoglu/c/2026-12-10-haftasonu/02.jpg",
-     "beyoglu/c/2026-12-10-haftasonu/03.jpg",
-     "beyoglu/c/2026-12-10-haftasonu/04.jpg"
-    ],
-    "caption": "🎭 Beyoğlu'nda bu hafta sonu: Cumartesi AKM'de Queen For Strings, Pera Müzesi'nde Nomad Groove Collective\nCuma AKM'de Allaturca 80'ler, İDSO konseri ve Lysistrata; Cumartesi Nardis'te Ece Göksu Quintet.\nPazar AKM'de Müziğin Parfümü ve Milli Reasürans Oda Orkestrası 30. yıl konseri.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin.\n\nHafta sonu hangisine gidiyorsunuz?\nHafta sonu planı yapan birine gönder.\n\nKaynaklar: AKM programı (İndigo Dergisi, 5 Aralık 2026), Onedio (7 Aralık 2026)\n@akmistanbul\nReklam değildir.\n\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #taksim",
-    "alt_texts": [
-     "Beyoğlu'nda bu hafta sonu, 11-13 Aralık 2026: Cumartesi AKM'de Queen For Strings 21.30",
-     "Cuma 11 Aralık: Allaturca 80'ler AKM Çok Amaçlı Salon 19.30; İDSO DenizBank Konserleri AKM Opera Salonu 20.00; Lysistrata AKM Tiyatro Salonu 20.00. Cumartesi 12 Aralık: Nomad Groove Collective Pera Müzesi 20.00; Queen For Strings AKM Opera Salonu 21.30",
-     "Cumartesi: Ece Göksu Quintet Nardis Jazz Club 21.30. Pazar 13 Aralık: Müziğin Parfümü AKM Tiyatro Salonu 15.00; Milli Reasürans Oda Orkestrası 30. Yıl Konseri AKM 20.30",
-     "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin"
-    ],
-    "user_tags": [
-     {
-      "username": "akmistanbul",
-      "x": 0.5,
-      "y": 0.5
-     }
-    ],
-    "post_after": "19:00",
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-12-10T19:53:00+03:00",
-    "media_id": "17947789350229788",
-    "story_media_id": "18186404122427489"
-   },
-   "concert_carousel": {
-    "dir": "beyoglu/c/2026-12-10-konser",
-    "slides": [
-     "beyoglu/c/2026-12-10-konser/01.jpg",
-     "beyoglu/c/2026-12-10-konser/02.jpg",
-     "beyoglu/c/2026-12-10-konser/03.jpg"
-    ],
-    "caption": "🎶 Bu akşam Beyoğlu'nda 2 konser: AKM'de 'Edusa' operası ve Nardis'te Cemre Necefbaş Quartet\nAKM Türk Telekom Opera Salonu (Taksim): Edusa (opera), 20.00\nNardis Jazz Club (Galata): Cemre Necefbaş Quartet\nHangisine gidiyorsunuz?\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. @akmistanbul\nReklam değildir.\nKaynaklar: AKM programı (İndigo Dergisi), nardisjazz.com · 10 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #konser #taksim",
-    "alt_texts": [
-     "Bu akşam Beyoğlu'nda 2 konser, 10 Aralık 2026: AKM'de Edusa operası 20.00",
-     "AKM Türk Telekom Opera Salonu: Edusa (opera) 20.00. Nardis Jazz Club Galata: Cemre Necefbaş Quartet",
-     "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin"
-    ],
-    "user_tags": [
-     {
-      "username": "akmistanbul",
-      "x": 0.5,
-      "y": 0.5
-     }
-    ],
-    "post_after": "16:00",
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-12-10T16:49:00+03:00",
-    "media_id": "18118318307623782",
-    "story_media_id": "18005120874042821"
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "created_at": "2026-12-11T07:43:33+03:00",
-   "status": "scheduled",
-   "videos": [
-    {
-     "file": "beyoglu/v/2026-12-11-cihangir-elektrik.mp4",
-     "title": "Cihangir'de 11 Aralık'ta da 8 saatlik elektrik kesintisi",
-     "caption": "⚡ Cihangir'de 11 Aralık'ta da 8 saatlik elektrik kesintisi\nBEDAŞ programına göre Cihangir, Pürtelaş Hasan Efendi ve Kılıçali Paşa mahallelerinde elektrik bugün de 09.00-17.00 arasında kesilecek. Etkilenen sokaklar: Bakraç, Cihangir, Güneşli, Lenger, Kumrulu ve Samanyolu.\n\nTüm sokak listesi profilimizde (kaydırmalı liste).\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir, konumlar yaklaşıktır.\nKaynak: BEDAŞ programı (Türkiye Gazetesi, Genç Gazete) · 11 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #cihangir",
-     "voice": "aylin",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-11T07:45:44+03:00",
-     "reel_media_id": "17915738937563265",
-     "story_media_id": "17901483174681641"
+      "date": "2026-12-09",
+      "created_at": "2026-12-09T08:06:53+03:00",
+      "status": "scheduled",
+      "videos": [],
+      "carousel": null,
+      "weekend_carousel": null,
+      "concert_carousel": {
+        "dir": "beyoglu/c/2026-12-09-konser",
+        "slides": [
+          "beyoglu/c/2026-12-09-konser/01.jpg",
+          "beyoglu/c/2026-12-09-konser/02.jpg",
+          "beyoglu/c/2026-12-09-konser/03.jpg"
+        ],
+        "caption": "🎶 Bu akşam Beyoğlu'nda 3 konser: Puccini gala konseri, Ahmet Kaya portresi ve Modal Caz Quartet\nAKM Türk Telekom Opera Salonu (Taksim): Gala Konser G. Puccini, İstanbul Devlet Opera ve Balesi Orkestrası, 20.00\nAKM Tiyatro Salonu: Özgün Müzikte Bir Portre: Ahmet Kaya, İstanbul Devlet Modern Folk Müziği Topluluğu, 20.00\nNardis Jazz Club (Galata): Modal Caz Quartet, 21.30\nHangisine gidiyorsunuz?\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynaklar: AKM programı (İndigo Dergisi), nardisjazz.com · 9 Aralık 2026\n#beyoğlu #beyogluradar #istanbul #konser #taksim",
+        "alt_texts": [
+          "Bu akşam Beyoğlu'nda 3 konser, 9 Aralık 2026: AKM'de Puccini gala konseri 20.00",
+          "AKM: Gala Konser G. Puccini 20.00, Özgün Müzikte Bir Portre: Ahmet Kaya 20.00. Nardis Jazz Club: Modal Caz Quartet 21.30",
+          "Gönder, kaydet, takip et. Saat ve bileti mekandan teyit edin."
+        ],
+        "user_tags": [
+          {
+            "username": "akmistanbul",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "post_after": "16:00",
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-09T16:48:00+03:00",
+        "media_id": "18106174322561445",
+        "story_media_id": "18117253265175784"
+      },
+      "note": "09.12 sabah taramasında son 24 saatte doğrulanmış yeni Beyoğlu haberi ve planlı BEDAŞ/İSKİ kesintisi bulunamadı; haber videosu üretilmedi."
     },
     {
-     "file": "beyoglu/v/2026-12-11-cumartesi-saganak.mp4",
-     "title": "İstanbul'da cumartesi kuvvetli sağanak (AKOM)",
-     "caption": "🌧️ İstanbul'da 12 Aralık Cumartesi kuvvetli sağanak bekleniyor\nAKOM tahminine göre cumartesi gün boyu aralıklarla kuvvetli sağanak var; kent genelinde metrekareye 15-35 kg yağış öngörülüyor. Sıcaklık 5-10 derece. Pazar ve pazartesi yağış beklenmiyor, sıcaklıklar 2-8 derece.\n\nCumartesi Beyoğlu'na gelecek birine gönder.\nGörseller temsilidir.\nKaynak: AKOM tahmini (Cumhuriyet, Alanya Postası) · 10 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #havadurumu #taksim",
-     "voice": "emre",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-11T10:49:07+03:00",
-     "story_media_id": "18138287231509179",
-     "reel_media_id": "18148732708578771"
-    }
-   ],
-   "carousel": {
-    "dir": "beyoglu/c/2026-12-11-elektrik",
-    "slides": [
-     "beyoglu/c/2026-12-11-elektrik/01.jpg",
-     "beyoglu/c/2026-12-11-elektrik/02.jpg",
-     "beyoglu/c/2026-12-11-elektrik/03.jpg"
-    ],
-    "caption": "⚡ Beyoğlu elektrik kesintisi 11 Aralık: 3 mahallede 09.00-17.00\nCihangir, Pürtelaş Hasan Efendi ve Kılıçali Paşa'da planlı kesinti bugün de var. Sokaklar: Bakraç, Cihangir, Güneşli, Lenger, Kumrulu, Samanyolu.\n\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ programı (Türkiye Gazetesi, Genç Gazete) · 11 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #cihangir",
-    "alt_texts": [
-     "Beyoğlu 11 Aralık 2026 elektrik kesintisi kapak: Cihangir'de kesinti bugün de var, 3 mahallede 09.00-17.00",
-     "Beyoğlu 11 Aralık elektrik kesintisi: Cihangir (Bakraç, Cihangir, Güneşli, Lenger sk.) 09.00-17.00; Pürtelaş Hasan Efendi (Cihangir, Lenger, Samanyolu sk.) 09.00-17.00; Kılıçali Paşa (Kumrulu sk.) 09.00-17.00",
-     "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186"
-    ],
-    "story_done": true,
-    "post_done": true,
-    "posted_at": "2026-12-11T08:16:38+03:00",
-    "media_id": "18110668319198654",
-    "story_media_id": "18606986569069721"
-   },
-   "weekend_carousel": null,
-   "concert_carousel": {
-    "dir": "beyoglu/c/2026-12-11-konser",
-    "slides": [
-     "beyoglu/c/2026-12-11-konser/01.jpg",
-     "beyoglu/c/2026-12-11-konser/02.jpg",
-     "beyoglu/c/2026-12-11-konser/03.jpg"
-    ],
-    "caption": "🎶 Bu akşam Beyoğlu'nda 6 konser: AKM'de İstanbul Devlet Senfoni Orkestrası, Salon İKSV'de Ferit Odman'la Caz Kulübü\nAKM: Allaturca 80'ler 19.30, İDSO 20.00\nFiba Salon İKSV: Ferit Odman'la Caz Kulübü 22.00\nBeyoğlu Sahne: Doğu'nun Mistik Sesleri 19.30\nPera 77: Jozi Levi Projeckt feat. Raika Mizanoğlu 21.00\nKırım Kilisesi: Candle Experience 19.00\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin.\n\nBu akşam çıkacak birine gönder.\nKaynaklar: Habergazetesi (10 Aralık 2026), konserbilet.com, AKM programı\n@akmistanbul\nReklam değildir.\n\n#beyoğlu #beyogluradar #istanbul #konser #taksim",
-    "alt_texts": [
-     "Bu akşam Beyoğlu'nda 6 konser, 11 Aralık 2026 Cuma: öne çıkan AKM'de İDSO konseri 20.00",
-     "AKM: Allaturca 80'ler 19.30, İstanbul Devlet Senfoni Orkestrası 20.00; Fiba Salon İKSV: Ferit Odman'la Caz Kulübü 22.00; Beyoğlu Sahne: Doğu'nun Mistik Sesleri 19.30; Pera 77: Jozi Levi Projeckt feat. Raika Mizanoğlu 21.00; Kırım Kilisesi: Candle Experience 19.00",
-     "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin"
-    ],
-    "user_tags": [
-     {
-      "username": "akmistanbul",
-      "x": 0.5,
-      "y": 0.5
-     }
-    ],
-    "post_after": "16:00",
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "created_at": "2026-12-16T08:30:00+03:00",
-   "status": "published",
-   "videos": [
-    {
-     "file": "beyoglu/v/2026-12-16-cukur-metruk-bina.mp4",
-     "title": "Beyoğlu Çukur Mahallesi'nde metruk bina kısmen çöktü",
-     "caption": "🏚️ Beyoğlu Çukur Mahallesi'nde 3 katlı metruk bina kısmen çöktü\n15 Aralık'ta ihbar üzerine bölgeye itfaiye, sağlık ve polis ekipleri sevk edildi. Enkaz altında kalan 1 kişi kurtarılarak sağlık ekiplerine teslim edildi; arama köpekleriyle yapılan taramada enkazda başka kimse olmadığı belirlendi.\n\nMahallenizde tehlike oluşturan metruk bina var mı? Alo 153 Beyaz Masa'ya bildirebilirsiniz.\nBu mahallede yaşayan birine gönder.\nKonum yaklaşıktır.\nKaynak: AA, Hürriyet · 15 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #sondakika",
-     "voice": "aylin",
-     "sim": false,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-16T08:11:31+03:00",
-     "story_media_id": "18135034150871428",
-     "reel_media_id": "18090095153328797"
+      "date": "2026-12-10",
+      "created_at": "2026-12-10T07:39:57+03:00",
+      "status": "scheduled",
+      "videos": [
+        {
+          "file": "beyoglu/v/ozel-2026-12-10-regaip-kandili.mp4",
+          "title": "Regaip Kandiliniz mübarek olsun",
+          "caption": "🌙 Regaip Kandiliniz mübarek olsun.\nKasımpaşa'dan Cihangir'e, Galata'dan Hasköy'e tüm Beyoğlu'nun kandilini kutluyoruz.\nBu güzel gecenin evlerimize huzur, sağlık ve bereket getirmesini diliyoruz.\n\nKandil mesajını yorumlara yaz 👇\n\n#beyoğlu #beyogluradar #istanbul #regaipkandili #kandil",
+          "voice": "aylin",
+          "sim": false,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-10T07:39:57+03:00",
+          "reel_media_id": "18143011030555386",
+          "story_media_id": "18131833804894297"
+        },
+        {
+          "file": "beyoglu/v/2026-12-10-cihangir-elektrik.mp4",
+          "title": "Cihangir'de 8 saatlik elektrik kesintisi",
+          "caption": "⚡ Cihangir'de 10 Aralık'ta 8 saatlik elektrik kesintisi\nBEDAŞ programına göre Cihangir, Kılıçali Paşa ve Pürtelaş Hasan Efendi mahallelerinde elektrik 09.00-17.00 arasında kesilecek. Örnek adresler: Bakraç, Lenger, Kumrulu ve Samanyolu.\n\nTüm liste profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir, konumlar yaklaşıktır.\nKaynak: BEDAŞ programı (nnchaber, dokuzeylul) · 10 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #cihangir",
+          "voice": "aylin",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-10T08:43:39+03:00",
+          "reel_media_id": "18025834628730354",
+          "story_media_id": "18028374953716384"
+        }
+      ],
+      "carousel": {
+        "dir": "beyoglu/c/2026-12-10-elektrik",
+        "slides": [
+          "beyoglu/c/2026-12-10-elektrik/01.jpg",
+          "beyoglu/c/2026-12-10-elektrik/02.jpg",
+          "beyoglu/c/2026-12-10-elektrik/03.jpg",
+          "beyoglu/c/2026-12-10-elektrik/04.jpg"
+        ],
+        "caption": "⚡ Beyoğlu elektrik kesintisi 10 Aralık: 3 mahallede 09.00-17.00\nCihangir, Kılıçali Paşa ve Pürtelaş Hasan Efendi'de planlı kesinti var. Örnek adresler: Bakraç, Lenger, Kumrulu, Samanyolu.\n\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ programı (nnchaber, dokuzeylul) · 10 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #cihangir",
+        "alt_texts": [
+          "Beyoğlu 10 Aralık 2026 elektrik kesintisi kapak: Cihangir'de 8 saatlik kesinti, 3 mahallede 09.00-17.00",
+          "Beyoğlu 10 Aralık elektrik kesintisi özet: 3 mahalle, 09.00-17.00",
+          "Beyoğlu 10 Aralık elektrik kesintisi: Cihangir 09.00-17.00, Kılıçali Paşa 09.00-17.00, Pürtelaş Hasan Efendi 09.00-17.00",
+          "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186"
+        ],
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-10T08:06:49+03:00",
+        "media_id": "18121955149812951",
+        "story_media_id": "18104546375443222"
+      },
+      "weekend_carousel": {
+        "dir": "beyoglu/c/2026-12-10-haftasonu",
+        "slides": [
+          "beyoglu/c/2026-12-10-haftasonu/01.jpg",
+          "beyoglu/c/2026-12-10-haftasonu/02.jpg",
+          "beyoglu/c/2026-12-10-haftasonu/03.jpg",
+          "beyoglu/c/2026-12-10-haftasonu/04.jpg"
+        ],
+        "caption": "🎭 Beyoğlu'nda bu hafta sonu: Cumartesi AKM'de Queen For Strings, Pera Müzesi'nde Nomad Groove Collective\nCuma AKM'de Allaturca 80'ler, İDSO konseri ve Lysistrata; Cumartesi Nardis'te Ece Göksu Quintet.\nPazar AKM'de Müziğin Parfümü ve Milli Reasürans Oda Orkestrası 30. yıl konseri.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin.\n\nHafta sonu hangisine gidiyorsunuz?\nHafta sonu planı yapan birine gönder.\n\nKaynaklar: AKM programı (İndigo Dergisi, 5 Aralık 2026), Onedio (7 Aralık 2026)\n@akmistanbul\nReklam değildir.\n\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #taksim",
+        "alt_texts": [
+          "Beyoğlu'nda bu hafta sonu, 11-13 Aralık 2026: Cumartesi AKM'de Queen For Strings 21.30",
+          "Cuma 11 Aralık: Allaturca 80'ler AKM Çok Amaçlı Salon 19.30; İDSO DenizBank Konserleri AKM Opera Salonu 20.00; Lysistrata AKM Tiyatro Salonu 20.00. Cumartesi 12 Aralık: Nomad Groove Collective Pera Müzesi 20.00; Queen For Strings AKM Opera Salonu 21.30",
+          "Cumartesi: Ece Göksu Quintet Nardis Jazz Club 21.30. Pazar 13 Aralık: Müziğin Parfümü AKM Tiyatro Salonu 15.00; Milli Reasürans Oda Orkestrası 30. Yıl Konseri AKM 20.30",
+          "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin"
+        ],
+        "user_tags": [
+          {
+            "username": "akmistanbul",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "post_after": "19:00",
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-10T19:53:00+03:00",
+        "media_id": "17947789350229788",
+        "story_media_id": "18186404122427489"
+      },
+      "concert_carousel": {
+        "dir": "beyoglu/c/2026-12-10-konser",
+        "slides": [
+          "beyoglu/c/2026-12-10-konser/01.jpg",
+          "beyoglu/c/2026-12-10-konser/02.jpg",
+          "beyoglu/c/2026-12-10-konser/03.jpg"
+        ],
+        "caption": "🎶 Bu akşam Beyoğlu'nda 2 konser: AKM'de 'Edusa' operası ve Nardis'te Cemre Necefbaş Quartet\nAKM Türk Telekom Opera Salonu (Taksim): Edusa (opera), 20.00\nNardis Jazz Club (Galata): Cemre Necefbaş Quartet\nHangisine gidiyorsunuz?\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. @akmistanbul\nReklam değildir.\nKaynaklar: AKM programı (İndigo Dergisi), nardisjazz.com · 10 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #konser #taksim",
+        "alt_texts": [
+          "Bu akşam Beyoğlu'nda 2 konser, 10 Aralık 2026: AKM'de Edusa operası 20.00",
+          "AKM Türk Telekom Opera Salonu: Edusa (opera) 20.00. Nardis Jazz Club Galata: Cemre Necefbaş Quartet",
+          "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin"
+        ],
+        "user_tags": [
+          {
+            "username": "akmistanbul",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "post_after": "16:00",
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-10T16:49:00+03:00",
+        "media_id": "18118318307623782",
+        "story_media_id": "18005120874042821"
+      }
     },
     {
-     "file": "beyoglu/v/2026-12-16-firtina-bitti-isiniyor.mp4",
-     "title": "İstanbul'da fırtına geride kalıyor, hafta sonu 16 derece",
-     "caption": "🌬️ İstanbul'da fırtına geride kalıyor, hafta sonu 16 derece\nValilik, 15 Aralık akşamı başlayan kuzeyli fırtınanın 16 Aralık sabahı etkisini kaybetmesini bekliyor. AKOM'a göre 16 Aralık Çarşamba yağış yok, sıcaklık 2-7 derece. Perşembe 9, cuma 12 dereceye çıkacak sıcaklık pazar ve pazartesi 16 dereceyi bulacak.\n\nVapur kullananlar olası sefer değişiklikleri için ulaşım kuruluşlarının duyurularını takip etmeli.\nHafta sonu Beyoğlu'na gelecek birine gönder.\nKaynak: İstanbul Valiliği, AKOM tahmini (NTV) · 15 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #havadurumu #karaköy",
-     "voice": "emre",
-     "sim": false,
-     "story_done": null,
-     "reel_done": true,
-     "posted_at": "2026-12-16T10:50:00+03:00",
-     "reel_media_id": "18647748259065141",
-     "note": "create_story 60 sn zaman aşımı; doğrulama yapılamadı (Windsor okumaları durdurulmuş), tekrar gönderilmedi"
+      "date": "2026-12-11",
+      "created_at": "2026-12-11T07:43:33+03:00",
+      "status": "scheduled",
+      "videos": [
+        {
+          "file": "beyoglu/v/2026-12-11-cihangir-elektrik.mp4",
+          "title": "Cihangir'de 11 Aralık'ta da 8 saatlik elektrik kesintisi",
+          "caption": "⚡ Cihangir'de 11 Aralık'ta da 8 saatlik elektrik kesintisi\nBEDAŞ programına göre Cihangir, Pürtelaş Hasan Efendi ve Kılıçali Paşa mahallelerinde elektrik bugün de 09.00-17.00 arasında kesilecek. Etkilenen sokaklar: Bakraç, Cihangir, Güneşli, Lenger, Kumrulu ve Samanyolu.\n\nTüm sokak listesi profilimizde (kaydırmalı liste).\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir, konumlar yaklaşıktır.\nKaynak: BEDAŞ programı (Türkiye Gazetesi, Genç Gazete) · 11 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #cihangir",
+          "voice": "aylin",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-11T07:45:44+03:00",
+          "reel_media_id": "17915738937563265",
+          "story_media_id": "17901483174681641"
+        },
+        {
+          "file": "beyoglu/v/2026-12-11-cumartesi-saganak.mp4",
+          "title": "İstanbul'da cumartesi kuvvetli sağanak (AKOM)",
+          "caption": "🌧️ İstanbul'da 12 Aralık Cumartesi kuvvetli sağanak bekleniyor\nAKOM tahminine göre cumartesi gün boyu aralıklarla kuvvetli sağanak var; kent genelinde metrekareye 15-35 kg yağış öngörülüyor. Sıcaklık 5-10 derece. Pazar ve pazartesi yağış beklenmiyor, sıcaklıklar 2-8 derece.\n\nCumartesi Beyoğlu'na gelecek birine gönder.\nGörseller temsilidir.\nKaynak: AKOM tahmini (Cumhuriyet, Alanya Postası) · 10 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #havadurumu #taksim",
+          "voice": "emre",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-11T10:49:07+03:00",
+          "story_media_id": "18138287231509179",
+          "reel_media_id": "18148732708578771"
+        }
+      ],
+      "carousel": {
+        "dir": "beyoglu/c/2026-12-11-elektrik",
+        "slides": [
+          "beyoglu/c/2026-12-11-elektrik/01.jpg",
+          "beyoglu/c/2026-12-11-elektrik/02.jpg",
+          "beyoglu/c/2026-12-11-elektrik/03.jpg"
+        ],
+        "caption": "⚡ Beyoğlu elektrik kesintisi 11 Aralık: 3 mahallede 09.00-17.00\nCihangir, Pürtelaş Hasan Efendi ve Kılıçali Paşa'da planlı kesinti bugün de var. Sokaklar: Bakraç, Cihangir, Güneşli, Lenger, Kumrulu, Samanyolu.\n\nListede sokağı olan birine gönder.\nPlanlı çalışmalar iptal edilebilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ programı (Türkiye Gazetesi, Genç Gazete) · 11 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #cihangir",
+        "alt_texts": [
+          "Beyoğlu 11 Aralık 2026 elektrik kesintisi kapak: Cihangir'de kesinti bugün de var, 3 mahallede 09.00-17.00",
+          "Beyoğlu 11 Aralık elektrik kesintisi: Cihangir (Bakraç, Cihangir, Güneşli, Lenger sk.) 09.00-17.00; Pürtelaş Hasan Efendi (Cihangir, Lenger, Samanyolu sk.) 09.00-17.00; Kılıçali Paşa (Kumrulu sk.) 09.00-17.00",
+          "Gönder, kaydet, takip et. Arıza bildirimi: BEDAŞ 186"
+        ],
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-11T08:16:38+03:00",
+        "media_id": "18110668319198654",
+        "story_media_id": "18606986569069721"
+      },
+      "weekend_carousel": null,
+      "concert_carousel": {
+        "dir": "beyoglu/c/2026-12-11-konser",
+        "slides": [
+          "beyoglu/c/2026-12-11-konser/01.jpg",
+          "beyoglu/c/2026-12-11-konser/02.jpg",
+          "beyoglu/c/2026-12-11-konser/03.jpg"
+        ],
+        "caption": "🎶 Bu akşam Beyoğlu'nda 6 konser: AKM'de İstanbul Devlet Senfoni Orkestrası, Salon İKSV'de Ferit Odman'la Caz Kulübü\nAKM: Allaturca 80'ler 19.30, İDSO 20.00\nFiba Salon İKSV: Ferit Odman'la Caz Kulübü 22.00\nBeyoğlu Sahne: Doğu'nun Mistik Sesleri 19.30\nPera 77: Jozi Levi Projeckt feat. Raika Mizanoğlu 21.00\nKırım Kilisesi: Candle Experience 19.00\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin.\n\nBu akşam çıkacak birine gönder.\nKaynaklar: Habergazetesi (10 Aralık 2026), konserbilet.com, AKM programı\n@akmistanbul\nReklam değildir.\n\n#beyoğlu #beyogluradar #istanbul #konser #taksim",
+        "alt_texts": [
+          "Bu akşam Beyoğlu'nda 6 konser, 11 Aralık 2026 Cuma: öne çıkan AKM'de İDSO konseri 20.00",
+          "AKM: Allaturca 80'ler 19.30, İstanbul Devlet Senfoni Orkestrası 20.00; Fiba Salon İKSV: Ferit Odman'la Caz Kulübü 22.00; Beyoğlu Sahne: Doğu'nun Mistik Sesleri 19.30; Pera 77: Jozi Levi Projeckt feat. Raika Mizanoğlu 21.00; Kırım Kilisesi: Candle Experience 19.00",
+          "Gönder, kaydet, takip et. Saat ve bilet bilgisini mekanın duyurusundan teyit edin"
+        ],
+        "user_tags": [
+          {
+            "username": "akmistanbul",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "post_after": "16:00",
+        "story_done": false,
+        "post_done": false,
+        "posted_at": null,
+        "media_id": null
+      }
     },
     {
-     "file": "beyoglu/v/2026-12-16-karakoy-korsan-otopark.mp4",
-     "title": "Karaköy'de korsan otoparkçılık: 5 şüpheli yakalandı",
-     "caption": "🚗 Karaköy'de korsan otoparkçılık: 5 şüpheli yakalandı\nBeyoğlu'nda Maliye ve Kemeraltı caddelerinde kamuya ait yol ve park alanlarını işgal ederek sürücülerden otopark ücreti isteyen 5 şüpheli, güvenlik kamerası görüntüleriyle belirlenip 14 Aralık'ta yakalandı. Ödeme yapmak istemeyenleri araçlarına zarar vermekle tehdit ettikleri belirtildi; haklarında \"korsan otoparkçılık\" suçundan adli işlem başlatıldı.\n\nKaraköy'de park ederken siz de bu sorunu yaşadınız mı?\nBu caddeleri kullanan birine gönder.\nKonum yaklaşıktır.\nKaynak: İHA (Sondakika.com), Sabah · 15 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #karaköy #tophane",
-     "voice": "aylin",
-     "sim": false,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-16T12:48:38+03:00",
-     "story_media_id": "17947901913393052",
-     "reel_media_id": "18005268969045851"
-    }
-   ],
-   "carousel": null,
-   "weekend_carousel": null,
-   "concert_carousel": null
-  },
-  {
-   "date": "2026-12-17",
-   "created_at": "2026-12-17T08:05:00+03:00",
-   "status": "scheduled",
-   "videos": [
+      "date": "2026-12-16",
+      "created_at": "2026-12-16T08:30:00+03:00",
+      "status": "published",
+      "videos": [
+        {
+          "file": "beyoglu/v/2026-12-16-cukur-metruk-bina.mp4",
+          "title": "Beyoğlu Çukur Mahallesi'nde metruk bina kısmen çöktü",
+          "caption": "🏚️ Beyoğlu Çukur Mahallesi'nde 3 katlı metruk bina kısmen çöktü\n15 Aralık'ta ihbar üzerine bölgeye itfaiye, sağlık ve polis ekipleri sevk edildi. Enkaz altında kalan 1 kişi kurtarılarak sağlık ekiplerine teslim edildi; arama köpekleriyle yapılan taramada enkazda başka kimse olmadığı belirlendi.\n\nMahallenizde tehlike oluşturan metruk bina var mı? Alo 153 Beyaz Masa'ya bildirebilirsiniz.\nBu mahallede yaşayan birine gönder.\nKonum yaklaşıktır.\nKaynak: AA, Hürriyet · 15 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #sondakika",
+          "voice": "aylin",
+          "sim": false,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-16T08:11:31+03:00",
+          "story_media_id": "18135034150871428",
+          "reel_media_id": "18090095153328797"
+        },
+        {
+          "file": "beyoglu/v/2026-12-16-firtina-bitti-isiniyor.mp4",
+          "title": "İstanbul'da fırtına geride kalıyor, hafta sonu 16 derece",
+          "caption": "🌬️ İstanbul'da fırtına geride kalıyor, hafta sonu 16 derece\nValilik, 15 Aralık akşamı başlayan kuzeyli fırtınanın 16 Aralık sabahı etkisini kaybetmesini bekliyor. AKOM'a göre 16 Aralık Çarşamba yağış yok, sıcaklık 2-7 derece. Perşembe 9, cuma 12 dereceye çıkacak sıcaklık pazar ve pazartesi 16 dereceyi bulacak.\n\nVapur kullananlar olası sefer değişiklikleri için ulaşım kuruluşlarının duyurularını takip etmeli.\nHafta sonu Beyoğlu'na gelecek birine gönder.\nKaynak: İstanbul Valiliği, AKOM tahmini (NTV) · 15 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #havadurumu #karaköy",
+          "voice": "emre",
+          "sim": false,
+          "story_done": null,
+          "reel_done": true,
+          "posted_at": "2026-12-16T10:50:00+03:00",
+          "reel_media_id": "18647748259065141",
+          "note": "create_story 60 sn zaman aşımı; doğrulama yapılamadı (Windsor okumaları durdurulmuş), tekrar gönderilmedi"
+        },
+        {
+          "file": "beyoglu/v/2026-12-16-karakoy-korsan-otopark.mp4",
+          "title": "Karaköy'de korsan otoparkçılık: 5 şüpheli yakalandı",
+          "caption": "🚗 Karaköy'de korsan otoparkçılık: 5 şüpheli yakalandı\nBeyoğlu'nda Maliye ve Kemeraltı caddelerinde kamuya ait yol ve park alanlarını işgal ederek sürücülerden otopark ücreti isteyen 5 şüpheli, güvenlik kamerası görüntüleriyle belirlenip 14 Aralık'ta yakalandı. Ödeme yapmak istemeyenleri araçlarına zarar vermekle tehdit ettikleri belirtildi; haklarında \"korsan otoparkçılık\" suçundan adli işlem başlatıldı.\n\nKaraköy'de park ederken siz de bu sorunu yaşadınız mı?\nBu caddeleri kullanan birine gönder.\nKonum yaklaşıktır.\nKaynak: İHA (Sondakika.com), Sabah · 15 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #karaköy #tophane",
+          "voice": "aylin",
+          "sim": false,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-16T12:48:38+03:00",
+          "story_media_id": "17947901913393052",
+          "reel_media_id": "18005268969045851"
+        }
+      ],
+      "carousel": null,
+      "weekend_carousel": null,
+      "concert_carousel": null
+    },
     {
-     "file": "beyoglu/v/2026-12-17-istiklal-yarin-elektrik.mp4",
-     "title": "İstiklal çevresinde yarın 8 saat elektrik kesintisi",
-     "caption": "⚡ İstiklal çevresinde yarın 8 saat elektrik kesintisi\nBEDAŞ'ın planlı kesinti listesine göre 18 Aralık Cuma 09.00-17.00 arasında Kuloğlu ve Katip Mustafa Çelebi mahallelerinde elektrik verilmeyecek.\nListede Sadri Alışık, Ayhan Işık, Büyükparmakkapı, Hasnun Galip ve Anadolu sokakları da var.\n\nBu sokaklarda oturan ya da çalışan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir, konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Türkiye Gazetesi, kesintiler.com) · 16-17 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #taksim",
-     "voice": "emre",
-     "sim": true,
-     "story_done": true,
-     "reel_done": true,
-     "posted_at": "2026-12-17T07:47:35+03:00",
-     "story_media_id": "18102869198390754",
-     "reel_media_id": "17972291205199851"
+      "date": "2026-12-17",
+      "created_at": "2026-12-17T08:05:00+03:00",
+      "status": "scheduled",
+      "videos": [
+        {
+          "file": "beyoglu/v/2026-12-17-istiklal-yarin-elektrik.mp4",
+          "title": "İstiklal çevresinde yarın 8 saat elektrik kesintisi",
+          "caption": "⚡ İstiklal çevresinde yarın 8 saat elektrik kesintisi\nBEDAŞ'ın planlı kesinti listesine göre 18 Aralık Cuma 09.00-17.00 arasında Kuloğlu ve Katip Mustafa Çelebi mahallelerinde elektrik verilmeyecek.\nListede Sadri Alışık, Ayhan Işık, Büyükparmakkapı, Hasnun Galip ve Anadolu sokakları da var.\n\nBu sokaklarda oturan ya da çalışan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nGörseller temsilidir, konum yaklaşıktır.\nKaynak: BEDAŞ planlı kesinti listesi (Türkiye Gazetesi, kesintiler.com) · 16-17 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #taksim",
+          "voice": "emre",
+          "sim": true,
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2026-12-17T07:47:35+03:00",
+          "story_media_id": "18102869198390754",
+          "reel_media_id": "17972291205199851"
+        }
+      ],
+      "carousel": null,
+      "concert_carousel": {
+        "dir": "beyoglu/c/2026-12-17-konser",
+        "slides": [
+          "01.jpg",
+          "02.jpg",
+          "03.jpg"
+        ],
+        "caption": "🎶 Bu akşam Beyoğlu'nda 3 konser: Ağaçkakan, Ayşe Tütüncü Quartet, Musicandle\nBlind İstanbul: Ağaçkakan, 21.00\nSent Antuan Kilisesi: Musicandle Concerts, 20.30\nNardis Jazz Club: Ayşe Tütüncü Quartet\n\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynak: Nardis Jazz Club, konserbilet.com, Haber Gazetesi · 17 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #konser #galata",
+        "alt_texts": [
+          "Bu akşam Beyoğlu'nda 3 konser, 17 Aralık 2026: Ağaçkakan Blind İstanbul 21.00, Musicandle Sent Antuan Kilisesi 20.30, Ayşe Tütüncü Quartet Nardis Jazz Club",
+          "Konser listesi: Blind İstanbul Ağaçkakan 21.00; Sent Antuan Kilisesi Musicandle Concerts 20.30; Nardis Jazz Club Ayşe Tütüncü Quartet",
+          "Gönder, kaydet, takip et; saat ve bilet bilgisini mekanın duyurusundan teyit edin"
+        ],
+        "post_after": "16:00",
+        "story_done": true,
+        "post_done": true,
+        "posted_at": "2026-12-17T16:49:00+03:00",
+        "media_id": "18508970470099010",
+        "story_media_id": "18102074756689275"
+      },
+      "weekend_carousel": {
+        "dir": "beyoglu/c/2026-12-17-haftasonu",
+        "slides": [
+          "01.jpg",
+          "02.jpg",
+          "03.jpg",
+          "04.jpg"
+        ],
+        "caption": "🎭 Beyoğlu'nda bu hafta sonu: Polonya'nın Mazowsze topluluğu ve Dede Efendi'nin Hüzzam Ayini @akmistanbul'da\nCuma AKM'de İsmet İnönü'yü Anma Konseri, Nardis'te İpek Dinç Band; cumartesi AKM'de Mazowsze (20.00); pazar SALT Galata'da ücretsiz Rezonans koro konseri (16.00).\nKasımpaşa Mevlevihanesi'nde cuma 17.00'de semazen töreni var.\n\nHafta sonu planı yapan birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynak: İndigo Dergisi (AKM programı), Nardis Jazz Club, Cumhuriyet (SALT), konserbilet.com · 17 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #galata",
+        "alt_texts": [
+          "Beyoğlu'nda bu hafta sonu, 18-20 Aralık 2026: cumartesi Mazowsze AKM'de",
+          "Cuma 18 Aralık: İsmet İnönü'yü Anma Konseri AKM 20.00, İpek Dinç Band Nardis, semazen töreni Kasımpaşa Mevlevihanesi 17.00. Cumartesi 19 Aralık: Mazowsze AKM 20.00, Üç Çalgı İki Dünya kahve konseri AKM 11.00, mimari modeller söyleşisi SALT Galata 15.00",
+          "Cumartesi: Meltem Ege Band Nardis. Pazar 20 Aralık: Hüzzam Ayini AKM 11.30, Fındıkkıran Müzikali AKM 15.00, Rezonans koro konseri (ücretsiz) SALT Galata 16.00, Candela Concert Beyoğlu Sahne 19.30",
+          "Gönder, kaydet, takip et; saat ve bilet bilgisini mekanın duyurusundan teyit edin"
+        ],
+        "user_tags": [
+          {
+            "username": "akmistanbul",
+            "x": 0.5,
+            "y": 0.5
+          }
+        ],
+        "post_after": "19:00",
+        "story_done": false,
+        "post_done": false,
+        "posted_at": null,
+        "media_id": null
+      }
     }
-   ],
-   "carousel": null,
-   "concert_carousel": {
-    "dir": "beyoglu/c/2026-12-17-konser",
-    "slides": [
-     "01.jpg",
-     "02.jpg",
-     "03.jpg"
-    ],
-    "caption": "🎶 Bu akşam Beyoğlu'nda 3 konser: Ağaçkakan, Ayşe Tütüncü Quartet, Musicandle\nBlind İstanbul: Ağaçkakan, 21.00\nSent Antuan Kilisesi: Musicandle Concerts, 20.30\nNardis Jazz Club: Ayşe Tütüncü Quartet\n\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynak: Nardis Jazz Club, konserbilet.com, Haber Gazetesi · 17 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #konser #galata",
-    "alt_texts": [
-     "Bu akşam Beyoğlu'nda 3 konser, 17 Aralık 2026: Ağaçkakan Blind İstanbul 21.00, Musicandle Sent Antuan Kilisesi 20.30, Ayşe Tütüncü Quartet Nardis Jazz Club",
-     "Konser listesi: Blind İstanbul Ağaçkakan 21.00; Sent Antuan Kilisesi Musicandle Concerts 20.30; Nardis Jazz Club Ayşe Tütüncü Quartet",
-     "Gönder, kaydet, takip et; saat ve bilet bilgisini mekanın duyurusundan teyit edin"
-    ],
-    "post_after": "16:00",
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
-   },
-   "weekend_carousel": {
-    "dir": "beyoglu/c/2026-12-17-haftasonu",
-    "slides": [
-     "01.jpg",
-     "02.jpg",
-     "03.jpg",
-     "04.jpg"
-    ],
-    "caption": "🎭 Beyoğlu'nda bu hafta sonu: Polonya'nın Mazowsze topluluğu ve Dede Efendi'nin Hüzzam Ayini @akmistanbul'da\nCuma AKM'de İsmet İnönü'yü Anma Konseri, Nardis'te İpek Dinç Band; cumartesi AKM'de Mazowsze (20.00); pazar SALT Galata'da ücretsiz Rezonans koro konseri (16.00).\nKasımpaşa Mevlevihanesi'nde cuma 17.00'de semazen töreni var.\n\nHafta sonu planı yapan birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynak: İndigo Dergisi (AKM programı), Nardis Jazz Club, Cumhuriyet (SALT), konserbilet.com · 17 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #istanbuletkinlik #galata",
-    "alt_texts": [
-     "Beyoğlu'nda bu hafta sonu, 18-20 Aralık 2026: cumartesi Mazowsze AKM'de",
-     "Cuma 18 Aralık: İsmet İnönü'yü Anma Konseri AKM 20.00, İpek Dinç Band Nardis, semazen töreni Kasımpaşa Mevlevihanesi 17.00. Cumartesi 19 Aralık: Mazowsze AKM 20.00, Üç Çalgı İki Dünya kahve konseri AKM 11.00, mimari modeller söyleşisi SALT Galata 15.00",
-     "Cumartesi: Meltem Ege Band Nardis. Pazar 20 Aralık: Hüzzam Ayini AKM 11.30, Fındıkkıran Müzikali AKM 15.00, Rezonans koro konseri (ücretsiz) SALT Galata 16.00, Candela Concert Beyoğlu Sahne 19.30",
-     "Gönder, kaydet, takip et; saat ve bilet bilgisini mekanın duyurusundan teyit edin"
-    ],
-    "user_tags": [
-     {
-      "username": "akmistanbul",
-      "x": 0.5,
-      "y": 0.5
-     }
-    ],
-    "post_after": "19:00",
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
-   }
-  }
- ]
+  ]
 }
