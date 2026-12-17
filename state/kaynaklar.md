@@ -47,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 17.12 18:35: okunabildi → kocaelimeydan.com/sondakika-haberleri (07:53 kopyası, bayat), bugunkocaeli.com.tr haber sayfası (24.11 eski). Okunamadı (client_error) → enkocaeli.com; izin hatası → sondakika.com, ozgunkocaeli.com.tr.
 - 17.12 19:35: okunabildi → sondakika.com/kocaeli (19:29 altbilgi, son haber 18:21). Okunamadı (client_error) → istekocaeli.com (2 haber sayfası).
 - 17.12 20:35: okunabildi → sondakika.com/kocaeli (altbilgi 20:30), haberler.com/kocaeli (20:30, metin kısmen kesik).
+- 17.12 21:35: okunabildi → sondakika.com/kocaeli (21:32 altbilgi, son haber 19:50). Okunamadı (client_error) → istekocaeli.com.
