@@ -2012,13 +2012,15 @@
     },
     {
       "date": "2026-12-17",
-      "time": "10:50",
+      "time": "10:40",
       "topic": "maç programı 2026-12-17: Kızılyıldız-Trabzonspor 23.00 TRT 1 (Konferans Ligi 6. ve son hafta, Rajko Mitić Stadı, Belgrad; TS 12 puan 3. sıra) (Fotomaç, Hürriyet, Ajansspor, Habertürk). Tarama: yeni A/B olayı yok (Grup 1-7 + genel/deprem/kaza/yangın/uyarı/resmi aramaları; bugunkocaeli akışında 08:05-09:59 Kocaeli'de büyük olay yok, Büyükşehir yılbaşı 03:30 kapanış kararı dar kapsamlı)",
       "level": "C",
       "voice": "aylin",
       "sim": false,
       "file": "v/2026-12-17-spor-program.mp4",
-      "reel_posted_at": null
+      "reel_posted_at": "2026-12-17T10:42:29+03:00",
+      "story_media_id": "18130941292922089",
+      "reel_media_id": "18125660953984038"
     }
   ]
 }
