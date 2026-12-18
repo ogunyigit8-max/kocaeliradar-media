@@ -323,7 +323,17 @@
    "reel_media_id": "18036452276683828"
   },
   "2026-12-18 BEDAŞ planlı kesinti Kuloğlu, Katip Mustafa Çelebi 09.00-17.00 — sabah karuseli (Reels 17.12'de 'yarın' olarak verildi)",
-  "2026-12-18 Bu akşam Beyoğlu konserleri karuseli (AKM İDSO İnönü Anma, Blind Jakuzi + Anatolian Sessions, Nardis İpek Dinç Band)"
+  "2026-12-18 Bu akşam Beyoğlu konserleri karuseli (AKM İDSO İnönü Anma, Blind Jakuzi + Anatolian Sessions, Nardis İpek Dinç Band)",
+  {
+   "date": "2026-12-18",
+   "time": "11:05",
+   "topic": "maç programı 2026-12-18: Kasımpaşa-Fenerbahçe 20.00 beIN Sports 1 (Süper Lig 16. hafta, Recep Tayyip Erdoğan Stadı; ikisi de 27 puan, FB 5. KSP 6.) (Fotomaç, Hürriyet, Habertürk). GS/BJK/TS bugün futbol maçı yok",
+   "level": "C",
+   "voice": "aylin",
+   "sim": false,
+   "file": "beyoglu/v/2026-12-18-spor-program.mp4",
+   "reel_posted_at": null
+  }
  ],
  "reel_posted_at": [
   "2026-11-25T10:38:00+03:00",
