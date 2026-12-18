@@ -378,6 +378,60 @@
     "media_id": "18659452234061812",
     "story_media_id": "17917592373667440"
    }
+  },
+  {
+   "date": "2026-12-18",
+   "created_at": "2026-12-18T08:05:00+03:00",
+   "status": "scheduled",
+   "videos": [],
+   "note": "Doğrulanmış ve kayda değer yeni Beyoğlu haberi bulunamadı; sabah videosu üretilmedi. 18.12 kesintisinin 'yarın' Reels'i 17.12'de paylaşıldı (2. gün Reels yok).",
+   "carousel": {
+    "dir": "beyoglu/c/2026-12-18-elektrik",
+    "slides": [
+     "01.jpg",
+     "02.jpg",
+     "03.jpg",
+     "04.jpg"
+    ],
+    "caption": "⚡ Beyoğlu elektrik kesintisi 18 Aralık: İstiklal çevresinde 2 mahallede 8 saat\nBEDAŞ'ın planlı kesinti listesine göre bugün 09.00-17.00 arasında Kuloğlu ve Katip Mustafa Çelebi mahallelerinde elektrik verilmeyecek.\nSadri Alışık, Ayhan Işık, Büyükparmakkapı, Hasnun Galip, Turnacı Başı ve İstiklal sokakları listede; tüm sokaklar kaydırmalı listede.\n\nBu sokaklarda oturan ya da çalışan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi BEDAŞ 186.\nKaynak: BEDAŞ planlı kesinti listesi (Türkiye Gazetesi, kesintiler.com) · 18 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #elektrikkesintisi #taksim",
+    "alt_texts": [
+     "Beyoğlu 18 Aralık 2026 elektrik kesintisi: Kuloğlu ve Katip Mustafa Çelebi mahalleleri, 09.00-17.00",
+     "Beyoğlu 18 Aralık elektrik kesintisi, Katip Mustafa Çelebi Mahallesi 09.00-17.00: Anadolu, Bahçeli Hamam, Büyük Parmakkapı, Hasnun Galip, Küçük Parmak Kapı sokakları, Mücadele Çıkmazı, Pembe Çıkmazı, Sadri Alışık, Tel ve İstiklal sokakları",
+     "Beyoğlu 18 Aralık elektrik kesintisi, Kuloğlu Mahallesi 09.00-17.00: Alyon Geçidi, Ayhan Işık, Gazeteci Erol Dernek, Gülümseyen Çıkmazı, Kocaağa, Sadri Alışık ve Turnacı Başı sokakları",
+     "Gönder, kaydet, takip et; arıza bildirimi BEDAŞ 186"
+    ],
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   },
+   "concert_carousel": {
+    "dir": "beyoglu/c/2026-12-18-konser",
+    "slides": [
+     "01.jpg",
+     "02.jpg",
+     "03.jpg"
+    ],
+    "caption": "🎶 Bu akşam Beyoğlu'nda 4 konser: İDSO'dan İnönü'yü Anma Konseri, Jakuzi, İpek Dinç Band\nAKM Türk Telekom Opera Salonu: İDSO, İsmet İnönü'yü Anma Konseri, 20.00\nBlind İstanbul: Jakuzi, Anatolian Sessions\nNardis Jazz Club: İpek Dinç Band\n\nBu akşam çıkacak birine gönder.\nSaat ve bilet bilgisini mekanın duyurusundan teyit edin. Reklam değildir.\nKaynak: İndigo Dergisi (AKM programı), Songkick (Blind), Nardis Jazz Club · 18 Aralık 2026\n\n#beyoğlu #beyogluradar #istanbul #konser #taksim",
+    "alt_texts": [
+     "Bu akşam Beyoğlu'nda 4 konser, 18 Aralık 2026: İDSO İsmet İnönü'yü Anma Konseri AKM 20.00, Jakuzi ve Anatolian Sessions Blind İstanbul, İpek Dinç Band Nardis Jazz Club",
+     "Konser listesi: AKM Türk Telekom Opera Salonu İDSO İsmet İnönü'yü Anma Konseri 20.00; Blind İstanbul Jakuzi, Anatolian Sessions; Nardis Jazz Club İpek Dinç Band",
+     "Gönder, kaydet, takip et; saat ve bilet bilgisini mekanın duyurusundan teyit edin"
+    ],
+    "user_tags": [
+     {
+      "username": "akmistanbul",
+      "x": 0.5,
+      "y": 0.5
+     }
+    ],
+    "post_after": "16:00",
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   },
+   "weekend_carousel": null
   }
  ]
 }
