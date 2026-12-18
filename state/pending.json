@@ -422,10 +422,11 @@
      "Kocaeli 18 Aralık 2026 elektrik kesintisi: Darıca Kazımkarabekir 12.00-14.30; Karamürsel Akpınar, Safiye, Suludere 09.00-17.00; Gebze Tatlıkuyu 09.30-17.30.",
      "Kocaeli 18 Aralık 2026 elektrik kesintisi: listeyi kaydet, mahallesi olan birine gönder, Kocaeli Radar'ı takip et. Arıza bildirimi SEDAŞ 186."
     ],
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
+    "story_done": true,
+    "post_done": true,
+    "posted_at": "2026-12-18T08:39:34+03:00",
+    "media_id": "18104848331398153",
+    "story_media_id": "18183482218388964"
    }
   }
  ]
