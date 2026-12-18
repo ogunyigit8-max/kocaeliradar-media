@@ -2188,6 +2188,36 @@
    "sim": true,
    "file": "v/2026-12-18-kesinti.mp4",
    "reel_posted_at": "2026-12-18T08:08:09+03:00"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "08:15",
+   "topic": "Ulaşım zammı meclisten geçti (17.12 Büyükşehir Meclisi): Gebze/Darıca/Çayırova-İzmit 118,50→141 TL, şehir içi otobüs 42→50, tramvay 36→43, %19 — sabah videosu 12:31 slotu",
+   "level": null,
+   "voice": "emre",
+   "sim": true,
+   "file": "v/2026-12-18-ulasim-zammi-kabul.mp4",
+   "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-18",
+   "time": "08:15",
+   "topic": "Gebze imar: 241 hektar, 2.280 tapu; rezerv alanlarda 3.517 hak sahibinden 3.023 başvuru, 494 başvurmadı (Darıca Gazetesi 17.12) — sabah videosu 15:31 slotu",
+   "level": null,
+   "voice": "aylin",
+   "sim": false,
+   "file": "v/2026-12-18-gebze-tapu.mp4",
+   "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-18",
+   "time": "08:15",
+   "topic": "Kandıra Kerpe Sualtı Arkeoparkı raporu Büyükşehir Meclisi'nde kabul (Kandıra'nın Sesi 17.12; ~150 eser, Karadeniz'de ilk bilimsel sualtı kazısı) — sabah videosu 18:31 slotu",
+   "level": null,
+   "voice": "emre",
+   "sim": false,
+   "file": "v/2026-12-18-kerpe-sualti-arkeopark.mp4",
+   "reel_posted_at": null
   }
  ]
 }
