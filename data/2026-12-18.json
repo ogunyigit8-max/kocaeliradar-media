@@ -1,0 +1,7 @@
+{"date":"2026-12-18",
+ "weather":{"location":"Kocaeli · İzmit","high":10.0,"low":0.0,"condition":"Güneşli","icon":"sun","rain":10,
+  "next":[{"day":"Cumartesi","high":11.0,"low":2.0,"icon":"cloud"},{"day":"Pazar","high":15.0,"low":5.0,"icon":"sun"},{"day":"Pazartesi","high":15.0,"low":5.0,"icon":"sun"}],
+  "source":"Hava tahmin servisi"},
+ "gold":{"gram_buy":6077.60,"gram_sell":6078.56,"quarter_buy":9912.0,"quarter_sell":10039.0,"prev_gram_sell":null,"time":"15:30","source":"Truncgil Finans"},
+ "usd":{"buy":51.3021,"sell":51.3125,"prev_sell":null,"time":"15:30","source":"Truncgil Finans"},
+ "eur":{"buy":55.0334,"sell":55.0425,"prev_sell":null,"time":"15:30","source":"Truncgil Finans"}}
