@@ -48,3 +48,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 18.12 08:35: okunabildi → haberler.com/kocaeli (08:33 altbilgi, son haber 17.12 22:17). Bayat kopya → sondakika.com/kocaeli (27.10). Okunamadı (client_error) → istekocaeli.com (3 haber).
 - 18.12 09:35: okunabildi → sondakika.com/kocaeli (09:30 altbilgi, son haber 17.12 19:50), haberler.com/kocaeli (son tarihli haber 16.12).
 - 18.12 10:35: okunabildi → haberler.com/kocaeli (son haber 17.12 22:17), fotomac.com.tr, aspor.com.tr, hurriyet.com.tr, ajansspor.com, haberturk.com (maç programı). İzin hatası → sondakika.com, bugunkocaeli.com.tr, ozgunkocaeli.com.tr.
+- 18.12 11:35: okunabildi → sondakika.com/kocaeli (11:25 canlı), kocaelitv.com.tr (canlı). haberler.com/kocaeli yalnızca 27.10 eski kopya (güncel değil).
