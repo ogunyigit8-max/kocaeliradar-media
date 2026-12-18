@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 17.12 09:35: okunabildi → sondakika.com/kocaeli-izmit (09:22 sayfa, son haber 16.12 12:17), ozgunkocaeli.com.tr (Gebze Gaziler su arızası 16.12). Okunamadı (client_error) → kocaelidenge.com.
 - 17.12 10:35: okunabildi → bugunkocaeli.com.tr/sondakika-haberleri (09:59 güncel), fotomac/hurriyet/ajansspor/haberturk maç sayfaları. Okunamadı (client_error) → ozgurkocaeli.com.tr, bizimyaka.com, kocaelihalkgazetesi.com, yenibolgegazetesi.com; izin hatası → sondakika.com.
 - 17.12 11:35: okunabildi → bugunkocaeli.com.tr/sondakika-haberleri (07:32 UTC kopyası). Okunamadı (client_error) → seskocaeli.com, enkocaeli.com.
 - 17.12 13:35: okunabildi → kocaelitv.com.tr haber sayfası (güncel, 10:08), bugunkocaeli.com.tr/sondakika-haberleri (07:32 UTC kopyası). Bayat kopya → sondakika.com/kocaeli-izmit (27.10).
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 17.12 22:35: okunabildi → sondakika.com/kocaeli-izmit (22:32 altbilgi, son haber 19:50). Okunamadı (client_error) → enkocaeli.com.
 - 18.12 01:35: okunabildi → sondakika.com/kocaeli (01:28 altbilgi, son haber 17.12 19:50).
 - 18.12 02:35: okunabildi → sondakika.com/kocaeli (02:30 altbilgi, son haber 17.12 19:50), sabah.com.tr/son-depremler/kocaeli (tablo boş, JS olabilir).
+- 18.12 07:35: okunabildi → aa.com.tr (Süper Lig 16. hafta programı, 17.12). Okunamadı (client_error) → trtspor.com.tr haber sayfaları.
