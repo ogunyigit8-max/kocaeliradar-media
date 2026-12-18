@@ -1,0 +1,51 @@
+name: Haber videosu üret
+
+# Claude haber metnini queue/<şehir>/<ad>.json olarak push eder; bu akış videoyu üretir.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "queue/kocaeli/*.json"
+      - "queue/beyoglu/*.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          lfs: false
+
+      - name: Araçları kur
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q numpy pillow scipy
+
+      - name: Kuyruktaki videoları üret
+        env:
+          SPEKO_API_KEY: ${{ secrets.SPEKO_API_KEY }}
+        run: python3 tools/render_queue.py
+
+      - name: Sonuçları depoya yaz
+        run: |
+          git config user.name "Radar Video"
+          git config user.email "noreply@github.com"
+          git add -A v beyoglu/v queue state/voice.json beyoglu/state/voice.json
+          if git diff --cached --quiet; then echo "Değişiklik yok"; exit 0; fi
+          git commit -q -m "video: kuyruktaki haberler üretildi"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i*10))
+          done
+          exit 1
