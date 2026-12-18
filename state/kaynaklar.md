@@ -33,8 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 17.12 15:35: okunabildi → sondakika.com/kocaeli (15:16 canlı, son haber 13:21), bugunkocaeli.com.tr/sondakika-haberleri (07:32 UTC kopyası). Okunamadı (client_error) → istekocaeli.com, seskocaeli.com.
-- 17.12 16:35: okunabildi → sondakika.com/kocaeli (16:33 canlı), bugunkocaeli.com.tr/sondakika-haberleri (07:32 UTC kopyası). Okunamadı (client_error) → collector.com.tr.
 - 17.12 17:35: okunabildi → sondakika.com/kocaeli (17:32 altbilgi), ozgunkocaeli.com.tr (17:06 kaza haberi), mavikocaeli.com.tr. Bayat kopya → bugunkocaeli.com.tr/sondakika-haberleri (07:32 UTC).
 - 17.12 18:35: okunabildi → kocaelimeydan.com/sondakika-haberleri (07:53 kopyası, bayat), bugunkocaeli.com.tr haber sayfası (24.11 eski). Okunamadı (client_error) → enkocaeli.com; izin hatası → sondakika.com, ozgunkocaeli.com.tr.
 - 17.12 19:35: okunabildi → sondakika.com/kocaeli (19:29 altbilgi, son haber 18:21). Okunamadı (client_error) → istekocaeli.com (2 haber sayfası).
@@ -49,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 18.12 09:35: okunabildi → sondakika.com/kocaeli (09:30 altbilgi, son haber 17.12 19:50), haberler.com/kocaeli (son tarihli haber 16.12).
 - 18.12 10:35: okunabildi → haberler.com/kocaeli (son haber 17.12 22:17), fotomac.com.tr, aspor.com.tr, hurriyet.com.tr, ajansspor.com, haberturk.com (maç programı). İzin hatası → sondakika.com, bugunkocaeli.com.tr, ozgunkocaeli.com.tr.
 - 18.12 11:35: okunabildi → sondakika.com/kocaeli (11:25 canlı), kocaelitv.com.tr (canlı). haberler.com/kocaeli yalnızca 27.10 eski kopya (güncel değil).
+- 18.12 12:35: okunabildi → sondakika.com/kocaeli-izmit (12:21 altbilgi, son haber 10:16). Okunamadı (client_error) → kocaeligundem.com.
