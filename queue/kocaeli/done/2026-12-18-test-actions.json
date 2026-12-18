@@ -83,5 +83,17 @@
     "type": "cones"
    }
   }
- ]
+ ],
+ "result": {
+  "file": "v/2026-12-18-test-actions.mp4",
+  "voice": "aylin",
+  "duration_s": 19.6,
+  "lufs": -14.3,
+  "peak_dbfs": -1.7,
+  "rendered_at": "2026-12-18T06:16:29+0000",
+  "words_synced": false,
+  "url": "https://raw.githubusercontent.com/ogunyigit8-max/kocaeliradar-media/main/v/2026-12-18-test-actions.mp4",
+  "qc_frames": "queue/kocaeli/qc/2026-12-18-test-actions/"
+ },
+ "status": "ready"
 }
