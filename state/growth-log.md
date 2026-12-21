@@ -337,3 +337,11 @@
 - Kod değişikliği yok (veri yok → destekleyen sinyal yok). growth.md'de yalnız tarih/durum satırı güncellendi.
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://meetedgar.com/blog/instagram-algorithm-updates
 **Bildirilen:** Windsor duraklaması sürüyor (2. gün) — kısa hatırlatma.
+
+## 2026-12-21 (Pzt, ~23:30 TSİ) — günlük analiz (18–20.12 analizleri çalışmadı)
+**Hesap:** VERİ ÇEKİLEMEDİ (16.12'den beri). Windsor.ai get_data yine "reads are paused … 3 accounts connected (instagram: 3), Free plan includes 1 account". Medya/hikâye/yorum verisi yok; son metrik 10.12.
+- 4. ÜRETİM KESİNTİSİ: 18.12 ~20:35 TSİ (son dakika taraması) → 21.12 ~20:42 (geç sabah görevi: yarın sağanak) arası git'te Kocaeli/Beyoğlu commit'i yok (~3 gün). 18.12'de video üretimi GitHub Actions'a taşınmış (queue/ → render_queue.py → v/). 21.12 akşam: sağanak uyarısı + Trabzonspor 0-1 Kocaelispor Reels'i paylaşıldı.
+- Algoritma: keywordseverywhere (güncelleme 19.12): 18.12 Mosseri — gizli yasaklı kelime listesi yok, "link in bio" erişimi düşürmüyor (growth.md Keşfet'e eklendi); 16.12 Teen hesaplarında kronolojik akış (bizi etkilemez). @kocaeligundem için herkese açık rakam yine yok.
+- Kod değişikliği yok (veri yok → destekleyen sinyal yok).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://onlinemarketing.de/social-media-marketing/instagrams-your-algo-weltweit-reels-2026
+**Bildirilen:** 4. üretim kesintisi (18.12 akşam → 21.12 akşam) + Windsor duraklamasının sürdüğü (6. gün).
