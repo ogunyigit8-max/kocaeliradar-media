@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 18.12 07:35: okunabildi → aa.com.tr (Süper Lig 16. hafta programı, 17.12). Okunamadı (client_error) → trtspor.com.tr haber sayfaları.
 - 18.12 08:15 (sabah): okunabildi → ozgunkocaeli.com.tr (kesinti), kocaelikentgazetesi.com (kesinti), noktagazetesi.com.tr, kocaelitv.com.tr, bugunkocaeli.com.tr, gebzehaber.net, kandiraninsesi.com, golcukpostasi.com, daricagazetesi.com.tr, haberler.com/kocaeli. Okunamadı (client_error) → kocaeligazetesi.com.tr, mavimarmaragazetesi.com, kocaeligundem.com, gundemkocaeli.com.tr, cagdaskocaeli.com.tr, kocaelikoz.com, ozgurkocaeli.com.tr, demokratkocaeli.com, yenigolcuk.com; robots → kocaeli.bel.tr, kocaeli.gov.tr; izin → sondakika.com.
 - 18.12 08:35: okunabildi → haberler.com/kocaeli (08:33 altbilgi, son haber 17.12 22:17). Bayat kopya → sondakika.com/kocaeli (27.10). Okunamadı (client_error) → istekocaeli.com (3 haber).
 - 18.12 09:35: okunabildi → sondakika.com/kocaeli (09:30 altbilgi, son haber 17.12 19:50), haberler.com/kocaeli (son tarihli haber 16.12).
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 18.12 19:35: okunabildi → mavikocaeli.com.tr (AA kaynaklı). Bayat kopya → haberler.com/kocaeli (27.10). Okunamadı (client_error) → kocaelihalkgazetesi.com.
 - 18.12 20:35: okunabildi → sondakika.com/kocaeli (20:23 altbilgi), haberler.com/kocaeli (kısmen, ilk ~40 bin karakter).
 - 21.12 20:45 (sabah, geç): okunabildi → gebzehaber.net, ntv.com.tr/hava-durumu/kocaeli. Okunamadı (client_error) → kocaeligazetesi.com.tr, gundemkocaeli.com.tr, cagdaskocaeli.com.tr; mgm.gov.tr tablolar boş (JS).
+- 21.12 21:35: okunabildi → hurriyet.com.tr (canlı anlatım), fanatik.com.tr, aspor.com.tr. Okunamadı (client_error) → enkocaeli.com.
