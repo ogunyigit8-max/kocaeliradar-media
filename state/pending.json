@@ -434,6 +434,25 @@
     "media_id": "18104848331398153",
     "story_media_id": "18183482218388964"
    }
+  },
+  {
+   "date": "2026-12-21",
+   "created_at": "2026-12-21T20:50:00+03:00",
+   "status": "scheduled",
+   "note": "Sabah görevi 20:42'de (geç) çalıştı; 18.12 20:47'den beri hiç görev çalışmamıştı. Günün kesintileri bitmiş olduğu için kesinti Reels'i/karusel yapılmadı; geç saat nedeniyle tek video.",
+   "videos": [
+    {
+     "file": "v/2026-12-21-yarin-saganak.mp4",
+     "title": "Kocaeli'de yarın sağanak yağmur: 22 Aralık Salı 18° / 9°",
+     "caption": "🌧️ Kocaeli'de yarın sağanak yağmur: 22 Aralık Salı 18° / 9°\nMeteoroloji verilerine göre Kocaeli'de salı günü sağanak yağmur bekleniyor; sıcaklık en yüksek 18, en düşük 9 derece. Tahminde kar yok.\nÇarşamba hava parçalı bulutlu, sıcaklık yine 18 derece civarında.\nYarın işe ve okula giderken ıslak yollarda dikkatli olun.\nSabah yola çıkacak birine gönder.\nGörseller temsilidir.\nKaynak: MGM verisi (NTV Hava) · 21 Aralık 2026\n#kocaeli #kocaeliradar #izmit #havadurumu #kocaelihavadurumu",
+     "voice": "emre",
+     "sim": true,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
+    }
+   ],
+   "carousel": null
   }
  ]
 }
