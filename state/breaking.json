@@ -2492,6 +2492,13 @@
    "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/deprem/kaza/yangın/uyarı/valilik/spor aramaları; sondakika.com/kocaeli (18:24 damga, son haber 15:23): adliye lojmanı, Başiskele buzlanma kazası (yaralı yok), Başiskele TIR-otomobil 1 yaralı — seviye dışı; istekocaeli 'dev yangın' başlığı okunamadı, güncel olduğuna dair başka kaynak yok; M4+ deprem, okul tatili, turuncu/kırmızı uyarı, yol kapanması yok). Spor: Süper Lig devre arası; bugün Fenerbahçe-Erzincanspor Türkiye Kupası (kapsam dışı). 0b/0c (18:xx slot, bugün scheduled batch yok)/0d/0e yok. Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-22",
+   "time": "19:35",
+   "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/deprem/kaza/yangın/okul tatili/valilik/spor aramaları; haberler.com 16:25: 23.12 için okul tatili kararı yok (Valilik duyurusu yok); sondakika.com/kocaeli (19:30 damga, son haber 15:23) yalnızca önceden görülen/seviye dışı haberler; istekocaeli 'dev yangın' ve 'vatandaşlar sokağa döküldü' başlıkları okunamadı, başka kaynakta güncel karşılığı yok; 22.12 deprem listelerinde Kocaeli'de M4+ yok (Van depremleri Kocaeli dışı); turuncu/kırmızı uyarı, yol kapanması yok). Spor: Süper Lig devre arası; takip edilen Süper Lig/UEFA maçı yok. 0b/0c (19:xx slot yok)/0d/0e yok. Video yapılmadı",
+   "level": null,
+   "reel_posted_at": null
   }
  ]
 }
