@@ -459,7 +459,7 @@
   {
    "date": "2026-12-22",
    "created_at": "2026-12-22T08:30:00+03:00",
-   "status": "scheduled",
+   "status": "published",
    "videos": [
     {
      "file": "v/2026-12-22-kesinti.mp4",
@@ -493,11 +493,13 @@
      "Kocaeli 22 Aralık 2026 elektrik kesintisi: Gebze Tatlıkuyu 10.00-16.00; Körfez Mimar Sinan (bazı cadde ve sokaklar) 09.00-17.00; Kandıra Çalköy (Kantur Tatil Sitesi Yolu, Meşelik Sokak) 09.00-17.00.",
      "Kocaeli Radar: listede mahallesi olan birine gönder, kaydet, takip et. Arıza bildirimi SEDAŞ 186."
     ],
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
-   }
+    "story_done": true,
+    "post_done": true,
+    "posted_at": "2026-12-22T08:39:20+03:00",
+    "media_id": "18504085255106820",
+    "story_media_id": "18049369880832197"
+   },
+   "note": "Sabah görevi yalnızca kesinti Reels'i + karusel üretti: 22.12 için doğrulanabilen, kayda değer başka Kocaeli haberi bulunamadı (motorin zammı yalnızca beklenti, pompaya yansıdığı doğrulanamadı)."
   }
  ]
 }
