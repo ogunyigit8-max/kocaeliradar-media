@@ -2445,6 +2445,12 @@
    "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/deprem/kaza/yangın/valilik/spor aramaları; bugunkocaeli son dakika (11:19'a kadar): şantiye yangını okul tahliyesi (11:10, can kaybı/yaralı bilgisi yok), seyir halindeki otomobilden duman, tamirhane yangını 3 araç, Darıca fabrika dumanı — seviye dışı; sağanak beklentisi kod yok; Van depremi/Konya Kocaeli dışı; gebzehaber 'Gebze, Darıca ve Dilovası'na dikkat' 21.12 deprem uzmanı demeci; M4+ deprem, okul tatili, turuncu/kırmızı uyarı, yol kapanması yok). Spor: Süper Lig devre arası; bugün Fenerbahçe Türkiye Kupası (kapsam dışı). B adayı yok. 0b/0c (11:xx slot yok)/0d/0e yok. Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-22",
+   "time": "12:35",
+   "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/deprem/kaza/yangın/uyarı/valilik/spor aramaları; bugunkocaeli (11:32 kopya, son 11:19): şantiye yangını okul tahliyesi, tamirhane yangını, Darıca fabrika dumanı, Kartepe iki mahalle su kesintisi — seviye dışı; sondakika: Başiskele TIR-otomobil kazası 1 yaralı, Körfez ev yangını gözaltı — seviye dışı; M4+ deprem, okul tatili, turuncu/kırmızı uyarı, yol kapanması yok). Spor: Süper Lig devre arası; bugün Fenerbahçe Türkiye Kupası (kapsam dışı). 0b/0c (12:xx: bugünkü batch zaten published)/0d/0e yok. Video yapılmadı",
+   "level": null
   }
  ]
 }
