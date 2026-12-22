@@ -345,3 +345,11 @@
 - Kod değişikliği yok (veri yok → destekleyen sinyal yok).
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://onlinemarketing.de/social-media-marketing/instagrams-your-algo-weltweit-reels-2026
 **Bildirilen:** 4. üretim kesintisi (18.12 akşam → 21.12 akşam) + Windsor duraklamasının sürdüğü (6. gün).
+
+## 2026-12-22 (Sal, ~23:25 TSİ) — günlük analiz
+**Hesap:** VERİ ÇEKİLEMEDİ (16.12'den beri, 7. gün). Windsor.ai get_data yine "reads are paused … 3 accounts connected (instagram: 3), Free plan includes 1 account". Medya/hikâye/yorum verisi yok; son metrik 10.12.
+- Üretim: 22.12 tam gün çalıştı — 08:03–08:39 kesinti Reels'i + 5 ilçe karuseli (Reels'ten ~30 dk sonra ✓), grab_tts sıralama düzeltmesi, saatlik son dakika taramaları (yeni olay yok). Kesinti yok.
+- Algoritma: keywordseverywhere (güncelleme 19.12) 18.12 Mosseri girdisinden sonra yeni doğrulanmış değişiklik yok ("No confirmed ranking change rolling out"). @kocaeligundem için herkese açık rakam yine bulunamadı.
+- Kod değişikliği yok (veri yok → destekleyen sinyal yok).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/
+**Bildirilen:** Windsor duraklaması sürüyor (7. gün) — kısa hatırlatma.
