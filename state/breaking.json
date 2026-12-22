@@ -2513,6 +2513,13 @@
       "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/deprem/kaza/yangın/okul tatili/valilik/spor aramaları; sonuçlarda yalnızca önceden görülen/seviye dışı haberler: Körfez trafik/liman (16:35'te görüldü, A değil), D-100 Derince Tüneli kazası (yaralı/kapanma yok), Başiskele buzlanma ve TIR kazaları, uyuşturucu operasyonu, ağabeyini öldüren zanlı tutuklandı, Gebze il olma, Van depremi Kocaeli dışı; 23.12 okul tatili kararı yok; M4+ deprem, turuncu/kırmızı uyarı, yol kapanması yok). Spor: takip edilen Süper Lig/UEFA maçı yok (bugün Fenerbahçe-Erzincanspor Türkiye Kupası, kapsam dışı). 0b/0c (21:xx: bugün scheduled batch yok)/0d/0e yok. Video yapılmadı",
       "level": null,
       "reel_posted_at": null
+    },
+    {
+      "date": "2026-12-22",
+      "time": "22:35",
+      "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/kaza/yangın/deprem/okul tatili/valilik/spor aramaları; haberler.com 16:26: 23.12 için okul tatili kararı yok, sonrasında Valilik duyurusu bulunamadı; Sözcü/DHA 19:45 Kartepe'de kar 42 cm, ulaşımda aksama yok, uyarı yok (seviye dışı); sondakika.com/kocaeli 20:00 sonrası haber yok; diğerleri önceden görülen; M4+ deprem, turuncu/kırmızı uyarı, yol kapanması yok). Spor: takip edilen Süper Lig/UEFA maçı yok (Fenerbahçe-Erzincanspor Türkiye Kupası, kapsam dışı). 0b/0c (22:xx slot yok)/0d/0e yok. Video yapılmadı",
+      "level": null,
+      "reel_posted_at": null
     }
   ]
 }

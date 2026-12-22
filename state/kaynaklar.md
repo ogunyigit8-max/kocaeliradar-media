@@ -48,3 +48,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 22.12 18:35: okunabildi → sondakika.com/kocaeli (18:24 damga, son haber 15:23). Bayat → bugunkocaeli.com.tr/sondakika-haberleri (kopya 09:32), haberler.com/kocaeli (27.10). Okunamadı (client_error) → istekocaeli.com, ozgurkocaeli.com.tr.
 - 22.12 19:35: okunabildi → haberler.com (16:25 okul tatili haberi), sondakika.com/kocaeli (19:30 damga, son haber 15:23). Bayat → bugunkocaeli.com.tr/sondakika-haberleri (kopya 09:32). Okunamadı (client_error) → istekocaeli.com.
 - 22.12 20:35: okunabildi → sondakika.com haber sayfaları (İHA 14:08 gişe, AA 19:54).
+- 22.12 22:35: okunabildi → haberler.com, sondakika.com/kocaeli, sozcu.com.tr. bugunkocaeli.com.tr yalnızca eski önbellek kopyası (09:32).
