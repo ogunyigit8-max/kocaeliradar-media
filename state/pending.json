@@ -455,6 +455,47 @@
     }
    ],
    "carousel": null
+  },
+  {
+   "date": "2026-12-22",
+   "created_at": "2026-12-22T08:30:00+03:00",
+   "status": "scheduled",
+   "videos": [
+    {
+     "file": "v/2026-12-22-kesinti.mp4",
+     "title": "22 Aralık: İzmit'te 18 mahallede 8 saat elektrik kesintisi, 5 ilçe listede",
+     "caption": "⚡ Kocaeli elektrik kesintisi 22 Aralık: 5 ilçede, en uzun İzmit'te 18 mahallede 8 saat\nİzmit'te Böğürgen, Kaynarca, Kulfallı ve Süverler dahil 18 mahallede 09.00-17.00 arası planlı kesinti var.\nGebze'de Yenikent, Köşklü Çeşme ve Tatlıkuyu; Çayırova'da Emek, İnönü ve Özgürlük dahil birçok mahalle; Körfez Mimar Sinan ve Kandıra Çalköy de listede.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ planlı kesinti listesi (Bugün Kocaeli)\n\n#kocaeli #kocaeliradar #izmit #elektrikkesintisi #kocaelihaber",
+     "voice": "emre",
+     "sim": true,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
+    }
+   ],
+   "carousel": {
+    "dir": "c/2026-12-22-elektrik",
+    "slides": [
+     "c/2026-12-22-elektrik/01.jpg",
+     "c/2026-12-22-elektrik/02.jpg",
+     "c/2026-12-22-elektrik/03.jpg",
+     "c/2026-12-22-elektrik/04.jpg",
+     "c/2026-12-22-elektrik/05.jpg",
+     "c/2026-12-22-elektrik/06.jpg"
+    ],
+    "caption": "⚡ Kocaeli elektrik kesintisi 22 Aralık: 5 ilçede, en uzun İzmit'te 18 mahalle 8 saat\nMahallen listede mi? Kaydır 👉\nİzmit, Çayırova, Gebze, Körfez ve Kandıra'da mahalle mahalle saatler.\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ planlı kesinti listesi (Bugün Kocaeli)\n\n#kocaeli #kocaeliradar #izmit #elektrikkesintisi #kocaelihaber",
+    "alt_texts": [
+     "Kocaeli 22 Aralık 2026 elektrik kesintisi: 5 ilçe (İzmit, Çayırova, Gebze, Körfez, Kandıra), saat 08.30-17.00 arası; en uzun İzmit'te 18 mahallede 8 saat.",
+     "Kocaeli 22 Aralık 2026 elektrik kesintisi özeti: İzmit 18 mahalle 09.00-17.00; Çayırova 12 nokta 09.00-17.00; Gebze 3 mahalle 08.30-16.00; Körfez Mimar Sinan 09.00-17.00; Kandıra Çalköy 09.00-17.00.",
+     "Kocaeli 22 Aralık 2026 elektrik kesintisi: İzmit Böğürgen, Bulduk, Çağırgan, Fethiye, Geredeli, Hakaniye, Kaynarca, Kulmahmut, Süverler, Şahinler, Tahtalı, Akpınar, Arızlı, Doğan, Hatipköy, Kocatepe, Kulfallı, Yeni 09.00-17.00; Çayırova Emek, İnönü, Yavuz Selim 09.00-12.00; Emek 09.00-17.00.",
+     "Kocaeli 22 Aralık 2026 elektrik kesintisi: Çayırova Adem Yavuz, Bayramoğlu, İnönü, Özgürlük, Pelitli 09.00-13.00; Adem Yavuz, Özgürlük 09.00-11.00; Emek 10.00-17.00; Akse, Atatürk, Özgürlük 13.00-16.00; Gebze OSB 2, Şekerpınar, TOSB 13.30-15.30; Gebze Yenikent 08.30-12.00; Köşklü Çeşme 09.00-12.00.",
+     "Kocaeli 22 Aralık 2026 elektrik kesintisi: Gebze Tatlıkuyu 10.00-16.00; Körfez Mimar Sinan (bazı cadde ve sokaklar) 09.00-17.00; Kandıra Çalköy (Kantur Tatil Sitesi Yolu, Meşelik Sokak) 09.00-17.00.",
+     "Kocaeli Radar: listede mahallesi olan birine gönder, kaydet, takip et. Arıza bildirimi SEDAŞ 186."
+    ],
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   }
   }
  ]
 }
