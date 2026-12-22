@@ -2465,6 +2465,12 @@
    "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/deprem/kaza/yangın/valilik/spor aramaları; bugunkocaeli (kopya 09:32) ve sondakika.com/kocaeli-izmit (13:39 altbilgi, son 22.12 haberi 11:37): yalnızca önceden görülen/seviye dışı haberler (Körfez ev yangını şüphelisi, Gebze il olma, planlı SEDAŞ kesintisi, Van'a deprem heyeti; Van depremi/Konya Kocaeli dışı); M4+ deprem, okul tatili, turuncu/kırmızı uyarı, yol kapanması yok). Spor: Süper Lig devre arası; bugün Fenerbahçe Türkiye Kupası (kapsam dışı). B adayı yok. 0b/0c (14:xx slot yok)/0d/0e yok. Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-22",
+   "time": "15:35",
+   "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/kaza/yangın/deprem/valilik/spor aramaları; sonuçlarda yalnızca önceden görülen/seviye dışı haberler: Körfez ev yangını şüphelisi, buzlanma kazası aydınlatma direği devrildi, Gebze il olma, Van'a deprem heyeti; M4+ deprem, okul tatili, turuncu/kırmızı uyarı, yol kapanması yok). Spor: Süper Lig devre arası; bugün Fenerbahçe Türkiye Kupası (kapsam dışı). B adayı yok. 0b/0c (15:xx: bugünkü batch zaten published)/0d/0e yok. Video yapılmadı",
+   "level": null
   }
  ]
 }
