@@ -522,9 +522,11 @@
      "caption": "🚗 Körfez gişelerinde bugün çalışma başlıyor: TEM'de giriş-çıkış servis yolundan\nKarayolları 1. Bölge, TEM Otoyolu Körfez gişelerini Serbest Geçiş Sistemi'ne dönüştürmek için 23 Aralık'ta çalışma başlatıyor.\nÇalışma 24 saat gece gündüz sürecek; otoyola giriş ve çıkışlarda geçici trafik düzenlemesi yapılacak, sürücüler servis yollarına yönlendirilecek. Bitiş tarihi henüz açıklanmadı.\nKörfez gişelerini kullanan birine gönder.\nGörseller temsilidir.\nKaynak: Kocaeli Meydan, İHA\n\n#kocaeli #kocaeliradar #körfez #tem #kocaelitrafik",
      "voice": "emre",
      "sim": true,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-23T12:34:23+03:00",
+     "story_media_id": "18104847722537846",
+     "reel_media_id": "17901187098616497"
     },
     {
      "file": "v/2026-12-23-gebze-kirazpinar-yol.mp4",
