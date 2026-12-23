@@ -2583,6 +2583,18 @@
    "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/kaza/yangın/valilik/spor aramaları; sonuçlarda yalnızca önceden görülen/seviye dışı haberler: buzlanma kazası direk, Gebze il olma, Çayırova lojistik deposu yangını (07.12, eski); okul tatili kararı, M4+ deprem, turuncu/kırmızı uyarı, yol kapanması yok). Spor: takip edilen Süper Lig/UEFA maçı yok (Galatasaray-Muşspor Türkiye Kupası, kapsam dışı). 07:xx: B/0c/0d dışı; 0b/0e yok. Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:05",
+   "topic": "Sabah kesinti Reels'i: 23.12 SEDAŞ planlı kesinti 7 ilçe (Darıca Cami 09.30-17.30 en uzun, Gebze Mevlana, Çayırova Emek/Yavuz Selim/Yeni/Atatürk/Özgürlük, Derince Mersincik, Dilovası Tavşancıl, Kandıra Kefken/Kurtyeri, Körfez Atalar/Mimar Sinan) (Özgün Kocaeli)",
+   "level": null,
+   "voice": "aylin",
+   "sim": true,
+   "file": "v/2026-12-23-kesinti.mp4",
+   "reel_posted_at": "2026-12-23T08:05:59+03:00",
+   "story_media_id": "18665963992061624",
+   "reel_media_id": "18149102185607726"
   }
  ]
 }
