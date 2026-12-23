@@ -2706,6 +2706,13 @@
       "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/deprem/kaza/yangın/valilik/spor aramaları; sonuçlarda yalnızca seviye dışı/önceden görülen haberler: Tüpraş'ta sirenler (11:37, her çarşamba rutin tatbikat, olay yok), Gebze Hürriyet Mah. ev yangını (söndürüldü, ev kullanılamaz; yaralı bilgisi yok), Körfez'de otomobil yangını, Körfez'de evi yakan şüpheli (asayiş), terör operasyonu, Gebze il olma; okul tatili kararı, M4+ deprem, turuncu/kırmızı uyarı, yol kapanması yok). Spor: takip edilen Süper Lig/UEFA maçı yok (Galatasaray-Muşspor Türkiye Kupası, kapsam dışı). 20:xx: 0c slotu değil; 0b/0d/0e yok. Video yapılmadı",
       "level": null,
       "reel_posted_at": null
+    },
+    {
+      "date": "2026-12-23",
+      "time": "21:35",
+      "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/kaza/yangın/deprem/okul tatili/spor aramaları; sondakika.com/kocaeli 21:27 altbilgi ve kocaelimeydan 17:14'e kadar: yalnızca seviye dışı/önceden görülen haberler: Gebze ev yangını (söndürüldü, yaralı yok), Körfez'de evi yakan şüpheli (asayiş, 21.12), market denetimleri, Başiskele buzlanma kazası, ağabeyini öldüren zanlı tutuklandı; okul tatili kararı, M4+ deprem, turuncu/kırmızı uyarı, yol kapanması yok). Spor: takip edilen Süper Lig/UEFA maçı yok (Galatasaray-Muşspor Türkiye Kupası, kapsam dışı). 21:xx: 0c için bugünkü batch tamamlanmış (published); 0b/0d/0e yok. Video yapılmadı",
+      "level": null,
+      "reel_posted_at": null
     }
   ]
 }
