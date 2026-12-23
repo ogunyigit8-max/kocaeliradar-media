@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 22.12 09:35: okunabildi → bugunkocaeli.com.tr/sondakika-haberleri (09:18 canlı), gebzehaber.net. Bayat → sondakika.com/kocaeli (son haber 21.12 17:54). Okunamadı (client_error) → enkocaeli.com, kocaelidenge.com.
 - 22.12 10:35: okunabildi → bugunkocaeli.com.tr/sondakika-haberleri (kopya 09:32), sondakika.com/kocaeli (10:26 altbilgi, son haber 21.12). Okunamadı (client_error) → istekocaeli.com.
 - 22.12 12:35: okunabildi → bugunkocaeli.com.tr (kopya 11:32, son haber 11:19). Bayat → sondakika.com/kocaeli (27.10 kopya).
 - 22.12 13:35: okunabildi → sondakika.com/kocaeli-izmit (12:37 altbilgi, son haber 11:37), bugunkocaeli.com.tr (kopya 11:32, son 11:19).
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 23.12 04:35: okunabildi → sondakika.com/kocaeli (04:31 altbilgi, son haber 22.12 19:55), sporx.com (23.12 maç programı).
 - 23.12 07:35: okunabildi → kocaelimeydan.com (07.12 yangın haberi). Bayat → sondakika.com/kocaeli-izmit (27.10 kopya). Okunamadı (client_error) → demokratkocaeli.com.
 - 23.12 08:10 (sabah): okunabildi → ozgunkocaeli.com.tr (23.12 kesinti listesi), kocaelimeydan.com, daricagazetesi.com.tr, sabah.com.tr (önbellek), iha.com.tr. Okunamadı (client_error) → kocaeligazetesi.com.tr, cagdaskocaeli.com.tr, enkocaeli.com. İzin zaman aşımı → sondakika.com/kocaeli, bugunkocaeli.com.tr/sondakika-haberleri. Not: bugunkocaeli '23 Aralık Salı' kesinti haberi 2025 tarihli.
+- 23.12 10:35: okunabildi → bugunkocaeli.com.tr/sondakika-haberleri (canlı 10:29), kocaelimeydan.com/sondakika-haberleri (10:23). Bayat → sondakika.com/kocaeli-izmit (09:08 damga, son haber 22.12 19:55). İzin zaman aşımı → bugunkocaeli.com.tr haber sayfası.
