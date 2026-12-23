@@ -517,7 +517,28 @@
      "posted_at": "2026-12-23T08:05:59+03:00"
     }
    ],
-   "carousel": null
+   "carousel": {
+    "dir": "c/2026-12-23-elektrik",
+    "slides": [
+     "c/2026-12-23-elektrik/01.jpg",
+     "c/2026-12-23-elektrik/02.jpg",
+     "c/2026-12-23-elektrik/03.jpg",
+     "c/2026-12-23-elektrik/04.jpg",
+     "c/2026-12-23-elektrik/05.jpg"
+    ],
+    "caption": "⚡ Kocaeli elektrik kesintisi 23 Aralık: 7 ilçede, en uzun Darıca Cami Mahallesi 8 saat\nMahallen listede mi? Kaydır 👉\nÇayırova, Körfez, Kandıra, Darıca, Gebze, Derince ve Dilovası'nda mahalle mahalle saatler.\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ planlı kesinti listesi (Özgün Kocaeli) · 23 Aralık 2026\n\n#kocaeli #kocaeliradar #çayırova #elektrikkesintisi",
+    "alt_texts": [
+     "Kocaeli 23 Aralık 2026 elektrik kesintisi: 7 ilçede planlı kesinti; Çayırova, Körfez, Kandıra, Darıca, Gebze, Derince, Dilovası. En uzun Darıca Cami Mahallesi 09.30-17.30, 8 saat.",
+     "Kocaeli 23 Aralık 2026 elektrik kesintisi: özet. Çayırova 5 mahalle 08.30-17.00; Körfez 2 mahalle 09.00-17.00; Kandıra 2 mahalle 09.00-17.00; Darıca 1 mahalle 09.30-17.30; Gebze 1 mahalle 09.00-16.00; Derince 1 mahalle 09.00-17.00; Dilovası 1 mahalle 12.00-14.00.",
+     "Kocaeli 23 Aralık 2026 elektrik kesintisi: Çayırova Emek ve Yavuz Selim 08.30-12.00, Yeni 09.00-17.00, Emek 13.00-16.00, Atatürk ve Özgürlük 13.30-15.30; Körfez Atalar ve Mimar Sinan 09.00-17.00; Kandıra Kefken ve Kurtyeri 09.00-17.00.",
+     "Kocaeli 23 Aralık 2026 elektrik kesintisi: Darıca Cami 09.30-17.30; Gebze Mevlana 09.00-16.00; Derince Mersincik 09.00-17.00; Dilovası Tavşancıl (Hayat Sokak) 12.00-14.00.",
+     "Kocaeli 23 Aralık 2026 elektrik kesintisi: listeyi kaydet, mahallesi olan birine gönder. Arıza bildirimi SEDAŞ 186."
+    ],
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   }
   }
  ]
 }
