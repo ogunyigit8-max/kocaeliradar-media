@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 22.12 00:35: okunabildi → sondakika.com/kocaeli ve /kocaeli-izmit (00:30 altbilgi, son haber 21.12 17:54).
 - 22.12 03:35: okunabildi → bugunkocaeli.com.tr, sondakika.com/kocaeli (03:30 altbilgi, son haber 21.12 17:54).
 - 22.12 08:20 (sabah): okunabildi → bugunkocaeli.com.tr, ozgunkocaeli.com.tr (önbellek), mavikocaeli.com.tr (liste), daricagazetesi.com.tr, habergazetesi.com.tr, dunya.com, turkgun.com. Okunamadı → kocaelitv.com.tr, kocaelikoz.com, cagdaskocaeli.com.tr (client_error); sondakika.com, yerel-haberler.haberturk.com, sedas.com (izin zaman aşımı); halktv (robots).
 - 22.12 09:35: okunabildi → bugunkocaeli.com.tr/sondakika-haberleri (09:18 canlı), gebzehaber.net. Bayat → sondakika.com/kocaeli (son haber 21.12 17:54). Okunamadı (client_error) → enkocaeli.com, kocaelidenge.com.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 22.12 22:35: okunabildi → haberler.com, sondakika.com/kocaeli, sozcu.com.tr. bugunkocaeli.com.tr yalnızca eski önbellek kopyası (09:32).
 - 23.12 00:35: okunabildi → sondakika.com/kocaeli (00:30 altbilgi, son haber 22.12 19:55). Bayat → bugunkocaeli.com.tr/sondakika-haberleri (kopya 09:32).
 - 23.12 03:35: okunabildi → sondakika.com/kocaeli (03:24 altbilgi, son haber 22.12 19:55).
+- 23.12 04:35: okunabildi → sondakika.com/kocaeli (04:31 altbilgi, son haber 22.12 19:55), sporx.com (23.12 maç programı).
