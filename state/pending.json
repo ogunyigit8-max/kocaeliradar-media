@@ -500,6 +500,24 @@
     "story_media_id": "18049369880832197"
    },
    "note": "Sabah görevi yalnızca kesinti Reels'i + karusel üretti: 22.12 için doğrulanabilen, kayda değer başka Kocaeli haberi bulunamadı (motorin zammı yalnızca beklenti, pompaya yansıdığı doğrulanamadı)."
+  },
+  {
+   "date": "2026-12-23",
+   "created_at": "2026-12-23T08:02:51+03:00",
+   "status": "scheduled",
+   "videos": [
+    {
+     "file": "v/2026-12-23-kesinti.mp4",
+     "title": "23 Aralık: Darıca Cami Mahallesi'nde 8 saat elektrik kesintisi, 7 ilçe listede",
+     "caption": "⚡ Kocaeli elektrik kesintisi 23 Aralık: 7 ilçede, en uzun Darıca Cami Mahallesi 8 saat\nÇayırova, Darıca, Derince, Dilovası, Gebze, Kandıra ve Körfez'de bugün planlı çalışma var.\nDarıca Cami 09.30-17.30, Gebze Mevlana 09.00-16.00, Çayırova Yeni Mahalle 09.00-17.00.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ planlı kesinti listesi (Özgün Kocaeli) · 23 Aralık 2026\n\n#kocaeli #kocaeliradar #darıca #elektrikkesintisi",
+     "voice": "aylin",
+     "sim": true,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
+    }
+   ],
+   "carousel": null
   }
  ]
 }
