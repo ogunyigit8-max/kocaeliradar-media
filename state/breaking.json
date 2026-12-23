@@ -2595,6 +2595,26 @@
    "reel_posted_at": "2026-12-23T08:05:59+03:00",
    "story_media_id": "18665963992061624",
    "reel_media_id": "18149102185607726"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:10",
+   "topic": "Sabah videosu (planlı, 12:31/15:31): TEM Körfez gişeleri Serbest Geçiş dönüşüm çalışması 23.12'de başlıyor, 24 saat, giriş-çıkış servis yolları, bitiş tarihi yok (Kocaeli Meydan, İHA)",
+   "level": null,
+   "voice": "emre",
+   "sim": true,
+   "file": "v/2026-12-23-korfez-giseleri.mp4",
+   "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:10",
+   "topic": "Sabah videosu (planlı): Gebze Kirazpınar'da döküm sahası yoluna alternatif 1.200 m yeni yol, Yeni Bağdat Cad./TEM yan yolları trafiği, Büyükşehir (Darıca Gazetesi 22.12)",
+   "level": null,
+   "voice": "aylin",
+   "sim": true,
+   "file": "v/2026-12-23-gebze-kirazpinar-yol.mp4",
+   "reel_posted_at": null
   }
  ]
 }
