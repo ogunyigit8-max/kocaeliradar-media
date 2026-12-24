@@ -2792,6 +2792,16 @@
    "sim": true,
    "file": "v/2026-12-24-kesinti.mp4",
    "reel_posted_at": "2026-12-24T08:01:03+03:00"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "08:12",
+   "topic": "Sabah videosu (planlı, 12:31): Darıca Fevzi Çakmak 1558 ve 1560 sokaklarda ~3.500 m² parke yol yenileme (Büyükşehir Batı Bölgesi), Dr. Zeki Acar Cad. SEDAŞ altyapısı sonrası üstyapı (Gebze Haber 23.12)",
+   "level": null,
+   "voice": "aylin",
+   "sim": false,
+   "file": "v/2026-12-24-darica-fevzi-cakmak-yol.mp4",
+   "reel_posted_at": null
   }
  ]
 }
