@@ -2871,6 +2871,13 @@
    "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/Gebze/deprem/kaza/yangın/uyarı/spor aramaları; sonuçlarda yalnızca seviye dışı/önceden görülen haberler: Kocaeli Adliyesi önünde uyuşturucu davası sonrası kavga, tramvay seferleri kısa süre durdu (asayiş), TMO silosu davası (yargı), Gebze ehliyetsiz motosiklete ceza, Gölcük itfaiyeci haberi (küçük), valilik fırtına/kar uyarıları eski (15.12); M4+ deprem, okul tatili kararı, turuncu/kırmızı uyarı, uzun yol kapanması yok). Spor: Keçiörengücü 2-4 Kocaelispor (Türkiye Kupası, bitti) ve diğer kupa maçları kapsam dışı; takip edilen Süper Lig/UEFA maçı yok. 17:xx: 0c slotu değil; 0b/0d/0e yok. Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-24",
+   "time": "18:35",
+   "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/deprem/kaza/yangın/uyarı/spor aramaları; sonuçlarda yalnızca seviye dışı/önceden görülen haberler: Kocaeli Adliyesi önünde uyuşturucu davası sonrası kavga (asayiş), TMO silosu davası mütalaası (yargı), Gebze ehliyetsiz motosiklete ceza, Körfez kundaklanan evde mahsur çift kurtarıldı (önceden görüldü), seyir halinde otomobil yangını, Gölcük kayıp yaşlı aramaları (eski), deprem sonuçları eski (23.12 Marmara M1.6); M4+ deprem, okul tatili kararı, turuncu/kırmızı uyarı, uzun yol kapanması yok). Spor: 24.12 Türkiye Kupası maçları (Beşiktaş, Trabzonspor-Sebat, Galatasaray-Muşspor vb.) kapsam dışı; takip edilen Süper Lig/UEFA maçı yok. 18:xx: 0c slotu ama bugünün batch'i tamamen paylaşılmış; 0b/0d/0e yok. Video yapılmadı",
+   "level": null,
+   "reel_posted_at": null
   }
  ]
 }
