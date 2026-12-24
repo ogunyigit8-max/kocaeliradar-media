@@ -2823,6 +2823,13 @@
       "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/deprem/kaza/yangın/uyarı/spor aramaları; sonuçlarda yalnızca seviye dışı/önceden görülen haberler: Körfez'de evi yakan şüpheli (asayiş), seyir halinde otomobil yangını, Başiskele taksi kazası, market denetimleri, Büyükşehir encümen cezaları, Gölcük kayıp yaşlı aramaları (eski), Darıca Fevzi Çakmak yol yenileme (planlı sabah videosu), 24.12 hava parçalı bulutlu/yağışsız (uyarı yok), deprem öngörü/uzman yorumları (olay değil); M4+ deprem, okul tatili kararı, turuncu/kırmızı uyarı, yol kapanması yok). Spor: 24.12 Türkiye Kupası maçları (Beşiktaş-Eskişehirspor, Trabzonspor-Sebat, Fenerbahçe-Erzincanspor, Galatasaray-Muşspor, Keçiörengücü-Kocaelispor 15:00) kapsam dışı; takip edilen Süper Lig/UEFA maçı yok. 10:xx: 0c slotu değil; 0b/0d/0e yok. Video yapılmadı",
       "level": null,
       "reel_posted_at": null
+    },
+    {
+      "date": "2026-12-24",
+      "time": "11:35",
+      "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/deprem/kaza/yangın/uyarı/spor aramaları; sonuçlarda yalnızca seviye dışı/önceden görülen haberler: Körfez otomobil yangını, Körfez'de evi yakan şüpheli (asayiş), Başiskele D-130 Seymen Tüneli kazası, 24.12 planlı elektrik/su kesintileri, Gebze il olma, Gölcük kayıp yaşlı aramaları (eski), plastik tesis yangını sonuçları eski; M4+ deprem, okul tatili kararı, turuncu/kırmızı uyarı, yol kapanması yok). Spor: 24.12 Türkiye Kupası maçları (Beşiktaş, Trabzonspor-Sebat, Fenerbahçe, Galatasaray-Muşspor, Keçiörengücü-Kocaelispor 15:00) kapsam dışı; takip edilen Süper Lig/UEFA maçı yok. 11:xx: 0c slotu değil; 0b/0d/0e yok. Video yapılmadı",
+      "level": null,
+      "reel_posted_at": null
     }
   ]
 }
