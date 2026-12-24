@@ -610,10 +610,11 @@
      "Kocaeli 24 Aralık 2026 elektrik kesintisi: Gebze Gaziler ve Mevlana 15.00-17.30; Darıca Bağlarbaşı ve Fevzi Çakmak 08.30-14.00, Cumhuriyet, Fevzi Çakmak ve Kazım Karabekir 12.00-14.00, Fevzi Çakmak 13.00-15.30; Kandıra Babalı ve Akdurak 09.00-17.00; Çayırova Emek 08.30-12.00.",
      "Kocaeli Radar: kesinti listesini kaydet, mahallesi listede olan birine gönder, takip et. Arıza bildirimi SEDAŞ 186."
     ],
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
+    "story_done": true,
+    "post_done": true,
+    "posted_at": "2026-12-24T08:32:42+03:00",
+    "media_id": "18127609577470215",
+    "story_media_id": "18503133955110626"
    }
   }
  ]
