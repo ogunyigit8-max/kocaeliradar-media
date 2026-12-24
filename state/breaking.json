@@ -2850,6 +2850,13 @@
    "time": "14:35",
    "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/Gebze/deprem/kaza/yangın/uyarı/spor aramaları; sonuçlarda yalnızca seviye dışı/önceden görülen haberler: '24 yaşındaki genç feci kazada can verdi' (Berat Batuhan Uslu, Sakarya Camili motosiklet kazası: Kocaeli dışı), 19 yaralılı Feniş kazası (16.11, eski), O-4/TEM gece şerit daraltması (önceden görüldü), Darıca iş yeri mühürleme, seyir halinde otomobil yangını, deprem öngörü yorumları (olay değil), 24.12 hava parçalı bulutlu (uyarı yok); M4+ deprem, okul tatili kararı, turuncu/kırmızı uyarı, uzun yol kapanması yok). Spor: Keçiörengücü-Kocaelispor (15:00, A Spor) ve diğer Türkiye Kupası maçları kapsam dışı; takip edilen Süper Lig/UEFA maçı yok. 14:xx: 0c slotu değil; 0b/0d/0e yok. Video yapılmadı",
    "level": null
+  },
+  {
+   "date": "2026-12-24",
+   "time": "15:35",
+   "topic": "Tarama: yeni A/B/C olayı yok (Grup 1-7 + genel/İzmit/deprem/kaza/yangın/uyarı/spor aramaları; sondakika.com/kocaeli 15:25 altbilgi, son haber 15:02: yalnızca seviye dışı/önceden görülen haberler: Derince TMO patlaması davasında savcı mütalaası (yargı, seviye dışı), Darıca iş yeri mühürleme, Körfez'de evi yakan şüpheli (asayiş), Körfez cinayet davası kararı, Kadınlar Basketbol Türkiye Kupası dörtlü finali (takip dışı), market denetimleri, istekocaeli 'korku dolu anlar' tarihsiz başlık (okunamadı, başka kaynakta karşılığı yok); M4+ deprem, okul tatili kararı, turuncu/kırmızı uyarı, uzun yol kapanması yok). Spor: Keçiörengücü-Kocaelispor (15:00) ve diğer Türkiye Kupası maçları kapsam dışı; takip edilen Süper Lig/UEFA maçı yok. 15:xx: 0c slotu ama bugünün batch'i tamamen paylaşılmış; 0b/0d/0e yok. Video yapılmadı",
+   "level": null,
+   "reel_posted_at": null
   }
  ]
 }

@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 23.12 10:35: okunabildi → bugunkocaeli.com.tr/sondakika-haberleri (canlı 10:29), kocaelimeydan.com/sondakika-haberleri (10:23). Bayat → sondakika.com/kocaeli-izmit (09:08 damga, son haber 22.12 19:55). İzin zaman aşımı → bugunkocaeli.com.tr haber sayfası.
 - 23.12 14:35: okunabildi → sondakika.com/kocaeli-izmit (14:32 damga, son haber 09:34). Bayat → kocaelimeydan.com/sondakika-haberleri (önbellek 10:32, son 10:23).
 - 23.12 16:35: okunabildi → sondakika.com/kocaeli (16:30 damga, son haber 13:12), gebzehaber.net (akış 16:27), kocaelimeydan.com (16:27), bugunkocaeli.com.tr/kocaeli-haber (saat yok).
 - 23.12 17:35: okunabildi → sporx.com (17:12 kadın futbol haberi, 24.12 kupa programı).
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 24.12 12:35: okunabildi → sondakika.com/kocaeli-izmit (12:37 damga, son haber 23.12 10:14), bugunkocaeli.com.tr haber sayfası (Darıca yangını 24.11 tarihli). Bayat → bugunkocaeli.com.tr/kocaeli-haber (önbellek 23.12 13:32 UTC).
 - 24.12 13:35: okunabildi → kocaelitv.com.tr (12:38 O-4 şerit daraltması), kocaelimeydan.com (07.12 haber). Okunamadı (client_error) → seskocaeli.com, kocaeligazetesi.com.tr.
 - 24.12 14:35: okunabildi → kocaelimeydan.com (17.11 haber). Okunamadı (client_error) → ozgurkocaeli.com.tr, kocaelidenge.com.
+- 24.12 15:35: okunabildi → sondakika.com/kocaeli (15:25 altbilgi, son haber 15:02). Okunamadı (client_error) → istekocaeli.com, kocaeligundem.com.
