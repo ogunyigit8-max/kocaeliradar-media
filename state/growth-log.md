@@ -361,3 +361,11 @@
 - Kod değişikliği yok (veri yok → destekleyen sinyal yok).
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/
 **Bildirilen:** Windsor duraklaması sürüyor (8. gün) — kısa hatırlatma.
+
+## 2026-12-24 (Per, ~23:25 TSİ) — günlük analiz
+**Hesap:** VERİ ÇEKİLEMEDİ (16.12'den beri, 9. gün). Windsor.ai get_data yine "reads are paused … 3 accounts connected (instagram: 3), Free plan includes 1 account". Medya/hikâye/yorum verisi yok; son metrik 10.12.
+- Üretim: 24.12 tam gün çalıştı — 08:01 kesinti Reels'i ("5 ilçe, en uzun İzmit Arızlı-Yeşilova-Hatipköy 8 saat": en uzun + YER ADI ✓, 23.12'den farklı açı), 08:32 kesinti karuseli (Reels'ten ~31 dk sonra ✓), 12:31 Darıca Fevzi Çakmak parke yol Reels'i, saatlik taramalar (yeni olay yok). Günde yalnız 2 Reels (hedef 3–5; 15:31/18:31/21:31 slotları boş kaldı). Kesinti yok.
+- Algoritma: keywordseverywhere (güncelleme 19.12) 18.12 Mosseri girdisinden sonra yeni doğrulanmış değişiklik yok. @kocaeligundem için herkese açık rakam yine bulunamadı.
+- Kod değişikliği yok (veri yok → destekleyen sinyal yok).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/
+**Bildirilen:** Windsor duraklaması sürüyor (9. gün) — kısa hatırlatma.
