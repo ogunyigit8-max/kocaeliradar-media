@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 23.12 20:35: okunabildi → kocaelitv.com.tr (11:37 Tüpraş siren haberi). Okunamadı (client_error) → cagdaskocaeli.com.tr.
 - 23.12 21:35: okunabildi → sondakika.com/kocaeli (21:27 altbilgi, son haber 18:33), kocaelimeydan.com (akış 17:14).
 - 23.12 22:35: okunabildi → sondakika.com/kocaeli (22:30 altbilgi, son haber 18:33), fotomac.com.tr. Okunamadı (client_error) → istekocaeli.com.
 - 23.12 23:35: Bayat → bugunkocaeli.com.tr/sondakika-haberleri (önbellek 10:32, son 10:29), kocaelimeydan.com (akış 17:14).
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 24.12 16:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 24.12 19:35: okunabildi → kocaelimeydan.com/sondakika-haberleri (canlı, son haber 17:10). sondakika.com/kocaeli-izmit önbellekten eski kopya geldi (26.10), güncel değil.
 - 24.12 21:35: okunabildi → sondakika.com/kocaeli (21:29 altbilgi, son haber 18:43).
+- 24.12 22:35: okunabildi → sondakika.com/kocaeli (22:26 altbilgi, son haber 18:43). Okunamadı (client_error) → kocaeligazetesi.com.tr/gundem.
