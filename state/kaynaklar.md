@@ -40,7 +40,6 @@ ssb.gov.tr, aa.com.tr (savunma-sanayisi), trthaber.com, tusas.com, aselsan.com, 
 - Örnek: v/2026-12-25-kaan-p1-ilk-ucus.mp4 (KAAN P1 ilk uçuşu).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 24.12 13:35: okunabildi → kocaelitv.com.tr (12:38 O-4 şerit daraltması), kocaelimeydan.com (07.12 haber). Okunamadı (client_error) → seskocaeli.com, kocaeligazetesi.com.tr.
 - 24.12 14:35: okunabildi → kocaelimeydan.com (17.11 haber). Okunamadı (client_error) → ozgurkocaeli.com.tr, kocaelidenge.com.
 - 24.12 15:35: okunabildi → sondakika.com/kocaeli (15:25 altbilgi, son haber 15:02). Okunamadı (client_error) → istekocaeli.com, kocaeligundem.com.
 - 24.12 16:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
@@ -55,3 +54,4 @@ ssb.gov.tr, aa.com.tr (savunma-sanayisi), trthaber.com, tusas.com, aselsan.com, 
 - 25.12 13:35: okunabildi → noktagazetesi.com.tr (13:06 İzmit gaz kaçağı), ntvspor.net (önbellek 24.12). Okunamadı (client_error) → kocaeligazetesi.com.tr, cagdaskocaeli.com.tr, kocaelidenge.com.
 - 25.12 15:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 25.12 17:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
+- 25.12 18:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
