@@ -369,3 +369,12 @@
 - Kod değişikliği yok (veri yok → destekleyen sinyal yok).
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/
 **Bildirilen:** Windsor duraklaması sürüyor (9. gün) — kısa hatırlatma.
+
+## 2026-12-25 (Cum, ~23:25 TSİ) — günlük analiz
+**Hesap:** VERİ ÇEKİLEMEDİ (16.12'den beri, 10. gün). Windsor.ai get_data yine "reads are paused … 3 accounts connected (instagram: 3), Free plan includes 1 account". Medya/hikâye/yorum verisi yok; son metrik 10.12.
+- Üretim: 25.12 tam gün çalıştı — 08:02 kesinti Reels'i (Gebze 9 mahalle, mahalle-sayısı açısı; 24.12'den farklı ✓), 08:35 karusel (~33 dk sonra ✓), 12:33 Derince göçük Reels'i, 12:43 Kartepe ölümlü kaza (A) Reels'i, 14:22 KAAN P1 (savunma sanayii, kullanıcı isteğiyle erken). Günde 4 Reels ✓.
+- Bulgu: 12:33 ve 12:43 Reels'leri 10 dk arayla (A istisnası) → 16.11/24.11 verisinde dakikalar arayla atılan Reels'ler düşük kaldı; growth.md "Paylaşım aralığı"na öneri eklendi (A önce hikâye, Reels ≥30 dk sonra). Metrik gelince 12:33/12:43 erişimleri kontrol edilecek. KAAN Reels'i savunma sanayii olarak ayrı izlenecek (veri yok).
+- Algoritma: keywordseverywhere (güncelleme 19.12, "No confirmed ranking change rolling out") 18.12 Mosseri girdisinden sonra yeni değişiklik yok; socialsamosa 2026 özeti: Aralık'ta yalnız etiketsiz gerçekçi AI kuralı (growth.md'de var), For You'da dizi bölümleri, ABD'de genç korumaları. @kocaeligundem için herkese açık rakam yine yok.
+- Kod değişikliği yok (veri yok → destekleyen sinyal yok).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://www.socialsamosa.com/socialthrowback/social-throwback-2026-instagram-updates-ai-creators-teen-safety-12937015
+**Bildirilen:** Windsor duraklaması sürüyor (10. gün) — kısa hatırlatma.

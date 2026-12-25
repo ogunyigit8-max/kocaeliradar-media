@@ -1,11 +1,11 @@
 # Kocaeli Radar — Büyüme Kuralları (güncel)
-Son güncelleme: 2026-12-24 (Perşembe) gece (16–24.12: Windsor okuması duraklatıldı, metrik yok; son veri 10.12). Diğer görevler bu dosyayı okuyup uygular.
+Son güncelleme: 2026-12-25 (Cuma) gece (16–25.12: Windsor okuması duraklatıldı, metrik yok; son veri 10.12). Diğer görevler bu dosyayı okuyup uygular.
 Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KAYNAK] 3. taraf veri · [ÖNERİ] test edilecek.
 
 ## Durum ve hedef
 - 10.12: 1.325 takipçi (09.12 gece 1.298 → +27). Günlük yeni: 03.12 +93 · 04.12 +9 · 05.12 +6 · 06–07.12 +1 · 08.12 +8 · 09.12 +33. Erişim 09.12 7.477 · 10.12 5.476 (takip etmeyen %95–96). [VERİ]
 - 2. ÜRETİM KESİNTİSİ: 04.12 12:34 → 09.12 03:42 hiç gönderi yok (tüm görevler durdu; ilki 27.11–01.12). Erişim 284–316/gün'e indi, büyüme ~0. Üretim dönünce erişim yine 3–5 bin/gün → hesap öneriden düşmüyor; ANA KALDIRAÇ DÜZENLİ ÜRETİM. [VERİ]
-- 3. ÜRETİM KESİNTİSİ: 11.12 ~11:40 → 16.12 ~03:35 hiç görev çalışmadı (git'te Kocaeli commit'i yok); 16.12 üretim döndü. 16.12 Windsor.ai okumaları durdu (Free plan 1 hesap, bağlı 3 Instagram hesabı) → kullanıcı 2 hesabı ayırmalı veya plan yükseltmeli; o zamana kadar metrik yok (24.12'de hâlâ duraklatılmış, 9. gün). [VERİ]
+- 3. ÜRETİM KESİNTİSİ: 11.12 ~11:40 → 16.12 ~03:35 hiç görev çalışmadı (git'te Kocaeli commit'i yok); 16.12 üretim döndü. 16.12 Windsor.ai okumaları durdu (Free plan 1 hesap, bağlı 3 Instagram hesabı) → kullanıcı 2 hesabı ayırmalı veya plan yükseltmeli; o zamana kadar metrik yok (25.12'de hâlâ duraklatılmış, 10. gün). [VERİ]
 - 4. ÜRETİM KESİNTİSİ: 18.12 ~20:35 → 21.12 ~20:42 hiç Kocaeli görevi çalışmadı (git'te commit yok; Beyoğlu da durdu). 21.12 akşam üretim döndü (yarın sağanak, Trabzonspor 0-1 Kocaelispor); 22–23.12 tam gün çalıştı (sabah kesinti Reels'i + karusel ~30 dk sonra, gün içi 2 yol/ulaşım Reels'i, saatlik taramalar). 4 kesintide ~16 gün kayıp → projeksiyonun alt bandı (Aralık sonu ~1.450–1.550) daha olası. [VERİ+TAHMİN]
 - 03.12 08:08 kesinti Reels'i ("6 ilçede, en uzun Gebze Tatlıkuyu 8 saat") 17,3 bin erişim, 388 paylaşım + 33 kayıt, atlama %45,4, 10,4 sn. [VERİ]
 - Seyir: 15.11 ~107 → 22.11 846 → 25.11 1.052 → 02.12 1.122 → 03.12 1.240 → 09.12 1.298. Viral gün +90–270; normal aktif gün +30–80; paylaşımsız gün ~0. [VERİ]
@@ -41,7 +41,7 @@ Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KA
 ## Paylaşım aralığı (EN ÖNEMLİ)
 - İki Reels arasında EN AZ 60 dk (tercihen 2+ saat). 16.11'de dakikalar içinde atılan 4 video ~180–245 erişimde kaldı; 17.11'de 2–3 saat arayla atılan 4 videonun hepsi 1.390+ erişim aldı. Kural doğrulandı. [VERİ]
 - Sabah görevi yalnızca 1. videoyu hemen paylaşır; diğerlerini saatlik son dakika görevi 12:31, 15:31, 18:31, 21:31'de birer birer paylaşır. (21.11: kullanıcı günde 4 sabah videosuna çıkardı.)
-- Son dakika (A) istisnadır; ama 60 dk içinde başka Reels atılmışsa sıradaki video bir sonraki slota kayar. Kullanıcı isteğiyle gelen birden fazla video da tek Reels'e birleştirilmeli veya 60 dk arayla atılmalı (24.11 22:29 ve 22:31 iki Reels 2 dk arayla: ilk saatte 116 / 99 erişim). [VERİ, erken]
+- Son dakika (A) istisnadır; ama 60 dk içinde başka Reels atılmışsa sıradaki video bir sonraki slota kayar. A, planlı Reels'ten hemen sonra gelirse (25.12 12:33 Derince + 12:43 Kartepe A, 10 dk ara) önce hikâye ver, A Reels'ini mümkünse ≥30 dk sonra at. [ÖNERİ] Kullanıcı isteğiyle gelen birden fazla video da tek Reels'e birleştirilmeli veya 60 dk arayla atılmalı (24.11 22:29 ve 22:31 iki Reels 2 dk arayla: ilk saatte 116 / 99 erişim). [VERİ, erken]
 - Günde 3–5 Reels yeterli; medya sektörü ortalaması haftada ~32 gönderi. Sayıyı değil kaliteyi artır. [KAYNAK: Dash Social]
 
 ## Keşfet'e (öneriye) uygunluk — ihlal etme
