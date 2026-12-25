@@ -654,10 +654,11 @@
      "Kocaeli 25 Aralık 2026 elektrik kesintisi: Darıca Kazım Karabekir ve Nenehatun 08.30-13.00; Kandıra Kocakaymas 09.00-16.00; Çayırova Emek 08.30-12.00.",
      "Kocaeli Radar: kesinti listesini kaydet, mahallesi listede olan birine gönder, takip et. Arıza bildirimi SEDAŞ 186."
     ],
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
+    "story_done": true,
+    "post_done": true,
+    "posted_at": "2026-12-25T08:34:00+03:00",
+    "media_id": "18193903963419547",
+    "story_media_id": "17922120687519445"
    },
    "note": "Haber videosu üretilmedi: 08:10 sonrası web-fetch izin onayı (PROVENANCE_REQUIRED) yanıtsız kaldığı için yeni haber sayfaları okunup doğrulanamadı."
   }
