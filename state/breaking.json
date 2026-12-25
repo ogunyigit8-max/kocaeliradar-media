@@ -3011,6 +3011,16 @@
    "topic": "Tarama: yeni A/B/C/D olayı yok (Grup 1-8 + genel/İzmit/deprem/kaza/yangın/uyarı/spor aramaları; sonuçlarda yalnızca seviye dışı/önceden görülen haberler: Çayırova'da uykusunda vurulan kişi cinayeti, şüpheli tutuklandı (asayiş, seviye dışı), Kartepe bariyere çarpan SUV (yaralı yok), adliye önü kavga, Körfez/Kocaeli otomobil yangını, '25 Aralık deprem oldu mu' listeleri (olay yok), deprem öngörü yorumları; M4+ deprem, okul tatili kararı, turuncu/kırmızı uyarı, uzun yol kapanması yok). Spor: 25.12'de takip edilen takımların Süper Lig/UEFA maçı yok; transfer haberleri söylenti. Savunma: yeni gelişme yok (SİPER haberleri eski). 11:xx: 0b/0c/0d/0e yok. Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-25",
+   "time": "12:40",
+   "topic": "Kartepe Derbent Mah. Eski Ömer Yalçın Caddesi'nde gece aydınlatma direğine çarpan otomobilin 21 yaşındaki sürücüsü hastanede hayatını kaybetti (DHA: Habertürk 11:59, sondakika.com 11:47; İHA: sondakika.com 11:51). 12:35 taraması: başka yeni A/C/D yok; 25.12'de takip edilen takımların Süper Lig/UEFA maçı yok. 0c: Derince göçük 12:33 paylaşıldı",
+   "level": "A",
+   "voice": "emre",
+   "sim": false,
+   "file": "v/2026-12-25-sondakika-kartepe-kaza.mp4",
+   "reel_posted_at": null
   }
  ]
 }
