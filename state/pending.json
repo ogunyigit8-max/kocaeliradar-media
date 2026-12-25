@@ -622,7 +622,7 @@
   {
    "date": "2026-12-25",
    "created_at": "2026-12-25T08:16:00+03:00",
-   "status": "scheduled",
+   "status": "published",
    "videos": [
     {
      "file": "v/2026-12-25-kesinti.mp4",
@@ -654,9 +654,12 @@
      "caption": "✈️ KAAN P1 havalandı: seri üretime esas ilk prototip ilk uçuşunu yaptı\nMilli Muharip Uçak KAAN'ın P1 prototipi 24 Aralık'ta ilk uçuşunu gerçekleştirdi; aktarılan bilgilere göre uçak Ankara semalarında yaklaşık 20 dakika havada kaldı.\nProgramın ilk uçuşunu P0 prototipi 2024'te yapmıştı. TUSAŞ'tan yapılan açıklamaya göre uçuş testleri sürecek.\nSizce KAAN'ın seri üretime geçişi ne zaman tamamlanır?\nKaynak: SSB Bülten, TRT Haber, Ensonhaber · 24 Aralık 2026\n\n#kocaeliradar #kaan #savunmasanayii #tusaş #kocaeli",
      "voice": "aylin",
      "sim": false,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-25T14:22:00+03:00",
+     "story_media_id": "18102622535655698",
+     "reel_media_id": "18127543024962739",
+     "note": "Kullanıcı isteğiyle 15:31 slotu beklenmeden paylaşıldı"
     }
    ],
    "carousel": {
