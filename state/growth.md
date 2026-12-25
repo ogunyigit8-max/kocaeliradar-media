@@ -133,3 +133,4 @@ Hepsi #kocaeli #kocaeliradar + ilçe ile başlar; ek etiketler:
 - Deneme Reels: API destekliyor (create_video_post trial_params). Haftada 1-2 sabah videosunda (son dakika DEĞİL) farklı açılışla deneme yapılabilir.
 - Collab: create_video_post/collaborators ile ilçe sayfaları davet edilebilir; davet edilecek hesap listesini kullanıcı onaylar.
 - Kullanıcı elle yapacak: TikTok/Facebook/YouTube hesapları, sabit gönderiler (kutlama + en iyi kesinti Reels'i), öne çıkanlar (Kesintiler, Son Dakika, Spor), Yayın Kanalı.
+- Savunma sanayii (kullanıcı 25.12.2026'da açıkça istedi ve onayladı): önemli savunma sanayii haberleri (KAAN, Baykar, ASELSAN, TUSAŞ, ROKETSAN, TÜBİTAK test/teslimatları) Kocaeli Radar'da günde 1-2 Reels (D seviyesi); 60 dk kuralı ve Kocaeli önceliği korunur. Kurallar: state/kaynaklar.md Grup 8. Büyüme analizi bu Reels'lerin erişim/atlama/paylaşımını ayrı izlesin.

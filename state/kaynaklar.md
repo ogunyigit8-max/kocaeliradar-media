@@ -32,6 +32,13 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 @cagdaskocaeligazetesi, @bugunkocaeli, @kocaeli.koz, @enkocaeli, @aydinlikkocaeli, @istekocaelicom, @kocaelimeydan
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
+## Grup 8: Savunma sanayii (kullanıcı 25.12.2026'da açıkça istedi ve onayladı)
+ssb.gov.tr, aa.com.tr (savunma-sanayisi), trthaber.com, tusas.com, aselsan.com, baykartech.com, roketsan.com.tr, tubitak.gov.tr (SAGE), msb.gov.tr, ssbulten.com.tr, defenceturk.net, savunmasanayist.com
+- KURAL (D seviyesi, kullanıcı kararı 25.12.2026: "günde 1-2 Reels", Kocaeli Radar hesabında): önemli savunma sanayii gelişmesi (ilk uçuş/test uçuşu, test atışı, envantere teslimat, büyük ihracat; KAAN, HÜRJET, KIZILELMA, TB3, ASELSAN/ROKETSAN/TÜBİTAK SAGE sistemleri, Gölcük Tersanesi gemileri) olduğunda günde EN FAZLA 2 Reels. Saatlik görev her çalışmada bu grubu da tarar (WebSearch, allowed_domains = Grup 8). Yalnızca 08:00-23:00; iki Reels arası 60 dk kuralı korunur; Kocaeli haberleri (A, B, sabah videoları, maç) her zaman önce gelir; D, B'nin günlük sınırına sayılmaz. breaking.json'a "level":"D". Kocaeli bağlantısı (Gölcük Tersanesi, Kocaeli'deki firma/OSB) varsa öne çıkar.
+- Doğrulama: en az 2 kaynak (mümkünse biri SSB, firma, AA veya TRT). Söylenti/sızıntı/"iddia" yok. Tarihleri karıştırma (ör. KAAN P0 ilk uçuşu 21.02.2024, P1 ilk uçuşu 24.12.2026).
+- Video: tools/news.py, category "RADAR SAVUNMA" (ekranda "KOCAELİ RADAR SAVUNMA"; "SAVUNMA SANAYİİ" yazma, "KOCAELİ SAVUNMA SANAYİİ" diye okunur). Gerçek fotoğraf/video/logo yok; anim calendar, megaphone, factory, ship. Caption ilk satır "✈️"/"🚀"/"⚓" + başlık; hashtag (en fazla 5): #kocaeliradar #savunmasanayii + konu (#kaan #baykar #aselsan #tusaş #roketsan) + #kocaeli.
+- Örnek: v/2026-12-25-kaan-p1-ilk-ucus.mp4 (KAAN P1 ilk uçuşu).
+
 ## Okunabilirlik (tarihli notlar; görevler ekler)
 - 24.12 00:35: okunabildi → sondakika.com/kocaeli (00:24 altbilgi, son haber 23.12 18:33), kocaelibarisgazetesi.com. Okunamadı (client_error) → kocaelihalkgazetesi.com.
 - 24.12 05:35: okunabildi → sondakika.com/kocaeli (05:31 altbilgi, son haber 23.12 18:33).
