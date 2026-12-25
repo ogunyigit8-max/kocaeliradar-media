@@ -33,7 +33,6 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - WebSearch ile "site:instagram.com <hesap>" veya hesap adı + "son dakika" ara. Burada görülen haberi Grup 1-6'daki bir siteden doğrulamadan PAYLAŞMA. Görselleri/videoları kullanma (telif).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 23.12 23:35: Bayat → bugunkocaeli.com.tr/sondakika-haberleri (önbellek 10:32, son 10:29), kocaelimeydan.com (akış 17:14).
 - 24.12 00:35: okunabildi → sondakika.com/kocaeli (00:24 altbilgi, son haber 23.12 18:33), kocaelibarisgazetesi.com. Okunamadı (client_error) → kocaelihalkgazetesi.com.
 - 24.12 05:35: okunabildi → sondakika.com/kocaeli (05:31 altbilgi, son haber 23.12 18:33).
 - 24.12 06:35: okunabildi → sondakika.com/kocaeli (06:30 altbilgi, son haber 23.12 18:33). Okunamadı (client_error) → kocaelihalkgazetesi.com, collector.com.tr.
@@ -48,3 +47,4 @@ aa.com.tr, dha.com.tr, iha.com.tr, yerel-haberler.haberturk.com, sabah.com.tr, h
 - 24.12 22:35: okunabildi → sondakika.com/kocaeli (22:26 altbilgi, son haber 18:43). Okunamadı (client_error) → kocaeligazetesi.com.tr/gundem.
 - 25.12 00:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 25.12 07:35: okunabildi → gzt.com (25.12 07:27 MGM sarı kod haberi), ozgunkocaeli.com.tr (eski 17.10 sayfası), liderhaber.com.tr.
+- 25.12 08:05 (sabah): okunabildi → kocaelitv.com.tr ve bugunkocaeli.com.tr (25.12 kesinti listesi), turkiyegazetesi.com.tr, haberler.com/kocaeli, bugunkocaeli.com.tr/sondakika-haberleri. Okunamadı (client_error) → kocaeligazetesi.com.tr, yenibolgegazetesi.com; bayat → gebzehaber.net (24.12 08:01), kocaelimeydan.com (24.12 19:33). ~08:10 sonrası web-fetch yine PROVENANCE_REQUIRED (izin onayı yanıtsız) → yeni sayfalar okunamadı.
