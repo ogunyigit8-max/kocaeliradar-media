@@ -630,12 +630,35 @@
      "caption": "⚡ Kocaeli elektrik kesintisi 25 Aralık: 4 ilçede, en uzun Gebze Cumhuriyet ve Mimar Sinan 8 saat\nGebze'de 9 mahallede (Cumhuriyet, Mimar Sinan, Gaziler, Cumaköy, Beylikbağı, Hürriyet, Ulus, Yavuz Selim, Mustafapaşa) gün içinde planlı kesinti var; Cumhuriyet ve Mimar Sinan'da 09.00-17.00.\nDarıca Kazım Karabekir ve Nenehatun 08.30-13.00, Çayırova Emek 08.30-12.00, Kandıra Kocakaymas 09.00-16.00.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ planlı kesinti listesi (Kocaeli TV, Bugün Kocaeli, Türkiye Gazetesi) · 25 Aralık 2026\n\n#kocaeli #kocaeliradar #gebze #elektrikkesintisi",
      "voice": "emre",
      "sim": true,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-25T08:03:30+03:00",
+     "story_media_id": "18179649097402470",
+     "reel_media_id": "18118930214155137"
     }
    ],
-   "carousel": null
+   "carousel": {
+    "dir": "c/2026-12-25-elektrik",
+    "slides": [
+     "c/2026-12-25-elektrik/01.jpg",
+     "c/2026-12-25-elektrik/02.jpg",
+     "c/2026-12-25-elektrik/03.jpg",
+     "c/2026-12-25-elektrik/04.jpg",
+     "c/2026-12-25-elektrik/05.jpg"
+    ],
+    "caption": "⚡ Kocaeli elektrik kesintisi 25 Aralık: 4 ilçede, en uzun Gebze Cumhuriyet ve Mimar Sinan 8 saat\nMahallen listede mi? Kaydır 👉\nGebze, Darıca, Kandıra ve Çayırova'da mahalle mahalle saatler.\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ planlı kesinti listesi (Kocaeli TV, Bugün Kocaeli, Türkiye Gazetesi) · 25 Aralık 2026\n\n#kocaeli #kocaeliradar #gebze #elektrikkesintisi",
+    "alt_texts": [
+     "Kocaeli 25 Aralık 2026 elektrik kesintisi: 4 ilçede planlı kesinti; Gebze, Darıca, Kandıra, Çayırova. En uzun Gebze Cumhuriyet ve Mimar Sinan'da 8 saat (09.00-17.00).",
+     "Kocaeli 25 Aralık 2026 elektrik kesintisi: özet. Gebze 9 mahalle 09.00-17.00; Darıca 2 mahalle 08.30-13.00; Kandıra 1 mahalle 09.00-16.00; Çayırova 1 mahalle 08.30-12.00.",
+     "Kocaeli 25 Aralık 2026 elektrik kesintisi: Gebze Cumhuriyet ve Mimar Sinan 09.00-17.00, Cumhuriyet ve Mimar Sinan 09.30-17.00, Gaziler 09.00-14.00, Beylikbağı, Hürriyet, Ulus ve Yavuz Selim 09.00-11.30, Cumaköy 13.00-16.00, Mustafapaşa 13.30-15.00.",
+     "Kocaeli 25 Aralık 2026 elektrik kesintisi: Darıca Kazım Karabekir ve Nenehatun 08.30-13.00; Kandıra Kocakaymas 09.00-16.00; Çayırova Emek 08.30-12.00.",
+     "Kocaeli Radar: kesinti listesini kaydet, mahallesi listede olan birine gönder, takip et. Arıza bildirimi SEDAŞ 186."
+    ],
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   }
   }
  ]
 }
