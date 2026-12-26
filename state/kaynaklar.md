@@ -56,7 +56,6 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 26.12 08:05 (sabah): okunabildi → bugunkocaeli.com.tr (26.12 kesinti listesi), sporx.com (26-27.12 kesinti), rayhaber.com (25.12 Dilovası yol), ozgunkocaeli.com.tr (hava), kocaelimeydan.com/sondakika. Okunamadı (client_error) → cagdaskocaeli.com.tr, kocaeligazetesi.com.tr, enkocaeli.com, seskocaeli.com.
 - 26.12 09:35: okunabildi → ulusal.com.tr (25.12 14:00 sarı kod: İzmir/Muğla/Antalya). Okunamadı (client_error) → kocaeligazetesi.com.tr.
 - 26.12 11:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 26.12 12:35: okunabildi → noktagazetesi.com.tr ve turkgun.com (26.12 maç programı: takip edilen takımların futbol maçı yok).
@@ -71,3 +70,4 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 26.12 21:35: sondakika.com/kocaeli önbelleği eski (27.10) geldi. Okunamadı (client_error) → kocaelikoz.com, istekocaeli.com.
 - 26.12 22:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 26.12 23:35: okunabildi → haberturk.com (DHA, 25.12 Kartepe kazası, önceden paylaşıldı).
+- 27.12 01:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı). Grup 10 allowed_domains araması proxy hatası (400) verdi; alan filtresiz arama çalıştı.
