@@ -8,6 +8,17 @@
 - Bir gün iki özel güne denk gelirse tek video yapılır; öncelik: dini bayram / milli bayram > kandil > diğer günler (ör. 8 Mart 2027: arefe yerine Kadınlar Günü; 19 Mayıs 2027: Kurban Bayramı 4. günü yerine 19 Mayıs).
 - A seviyesi bir felaket (büyük deprem, can kaybı) olduysa kutlama tonlu video paylaşılmaz; yerine sakin, saygılı kısa bir mesaj yapılır ya da ertelenir (bildirimde yaz).
 
+## Kaçırmama kuralı (kullanıcı 27.12.2026'da açıkça istedi: "hiçbir milli bayramı ve özel bayramı kaçırma, yeni yıla girerken güzel bir yeni yıl mesajı paylaş")
+- YENİ YIL: video 31.12 sabahı hazırlanır (ozelgun.json "ready"); 01.01 saat 00:00-00:05 arasında ONAY BEKLEMEDEN önce HİKÂYE, sonra REELS paylaşılır (yeni yıla girerken). Sabah 08:00'de tekrar paylaşılmaz. Ton: sıcak, umutlu, 12 ilçeye selam; havai fişek/ışık animasyonu.
+- YEDEK: saatlik görev her çalışmada ozelgun.json'u kontrol eder: (a) yarın özel gün var ama 20:00'ye kadar "ready" video yoksa kendisi üretir; (b) bugün özel gün var, video "ready" ama 10:00'a kadar paylaşılmadıysa hemen paylaşır (A felaket durumu hariç).
+- Milli bayramlar (23 Nisan, 19 Mayıs, 30 Ağustos, 29 Ekim), anma günleri ve dini bayramlar takvimde; hiçbiri atlanmaz.
+
+## Ramazan vakitleri (kullanıcı 27.12.2026'da açıkça istedi: "Ramazan'da akşam ezanı saatlerini paylaş")
+- Ramazan boyunca (2027: 08.02-08.03, ilk sahur 07.02'yi 08.02'ye bağlayan gece) her gün İzmit ve Gebze AKŞAM EZANI (iftar) saati paylaşılır; sahur (imsak) saati de eklenir. Saatler YALNIZCA Diyanet (namazvakitleri.diyanet.gov.tr / vakithesaplama.diyanet.gov.tr) verisinden, ikinci bir kaynakla (AA, TRT, Kocaeli Müftülüğü veya büyük haber sitesi) tutmalı; tutmazsa paylaşma.
+- Format: her gün 13:00-16:00 arası HİKÂYE (kapakta "İFTAR SAATİ" + İzmit saati büyük, Gebze ve imsak altta); haftada bir (Cuma) Reels olarak haftalık İzmit iftar/imsak tablosu. Ramazan'ın ilk günü ve Kadir Gecesi'nde özel gün videosu zaten var; o gün hikâye yine paylaşılır.
+- Ramazan Bayramı ve Kurban Bayramı sabahı: bayram namazı saati (İzmit, Gebze; Diyanet) bayramdan bir gün önce 18:00-21:00 arası hikâye + Reels olarak paylaşılır.
+- Seslendirmede saatler bütün okunur (18.12 → "on sekiz on iki", tools/tr_numbers.py).
+
 ## Ton ve içerik
 - KUTLAMA günleri: sıcak, samimi, içten; Kocaeli'ye ve 12 ilçeye dokunan bir cümle (ör. "İzmit'ten Gebze'ye tüm öğretmenlerimiz"). Abartısız, reklam kokmayan. Işık, konfeti, yumuşak renkler.
 - ANMA günleri (10 Kasım, 18 Mart, 15 Temmuz, 17 Ağustos): sakin, saygılı; konfeti/havai fişek YOK, koyu zemin, ağır ve yumuşak fon müziği. 17 Ağustos Kocaeli için çok önemli: kayıplarımızı rahmetle anma + "unutmadık" tonu.
@@ -37,6 +48,7 @@
 | 14.03.2027 | Pazar | Tıp Bayramı (sağlık çalışanlarına teşekkür) | kutlama |
 | 18.03.2027 | Perşembe | Çanakkale Zaferi ve Şehitleri Anma Günü | anma |
 | 23.04.2027 | Cuma | 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı | kutlama |
+| 01.05.2027 | Cumartesi | 1 Mayıs Emek ve Dayanışma Günü (siyasetsiz, emekçilere teşekkür) | kutlama |
 | 09.05.2027 | Pazar | Anneler Günü | kutlama |
 | 16.05.2027 | Pazar | Kurban Bayramı (1. gün) | dini |
 | 19.05.2027 | Çarşamba | 19 Mayıs Atatürk'ü Anma, Gençlik ve Spor Bayramı | kutlama |
