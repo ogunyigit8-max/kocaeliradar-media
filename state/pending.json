@@ -298,10 +298,11 @@
      "Kocaeli 26 Aralık 2026 elektrik kesintisi: Dilovası Hacı Akif 09.00-17.00; Kandıra Orhan 09.00-17.00; İzmit Karadenizliler, Yahya Kaptan, Yenişehir (bazı noktalar) 09.00-10.30.",
      "Kocaeli Radar: kesinti listesini kaydet, mahallesi listede olan birine gönder, takip et. Arıza bildirimi SEDAŞ 186."
     ],
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
+    "story_done": true,
+    "post_done": true,
+    "posted_at": "2026-12-26T08:34:46+03:00",
+    "media_id": "18140107240739271",
+    "story_media_id": "17896525353460305"
    }
   }
  ]
