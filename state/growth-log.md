@@ -378,3 +378,11 @@
 - Kod değişikliği yok (veri yok → destekleyen sinyal yok).
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://www.socialsamosa.com/socialthrowback/social-throwback-2026-instagram-updates-ai-creators-teen-safety-12937015
 **Bildirilen:** Windsor duraklaması sürüyor (10. gün) — kısa hatırlatma.
+
+## 2026-12-26 (Cmt, ~23:25 TSİ) — günlük analiz
+**Hesap:** VERİ ÇEKİLEMEDİ (16.12'den beri, 11. gün). Windsor.ai get_data yine "reads are paused … 3 accounts connected (instagram: 3), Free plan includes 1 account". Medya/hikâye/yorum verisi yok; son metrik 10.12.
+- Üretim: 26.12 tam gün çalıştı — 08:03 kesinti Reels'i (6 ilçe), 08:34 kesinti karuseli (Reels'ten ~31 dk sonra ✓), 12:3x Dilovası Çerkeşli kavşağı Reels'i (aralık ≥4 sa ✓), saatlik taramalar (yeni olay yok). Günde yalnız 2 Reels (hedef 3–5; 15:31/18:31/21:31 slotları boş — 24.12 ile aynı örüntü). Kesinti yok.
+- Algoritma: keywordseverywhere (güncelleme 19.12) 18.12 Mosseri girdisinden sonra yeni doğrulanmış değişiklik yok.
+- Kod değişikliği yok (veri yok → destekleyen sinyal yok).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/
+**Bildirilen:** Windsor duraklaması sürüyor (11. gün) — kısa hatırlatma.
