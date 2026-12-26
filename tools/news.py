@@ -1,4 +1,15 @@
-"""Kocaeli Radar haber videosu üretici (harita arka planlı, sesli anlatımlı, 1080x1920).
+"""Kocaeli Radar haber videosu üretici (1080x1920, sesli, fon müzikli).
+
+*** KULLANICI KARARI 27.12.2026: "Bundan sonraki tüm Reels'leri, tüm haberleri bu tarzda yap." ***
+Bu betik artık spec'i OTOMATİK olarak 3D SİNEMATİK videoya çevirir (tools/news3d/news3d.py; kurallar
+state/video-stili.md). Spec şeması aşağıdakiyle aynıdır; "sim" türleri 3D dünyayı seçer (crash/road -> gece
+yolu + kaza/trafik/kapanma canlandırması, fire -> sanayi yangını, rain/outage -> şehir, football -> stadyum,
+kategori RADAR SAVUNMA/TEKNOLOJİ/GÜNDEM -> stüdyo). İkinci ve sonraki sahnelerin "big"/"sub" yazısı ekranın
+ortasında bilgi kartı olur. Elle ayar için spec'e "3d": {"set": ..., "event": ..., "weather": ..., "location": ...}
+eklenebilir. Üretim ~0,85 sn/kare (25 sn'lik video ≈ 7-9 dk); bekle, iptal etme. 3D hata verirse aşağıdaki
+klasik harita videosu kendiliğinden üretilir. Kalite kontrol kareleri çıktının sonunda yazdırılır.
+
+Klasik (harita arka planlı) üretim açıklaması:
 
 Kullanım:  python3 tools/news.py haber.json
 haber.json:
@@ -635,6 +646,24 @@ def sim_layer(sc, tl, crop):
 
 
 def main(spec_path):
+    # KULLANICI KARARI 27.12.2026: tüm Reels/haber videoları 3D sinematik tarzda (tools/news3d) üretilir.
+    # Aynı spec otomatik 3D'ye çevrilir; 3D hata verirse aşağıdaki klasik harita videosu YEDEK olarak üretilir.
+    # Klasik çıktıyı zorlamak için: NEWS_LEGACY=1. Beyoğlu (RADAR_CITY=beyoglu) klasik kalır.
+    if os.environ.get("NEWS_LEGACY") != "1" and os.environ.get("RADAR_CITY", "kocaeli") == "kocaeli":
+        try:
+            sys.path.insert(0, os.path.join(HERE, "news3d"))
+            import news3d as _n3
+            S0 = json.load(open(spec_path, encoding="utf-8"))
+            sp3 = _n3.from_news_spec(S0)
+            p3 = spec_path + ".3d.json"
+            json.dump(sp3, open(p3, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            print("3D sinematik üretim (tools/news3d):", p3, flush=True)
+            _n3.main(p3)
+            return
+        except BaseException as e:  # noqa: BLE001 (SystemExit dahil)
+            if isinstance(e, KeyboardInterrupt):
+                raise
+            print("UYARI: 3D üretim başarısız, klasik videoya geçiliyor:", repr(e), flush=True)
     S = json.load(open(spec_path, encoding="utf-8"))
     root = os.path.dirname(HERE)
     out = os.path.join(root, S["out"]) if not os.path.isabs(S["out"]) else S["out"]
