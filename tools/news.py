@@ -6,7 +6,8 @@ state/video-stili.md). Spec şeması aşağıdakiyle aynıdır; "sim" türleri 3
 yolu + kaza/trafik/kapanma canlandırması, fire -> sanayi yangını, rain/outage -> şehir, football -> stadyum,
 kategori RADAR SAVUNMA/TEKNOLOJİ/GÜNDEM -> stüdyo). İkinci ve sonraki sahnelerin "big"/"sub" yazısı ekranın
 ortasında bilgi kartı olur. Elle ayar için spec'e "3d": {"set": ..., "event": ..., "weather": ..., "location": ...}
-eklenebilir. Üretim ~0,85 sn/kare (25 sn'lik video ≈ 7-9 dk); bekle, iptal etme. 3D hata verirse aşağıdaki
+eklenebilir. Üretim 25 sn'lik video için ≈ 4-9 dk sürer: Bash aracını MUTLAKA timeout 600000 ile çağır (varsayılan 2 dk yetmez)
+ya da arka planda çalıştırıp (`nohup ... > log &`) log'da "TAMAM" satırını bekle; iptal etme. 3D hata verirse aşağıdaki
 klasik harita videosu kendiliğinden üretilir. Kalite kontrol kareleri çıktının sonunda yazdırılır.
 
 Klasik (harita arka planlı) üretim açıklaması:
