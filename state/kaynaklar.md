@@ -40,7 +40,6 @@ ssb.gov.tr, aa.com.tr (savunma-sanayisi), trthaber.com, tusas.com, aselsan.com, 
 - Örnek: v/2026-12-25-kaan-p1-ilk-ucus.mp4 (KAAN P1 ilk uçuşu).
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 25.12 08:05 (sabah): okunabildi → kocaelitv.com.tr ve bugunkocaeli.com.tr (25.12 kesinti listesi), turkiyegazetesi.com.tr, haberler.com/kocaeli, bugunkocaeli.com.tr/sondakika-haberleri. Okunamadı (client_error) → kocaeligazetesi.com.tr, yenibolgegazetesi.com; bayat → gebzehaber.net (24.12 08:01), kocaelimeydan.com (24.12 19:33). ~08:10 sonrası web-fetch yine PROVENANCE_REQUIRED (izin onayı yanıtsız) → yeni sayfalar okunamadı.
 - 25.12 09:35: okunabildi → bugunkocaeli.com.tr (25.12 09:02 Kuzey Yan Yol araç arızası; Darıca yangını 24.11 tarihli), sporx.com (25.12 programı). Okunamadı (client_error) → istekocaeli.com.
 - 25.12 12:35: okunabildi → sondakika.com (Kartepe kazası İHA 11:51, DHA 11:47), haberturk.com (11:59). Okunamadı (client_error) → seskocaeli.com.
 - 25.12 13:35: okunabildi → noktagazetesi.com.tr (13:06 İzmit gaz kaçağı), ntvspor.net (önbellek 24.12). Okunamadı (client_error) → kocaeligazetesi.com.tr, cagdaskocaeli.com.tr, kocaelidenge.com.
@@ -55,3 +54,4 @@ ssb.gov.tr, aa.com.tr (savunma-sanayisi), trthaber.com, tusas.com, aselsan.com, 
 - 26.12 08:05 (sabah): okunabildi → bugunkocaeli.com.tr (26.12 kesinti listesi), sporx.com (26-27.12 kesinti), rayhaber.com (25.12 Dilovası yol), ozgunkocaeli.com.tr (hava), kocaelimeydan.com/sondakika. Okunamadı (client_error) → cagdaskocaeli.com.tr, kocaeligazetesi.com.tr, enkocaeli.com, seskocaeli.com.
 - 26.12 09:35: okunabildi → ulusal.com.tr (25.12 14:00 sarı kod: İzmir/Muğla/Antalya). Okunamadı (client_error) → kocaeligazetesi.com.tr.
 - 26.12 11:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
+- 26.12 12:35: okunabildi → noktagazetesi.com.tr ve turkgun.com (26.12 maç programı: takip edilen takımların futbol maçı yok).
