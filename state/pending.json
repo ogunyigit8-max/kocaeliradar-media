@@ -254,7 +254,7 @@
   {
    "date": "2026-12-26",
    "created_at": "2026-12-26T08:10:00+03:00",
-   "status": "scheduled",
+   "status": "published",
    "videos": [
     {
      "file": "v/2026-12-26-kesinti.mp4",
@@ -274,9 +274,11 @@
      "caption": "🚧 Dilovası'na 2 yol projesi: Çerkeşli kavşağı yenileniyor\nKocaeli Büyükşehir, Dilovası Çerkeşli'de Atatürk Bulvarı ile Valiler Bulvarı'nın birleştiği kavşağı yeniden düzenliyor; Modern Sanayi Sitesi'ne bağlantı yolu da yapılıyor.\nİki çalışmada toplam 13 bin ton asfalt, 750 metre yağmursuyu hattı ve 6 bin 600 metrekare kaldırım yapılacak. Bitiş tarihi henüz açıklanmadı.\nBu kavşaktan her gün geçiyor musunuz?\nBu güzergâhı kullanan birine gönder.\nKaynak: Kocaeli Büyükşehir Belediyesi (RayHaber) · 25 Aralık 2026\n\n#kocaeli #kocaeliradar #dilovası #kocaelibüyükşehir #kocaelihaber",
      "voice": "emre",
      "sim": false,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-26T12:34:38+03:00",
+     "story_media_id": "17957324535051221",
+     "reel_media_id": "18082413455741414"
     }
    ],
    "carousel": {
