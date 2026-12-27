@@ -56,7 +56,6 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 27.12 06:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 27.12 08:00 (sabah): okunabildi → gazetegebze.com.tr (27.12 kesinti listesi, tarihli), turkiyegazetesi.com.tr (kesinti), iha.com.tr, gebzeilkhaber.com, dha.com.tr, ntv.com.tr. Okunamadı (client_error) → ozgurkocaeli, kocaeligazetesi, bizimyaka, seskocaeli, cagdaskocaeli, yenibolgegazetesi.
 - 27.12 08:35: okunabildi → aa.com.tr, trthaber.com, csgb.gov.tr (asgari ücret PDF), haberturk.com (önbellek).
 - 27.12 09:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
@@ -71,3 +70,4 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 27.12 20:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 10 allowed_domains'li aramalar proxy 400 verdi, alan kısıtsız arama çalıştı.
 - 27.12 21:35: okunabildi → fotomac.com.tr (önbellek; 27.12 maç programı), sporx.com (21.12 Trabzonspor-Kocaelispor 11'ler).
 - 27.12 22:35: okunabildi → kocaelitv.com.tr (Erenler ev yangını), bugunkocaeli.com.tr (önbellek), sporx.com.
+- 27.12 23:35: okunabildi → kocaelibarisgazetesi.com (İHA, Erenler ev yangını). Okunamadı (client_error) → seskocaeli.com, istekocaeli.com.
