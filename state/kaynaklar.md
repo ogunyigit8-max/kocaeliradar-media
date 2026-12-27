@@ -56,7 +56,6 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 27.12 01:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı). Grup 10 allowed_domains araması proxy hatası (400) verdi; alan filtresiz arama çalıştı.
 - 27.12 02:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 27.12 03:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 27.12 04:35: okunabildi → cnnturk.com yerel (10.12 Körfez yağ fabrikası yangını). Okunamadı (client_error) → enkocaeli.com.
@@ -71,3 +70,4 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 27.12 15:35: Okunamadı → istekocaeli.com (ROBOTS_UNREACHABLE), seskocaeli.com, kocaelikoz.com (client_error).
 - 27.12 17:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 27.12 18:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
+- 27.12 19:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
