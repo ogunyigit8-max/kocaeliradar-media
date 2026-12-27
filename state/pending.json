@@ -306,6 +306,48 @@
     "media_id": "18140107240739271",
     "story_media_id": "17896525353460305"
    }
+  },
+  {
+   "date": "2026-12-27",
+   "created_at": "2026-12-27T08:13:15+03:00",
+   "status": "scheduled",
+   "videos": [
+    {
+     "file": "v/2026-12-27-kesinti.mp4",
+     "title": "27 Aralık: Şekerpınar'da kesinti, 5 ilçe, en uzun İzmit Sanayi 8 saat",
+     "caption": "⚡ Kocaeli elektrik kesintisi 27 Aralık: 5 ilçede, en uzun İzmit Sanayi 8 saat\nÇayırova'da 10 ayrı çalışma: Şekerpınar, Akse, Balçık, Barış ve Cumhuriyet'te 08.30-17.00 arası; Gebze Balçık 09.00-17.00.\nDarıca Beylikbağı ve Osmangazi 09.00-16.00 (Nenehatun, Sırasöğütler 09.00-10.00); İzmit Sanayi 09.00-17.00, Körfez Mahallesi 10.00-11.00; Dilovası Köseler 09.00-13.00.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ planlı kesinti listesi (Gazete Gebze, Türkiye Gazetesi) · 27 Aralık 2026\n\n#kocaeli #kocaeliradar #çayırova #elektrikkesintisi",
+     "voice": "aylin",
+     "sim": true,
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-27T08:13:15+03:00",
+     "media_id": "17909222229655852"
+    }
+   ],
+   "carousel": {
+    "dir": "c/2026-12-27-elektrik",
+    "slides": [
+     "c/2026-12-27-elektrik/01.jpg",
+     "c/2026-12-27-elektrik/02.jpg",
+     "c/2026-12-27-elektrik/03.jpg",
+     "c/2026-12-27-elektrik/04.jpg",
+     "c/2026-12-27-elektrik/05.jpg",
+     "c/2026-12-27-elektrik/06.jpg"
+    ],
+    "caption": "⚡ Kocaeli elektrik kesintisi 27 Aralık: 5 ilçede, en uzun İzmit Sanayi 8 saat\nMahallen listede mi? Kaydır 👉\nÇayırova, Gebze, Darıca, İzmit ve Dilovası'nda mahalle mahalle saatler.\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ planlı kesinti listesi (Gazete Gebze, Türkiye Gazetesi) · 27 Aralık 2026\n\n#kocaeli #kocaeliradar #çayırova #elektrikkesintisi",
+    "alt_texts": [
+     "Kocaeli 27 Aralık 2026 elektrik kesintisi: 5 ilçede planlı kesinti; Çayırova, Gebze, Darıca, İzmit, Dilovası. En uzun 8 saat: İzmit Sanayi Mahallesi (09.00-17.00).",
+     "Kocaeli 27 Aralık 2026 elektrik kesintisi özeti: Çayırova 5 mahalle 08.30-17.00; Gebze Balçık 09.00-17.00; Darıca 4 mahalle 09.00-16.00; İzmit 2 mahalle 09.00-17.00; Dilovası 2 mahalle 09.00-13.00.",
+     "Kocaeli 27 Aralık 2026 elektrik kesintisi: Çayırova Şekerpınar 08.30-16.00; Akse, Şekerpınar 09.00-11.00; Şekerpınar 09.00-11.30; Balçık, Barış 09.00-14.00; Şekerpınar 09.00-15.00; Şekerpınar 11.30-14.30; Cumhuriyet, Şekerpınar 15.00-17.00; Gebze Balçık 09.00-16.00, 10.00-12.00.",
+     "Kocaeli 27 Aralık 2026 elektrik kesintisi: Gebze Balçık 11.00-17.00, 12.00-14.00; Darıca Beylikbağı, Nenehatun, Osmangazi, Sırasöğütler 09.00-10.00; Beylikbağı, Osmangazi 09.00-16.00; İzmit Sanayi 09.00-17.00; Körfez 10.00-11.00; Dilovası Köseler, Organize 09.00-13.00.",
+     "Kocaeli 27 Aralık 2026 elektrik kesintisi: İzmit Sanayi 09.00-17.00, Körfez 10.00-11.00; Dilovası Köseler, Organize 09.00-13.00.",
+     "Kocaeli 27 Aralık 2026 elektrik kesintisi: listeyi kaydet, mahallesi listede olan birine gönder, Kocaeli Radar'ı takip et. Arıza bildirimi SEDAŞ 186."
+    ],
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   }
   }
  ]
 }

@@ -3322,6 +3322,13 @@
    "time": "07:35",
    "topic": "Tarama: yeni A/C olayı yok (0b/0c/0d/0e/0f: bekleyen iş yok, bugün/yarın özel gün yok; genel/İzmit/Gebze/deprem/kaza/yangın/uyarı/spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler: eski kar tatili haberleri, 27.12 planlı elektrik kesintisi (sabah görevi), deprem listeleri (M4+ yok); okul tatili, turuncu/kırmızı uyarı, uzun yol kapanması yok; spor: Süper Lig devre arası, takip edilen takımların bugün maçı yok; 07:xx B/D/E/F saat dışı, asgari ücret E videosu 08:00 sonrası). Video yapılmadı",
    "level": null
+  },
+  {
+   "date": "2026-12-27",
+   "time": "08:13",
+   "topic": "Sabah: 27.12 SEDAŞ planlı kesinti 5 ilçe (Çayırova Şekerpınar/Akse/Balçık/Barış/Cumhuriyet 10 çalışma 08.30-17.00, Gebze Balçık 09.00-17.00, Darıca Beylikbağı/Osmangazi 09.00-16.00, İzmit Sanayi 8 saat, Dilovası Köseler) kesinti Reels'i (açı: Şekerpınar önde) + karusel; sabah videoları: Gebze Gümrükönü kırmızı ışık sistemi Çayırova Keramik kavşağına taşındı (UKOME 25.12), Körfezray tünel kazısı %26 (14/54 km, İHA 26.12)",
+   "level": "sabah",
+   "reel_posted_at": "2026-12-27T08:13:15+03:00"
   }
  ]
 }
