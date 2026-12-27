@@ -56,7 +56,6 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 26.12 19:35: okunabildi → bugunkocaeli.com.tr (Darıca yangın 24.11, eski), sondakika.com/kocaeli (19:32 güncel liste). Okunamadı (client_error) → kocaelihalkgazetesi.com.
 - 26.12 20:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 26.12 21:35: sondakika.com/kocaeli önbelleği eski (27.10) geldi. Okunamadı (client_error) → kocaelikoz.com, istekocaeli.com.
 - 26.12 22:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
@@ -71,3 +70,4 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 27.12 09:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 27.12 10:35: okunabildi → ntv.com.tr, cnbce.com (GPT-6.3 Astra, 11-12.12 tarihli), mynet.com (önbellek).
 - 27.12 11:35: okunabildi → shiftdelete.net (Gemini Helium 18.12), donanimhaber.com (19.12), log.com.tr (Nemotron 4, 01.12). Okunamadı (client_error) → seskocaeli.com, collector.com.tr.
+- 27.12 12:35: okunabildi → noktagazetesi.com.tr (02.12 Gebze tır kazası, eski). Okunamadı (client_error) → mansethaber.com.
