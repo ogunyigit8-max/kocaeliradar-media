@@ -3448,6 +3448,13 @@
       "topic": "Tarama: yeni A/C olayı yok (0b/0c (slot dışı)/0d/0e/0f: bekleyen iş yok, bugün/yarın özel gün yok; Grup 1-6 + genel/deprem/kaza/yangın + spor aramaları; 00:xx yalnızca A/C sonuç; sonuçlarda yalnızca seviye dışı/önceden görülen haberler: İzmit Erenler ev yangını (önceden görüldü), seskocaeli 'bir işçi ölmüştü: o faciada kayıp 5'e yükseldi' (sayfa okunamadı, önceki günlere ait takip haberi, Kocaeli'de yeni olay işareti yok), lojistik deposu yangını (07.12, eski), Darıca boğulma tehlikesi geçiren gencin vefatı, AKUT martı kurtarma, Gölcük kayıp araması (eski); M4+ deprem, okul tatili, turuncu/kırmızı uyarı yok; spor: Süper Lig devre arası, takip edilen takımların bugün maçı yok). Video yapılmadı",
       "level": null,
       "reel_posted_at": null
+    },
+    {
+      "date": "2026-12-28",
+      "time": "01:35",
+      "topic": "Tarama: yeni A/C olayı yok (0b/0c (slot dışı)/0d/0e/0f: bekleyen iş yok, bugün/yarın özel gün yok; Grup 1-6 + genel/kaza/yangın/deprem + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler: Körfez Atalar yağ fabrikası tank söküm yangını (10.12, AA/CNN Türk, yaralı yok, söndürüldü; eski), soba yangını, Darıca boğulma tehlikesi geçiren gencin vefatı, AKUT martı kurtarma; enkocaeli ve Kandilli lst0 okunamadı; M4+ deprem, okul tatili, turuncu/kırmızı uyarı yok; spor: Süper Lig devre arası, takip edilen takımların bugün maçı yok; 01:xx B/D/E/F saat dışı). Video yapılmadı",
+      "level": null,
+      "reel_posted_at": null
     }
   ]
 }
