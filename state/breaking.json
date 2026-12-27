@@ -3353,6 +3353,12 @@
    "time": "10:35",
    "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b/0c (slot dışı)/0d/0e/0f: bekleyen iş yok, bugün/yarın özel gün yok; genel/İzmit/Gebze/deprem/kaza/yangın/uyarı + Grup 8/9/10 + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler: 27.12 planlı elektrik kesintileri (sabah görevi), İzmit toprak kayması müdahalesi (küçük), eski deprem tatili haberleri, savunmada SİPER/AKINCI eski testler, memur-emekli zammı henüz açıklanmadı; F adayı GPT-6.3 Astra doğrulandı ama 11-12.12 tarihli (NTV, CNBC-e), 24 saat kuralı dışında, yapılmadı; spor: Süper Lig devre arası, takip edilen takımların bugün maçı yok (kadın basketbol kupa finali kapsam dışı)). Video yapılmadı",
    "level": null
+  },
+  {
+   "date": "2026-12-27",
+   "time": "11:35",
+   "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b/0c (slot dışı)/0d/0e/0f: bekleyen iş yok, bugün/yarın özel gün yok; Grup 1-10 + genel/İzmit/kaza/uyarı + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler: seskocaeli 'Komşuda 3 araç birbirine girdi: 9 yaralı' (komşu il, Kocaeli değil; sayfa okunamadı), KMO tüneli araç yangını (19.12, eski), soba faciası (Mersin), 27.12 planlı kesintiler (sabah görevi), İzmit yılbaşı konseri (etkinlik), eski sarı kod uyarıları; savunmada yıl özetleri/eski testler; memur-emekli zammı henüz açıklanmadı; F adayları Gemini Helium (18-19.12), Nemotron 4 (01.12), GPT-6.3 Astra (11-12.12) 24 saat kuralı dışında; spor: Süper Lig devre arası, takip edilen takımların bugün maçı yok). Video yapılmadı",
+   "level": null
   }
  ]
 }
