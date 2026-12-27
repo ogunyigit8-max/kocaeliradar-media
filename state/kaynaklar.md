@@ -56,7 +56,6 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 26.12 13:35: okunabildi → ntvspor.net (21.12 transfer haberi), noktagazetesi.com.tr (21.12 Körfez yangını), korkusuz.com.tr (2023 eski haber), sondakika.com/kocaeli (13:30 liste). Okunamadı (client_error) → istekocaeli.com.
 - 26.12 14:35: sondakika.com/kocaeli önbelleği eski (27.10) geldi, güncel değil. Okunamadı (client_error) → istekocaeli.com.
 - 26.12 15:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 26.12 16:35: okunabildi → bugunkocaeli.com.tr (soba faciası URL'si siyasi habere açılıyor; olay Mersin'de). Okunamadı (client_error) → kocaelikoz.com.
@@ -71,3 +70,4 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 27.12 02:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 27.12 03:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 27.12 04:35: okunabildi → cnnturk.com yerel (10.12 Körfez yağ fabrikası yangını). Okunamadı (client_error) → enkocaeli.com.
+- 27.12 06:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
