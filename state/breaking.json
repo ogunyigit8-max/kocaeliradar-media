@@ -3365,6 +3365,13 @@
    "time": "12:35",
    "topic": "Tarama: yeni A/C olayı yok (0c: 12:34'te Çayırova kırmızı ışık sabah videosu paylaşıldı, bu saat yalnızca A/C; 0b/0d/0e/0f: bekleyen iş yok, bugün/yarın özel gün yok; Grup 1-10 + genel/kaza/spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler: Gebze tır altında kalan adam (02.12, eski), mansethaber '2 kişi hayatını kaybetti' (tarihsiz, okunamadı; diğer sonuçlar eski), Gebze'de görüntülenen yeni yerli otomobil (B adayı değil, seviye dışı), ziynet/polis dolandırıcılığı (asayiş), Gölcük kayıp araması (eski), EPDK serbest tüketici limiti (seviye dışı); savunma/yapay zekâda 24 saatte yeni resmi gelişme yok; spor: takip edilen takımların bugün maçı yok (kadın basketbol kupa finali kapsam dışı)). Video yapılmadı",
    "level": null
+  },
+  {
+   "date": "2026-12-27",
+   "time": "13:35",
+   "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b/0c (slot dışı)/0d/0e/0f: bekleyen iş yok, bugün/yarın özel gün yok; Grup 1-10 + genel/İzmit/kaza/yangın/uyarı + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler: 27.12 planlı elektrik kesintileri (sabah görevi), yağmur beklentisi (uyarı yok), seyir halinde yanan otomobil, istekocaeli tarihsiz yangın başlıkları, Gebze il olma (siyasi), Gölcük kızıl geyik; savunmada yıl özetleri/eski testler; memur-emekli zammı henüz açıklanmadı; F adayları Meta Muse Wonder (13.10), Qwen3.8-Max (03.08), GPT-6.3 Astra, Gemini Helium 24 saat kuralı dışında; spor: takip edilen takımların bugün Süper Lig/UEFA maçı yok (kadın basketbol kupa finali kapsam dışı)). Video yapılmadı",
+   "level": null,
+   "reel_posted_at": null
   }
  ]
 }
