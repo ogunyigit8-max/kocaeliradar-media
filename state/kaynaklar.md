@@ -56,8 +56,6 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 26.12 15:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
-- 26.12 16:35: okunabildi → bugunkocaeli.com.tr (soba faciası URL'si siyasi habere açılıyor; olay Mersin'de). Okunamadı (client_error) → kocaelikoz.com.
 - 26.12 17:35: Okunamadı (client_error) → enkocaeli.com ('64 kişi havada mahsur' haberi; aramayla olayın Uludağ/Bursa olduğu görüldü).
 - 26.12 18:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 26.12 19:35: okunabildi → bugunkocaeli.com.tr (Darıca yangın 24.11, eski), sondakika.com/kocaeli (19:32 güncel liste). Okunamadı (client_error) → kocaelihalkgazetesi.com.
@@ -72,3 +70,4 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 27.12 06:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 27.12 08:00 (sabah): okunabildi → gazetegebze.com.tr (27.12 kesinti listesi, tarihli), turkiyegazetesi.com.tr (kesinti), iha.com.tr, gebzeilkhaber.com, dha.com.tr, ntv.com.tr. Okunamadı (client_error) → ozgurkocaeli, kocaeligazetesi, bizimyaka, seskocaeli, cagdaskocaeli, yenibolgegazetesi.
 - 27.12 08:35: okunabildi → aa.com.tr, trthaber.com, csgb.gov.tr (asgari ücret PDF), haberturk.com (önbellek).
+- 27.12 09:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
