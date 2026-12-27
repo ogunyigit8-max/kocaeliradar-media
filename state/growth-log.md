@@ -386,3 +386,14 @@
 - Kod değişikliği yok (veri yok → destekleyen sinyal yok).
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/
 **Bildirilen:** Windsor duraklaması sürüyor (11. gün) — kısa hatırlatma.
+
+## 2026-12-27 (Paz, ~23:30 TSİ) — günlük analiz + haftalık özet (21–27.12)
+**Hesap:** VERİ ÇEKİLEMEDİ (16.12'den beri, 12. gün). Windsor.ai get_data yine "reads are paused … 3 accounts connected (instagram: 3), Free plan includes 1 account". Supermetrics instagram_profile_lookup: "TRIAL_EXPIRED … 30.11.2026" → rakip/kitle verisi de yok. Haftalık kitle güncellemesi yapılamadı; son metrik 10.12.
+- Üretim (hafta): 21.12 akşam döndükten sonra 22–27.12 kesintisiz; günde 2–4 Reels + her sabah kesinti karuseli (Reels'ten ~30 dk sonra ✓). 24 ve 26.12'de yalnız 2 Reels. 27.12: 08:13 kesinti (Şekerpınar/5 ilçe/en uzun İzmit sanayi 8 saat), ~09:17 2027 asgari ücret (E), 12:3x Çayırova kırmızı ışık kamerası, 15:3x Körfezray tünel → 4 Reels ✓.
+- Büyük değişiklik (kullanıcı kararı 27.12): tüm haber Reels'leri 3D sinematik (tools/news3d; news.py otomatik çeviriyor, klasik yedek).
+- 3D kalite kontrolü (bugünkü 4 video): hepsi -14,0 LUFS / tepe -3,0 dBFS ✓, 1080x1920 30 fps, süre 27,5–32,1 sn (kesinti 31,4 sn — eski kesinti Reels'leri 18–25 sn). İlk karede başlık ✓, "TEMSİLİ CANLANDIRMA" ✓. Bilgi kartında başlık kötü bölünüyor ("ÇAYIROVA: 10 / ÇALIŞMA"). Çayırova kırmızı ışık haberinin kaynağı 25.12 (2 günlük; tazelik kuralı).
+- Araştırma: keywordseverywhere (güncelleme 26.12, "No confirmed ranking change rolling out") — 19.12 sonrası yeni sıralama değişikliği yok; Meta 3. çeyrek: Instagram Reels'i dizi hâlinde sıralıyor; 02.12 AI etiketi erişimi düşürmüyor. Socialinsider (9,8 mn Reels, güncelleme 17.12): medyan izlenme 45–60 sn bandında en yüksek (10.374; 1–30 sn 4.700) — korelasyon, bizim veriyle (≤35 sn) çelişiyor; veri gelince test edilecek.
+- growth.md: tarih/durum, 3D notları (Hook: süre + kart bölünmesi; Keşfet: 3D stilize → AI etiketi gerekmez, TEMSİLİ etiket şart; Reels dizi sıralaması), 5 tekrar/eski satır budandı (133 satır).
+- Kod değişikliği yok (veri yok; news.py artık 3D'ye yönlendiriyor, news3d bu görevin dokunma kapsamı dışında).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://www.socialinsider.io/blog/instagram-reels-length/
+**Bildirilen:** Pazar haftalık özeti; Windsor duraklaması (12. gün) + Supermetrics denemesinin bitmiş olması (yeni); 3D kesinti Reels'i 31 sn → ≤25 sn önerisi; bilgi kartı satır bölünmesi.
