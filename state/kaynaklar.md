@@ -71,3 +71,4 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 27.12 04:35: okunabildi → cnnturk.com yerel (10.12 Körfez yağ fabrikası yangını). Okunamadı (client_error) → enkocaeli.com.
 - 27.12 06:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 27.12 08:00 (sabah): okunabildi → gazetegebze.com.tr (27.12 kesinti listesi, tarihli), turkiyegazetesi.com.tr (kesinti), iha.com.tr, gebzeilkhaber.com, dha.com.tr, ntv.com.tr. Okunamadı (client_error) → ozgurkocaeli, kocaeligazetesi, bizimyaka, seskocaeli, cagdaskocaeli, yenibolgegazetesi.
+- 27.12 08:35: okunabildi → aa.com.tr, trthaber.com, csgb.gov.tr (asgari ücret PDF), haberturk.com (önbellek).
