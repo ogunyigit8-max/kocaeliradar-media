@@ -3590,6 +3590,12 @@
       "time": "19:35",
       "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b: bekleyen iş yok; 0c (19:xx slot dışı)/0d/0e kapalı; 0f: bugün/yarın özel gün yok, 20:00 öncesi; asgari ücret 2027 zaten paylaşıldı; Grup 1-10 + genel/İzmit/okul tatili + spor aramaları; sonuçlarda yalnızca önceden görülen/seviye dışı haberler: Körfez kaza 1 yaralı, seyir halinde yanan otomobil, İzmit trafo alev aldı (kocaelitv video, tarih/kesinti bilgisi yok), Gölcük kayıp araması durduruldu (eski), Gebze il olma (siyaset); 29 Aralık Salı kar tatili listelerinde (CNN Türk) Kocaeli yok, Kocaeli tatil haberleri eski; sabah 'Pazartesi 29 Aralık' haberi 2025'e ait; memur-emekli zammı henüz açıklanmadı; savunmada haftalık bülten/eski testler; F adayları (Gemini Helium, GPT-6.3 Astra, Gemini 4 Neon, Amazon Ergo) önceden görüldü/24 saat dışı; spor: Kocaelispor Uğur Kaan Yıldız sözleşme uzatma (seviye dışı), takip edilen takımların bugün maçı yok). Video yapılmadı",
       "level": null
+    },
+    {
+      "date": "2026-12-28",
+      "time": "20:35",
+      "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b: bekleyen iş yok; 0c (20:xx slot dışı)/0d/0e kapalı; 0f: yarın (29.12) özel gün yok; asgari ücret 2027 zaten paylaşıldı; Grup 1-10 + genel/İzmit + spor aramaları; sonuçlarda yalnızca önceden görülen/seviye dışı haberler: Aksa Enerji santral satışı, seyir halinde yanan otomobil, Körfez kaza 1 yaralı, İzmit trafo alev aldı (eski video), Darıca boğulma vakası; Kocaeli'de M4+ deprem, okul tatili, turuncu/kırmızı uyarı yok; memur-emekli zammı henüz açıklanmadı; savunmada yıl sonu bülten/eski testler; F adayları (GPT-6.3 Astra vb.) önceden görüldü; Grup 10 alan adlı aramalar proxy 400 verdi, genel aramayla tarandı; spor: devre arası, takip edilen takımların bugün maçı yok). Video yapılmadı",
+      "level": null
     }
   ]
 }
