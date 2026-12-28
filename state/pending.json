@@ -377,7 +377,7 @@
   {
    "date": "2026-12-28",
    "created_at": "2026-12-28T08:10:18+03:00",
-   "status": "publishing",
+   "status": "published",
    "videos": [
     {
      "file": "v/2026-12-28-elektrik-kesintisi.mp4",
@@ -398,9 +398,11 @@
      "voice": "emre",
      "sim": true,
      "slot": "aksam",
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-28T22:59:20+03:00",
+     "story_media_id": "17894528664479256",
+     "reel_media_id": "18402678004165432"
     }
    ],
    "carousel": {
