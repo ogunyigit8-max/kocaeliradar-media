@@ -3620,6 +3620,12 @@
    "reel_posted_at": "2026-12-28T22:59:20+03:00",
    "story_media_id": "17894528664479256",
    "reel_media_id": "18402678004165432"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "23:35",
+   "topic": "Tarama: yeni A/C olayı yok (0b: bekleyen iş yok; 0c (23:xx slot dışı); 0d: 2000 takipçi Reels 23:30'da paylaşılmış, bu saat yalnızca A/C; 0e kapalı; 0f: yarın (29.12) özel gün yok; Grup 1-6 + genel/kaza/yangın/deprem + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler (Gebze derbi taraftar olayları, Körfez eski yangınlar, Türkiye Kupası eşleşmeleri); takip edilen takımların bugün futbol maçı yok). Video yapılmadı",
+   "level": null
   }
  ]
 }
