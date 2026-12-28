@@ -3632,6 +3632,12 @@
    "time": "00:35",
    "topic": "Tarama: yeni A/C olayı yok (0b: bekleyen iş yok; 0c slot dışı; 0d/0e kapalı; 0f: bugün (29.12) özel gün yok; Grup 1-6 + genel/kaza/yangın/deprem + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler (seyir halinde yanan otomobil, eski lojistik deposu yangını arşivleri, Gebze il olma, Gölcük kayıp araması durduruldu); Kocaeli'de M4+ deprem, okul tatili, turuncu/kırmızı uyarı yok; takip edilen takımların maçı yok (devre arası)). Video yapılmadı",
    "level": null
+  },
+  {
+   "date": "2026-12-29",
+   "time": "01:35",
+   "topic": "Tarama: yeni A/C olayı yok (0b: bekleyen iş yok; 0c slot dışı; 0d/0e kapalı (2000 kutlama auto_reply kapalı); 0f: bugün (29.12) özel gün yok; Grup 1-6 + genel/kaza/yangın/deprem + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler: Özgür Kocaeli 'Metal fabrikasındaki yangın söndürüldü' (Kayseri'ye ait ajans haberi, Kocaeli değil), Hakkâri eğitime ara (Kocaeli değil), seyir halinde yanan otomobil, Gebze il olma; Kocaeli'de M4+ deprem, okul tatili, turuncu/kırmızı uyarı yok; takip edilen takımların futbol maçı yok (devre arası)). Video yapılmadı",
+   "level": null
   }
  ]
 }
