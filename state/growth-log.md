@@ -397,3 +397,12 @@
 - Kod değişikliği yok (veri yok; news.py artık 3D'ye yönlendiriyor, news3d bu görevin dokunma kapsamı dışında).
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://www.socialinsider.io/blog/instagram-reels-length/
 **Bildirilen:** Pazar haftalık özeti; Windsor duraklaması (12. gün) + Supermetrics denemesinin bitmiş olması (yeni); 3D kesinti Reels'i 31 sn → ≤25 sn önerisi; bilgi kartı satır bölünmesi.
+
+## 2026-12-28 (Pzt, ~23:25 TSİ) — günlük analiz
+**Hesap:** VERİ ÇEKİLEMEDİ (16.12'den beri, 13. gün). Windsor.ai get_data yine "reads are paused … 3 accounts connected (instagram: 3), Free plan includes 1 account". Son metrik 10.12.
+- Takipçi: kullanıcı 28.12'de 2.000'i bildirdi (milestone.json; hikâye 23:04, kutlama Reels'i 29.12 10:05). 10.12 1.325 → +675/18 gün ≈ +37/gün → projeksiyonun üst bandı tuttu; growth.md'de yeni projeksiyon (TAHMİN): 3.000 ≈ 20–28.01.
+- Üretim: 08:14 kesinti Reels'i (Gebze 8 mahalle, Aylin — mahalle-sayısı açısı; 27.12 "en uzun" açısından farklı ✓), 08:51 karusel (~35 dk sonra ✓), saatlik taramalar (yeni olay yok), akşam görevi geç başladı (22:56) → ~22:59 yağmur/yılbaşı Reels'i. Günde yalnız 2 Reels (12:31/15:31/18:31 slotları boş; 24 ve 26.12 ile aynı örüntü).
+- Algoritma: keywordseverywhere (güncelleme 26.12): 19.12 sonrası yeni dated giriş yok; 18.12 Meta Muse ilgi verisi Reels/reklam (doğrulanmamış, ≥31 Mart) — bizi şimdilik etkilemez.
+- Kod değişikliği yok (veri yok → destekleyen sinyal yok).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/
+**Bildirilen:** 2.000 eşiği projeksiyonla kıyas + Windsor duraklaması (13. gün) + günde 2 Reels örüntüsü.

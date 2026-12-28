@@ -1,5 +1,5 @@
 # Kocaeli Radar — Büyüme Kuralları (güncel)
-Son güncelleme: 2026-12-27 (Pazar) gece (16–27.12: Windsor okuması duraklatıldı, Supermetrics denemesi 30.11'de bitti → metrik yok; son veri 10.12). Diğer görevler bu dosyayı okuyup uygular.
+Son güncelleme: 2026-12-28 (Pzt) gece (16–28.12: Windsor okuması duraklatıldı, Supermetrics denemesi 30.11'de bitti → metrik yok; son veri 10.12). Diğer görevler bu dosyayı okuyup uygular.
 Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KAYNAK] 3. taraf veri · [ÖNERİ] test edilecek.
 
 ## Durum ve hedef
@@ -9,7 +9,7 @@ Etiketler: [VERİ] kendi metriklerimiz · [META] Meta/Instagram kaynaklı · [KA
 - 4. ÜRETİM KESİNTİSİ: 18.12 ~20:35 → 21.12 ~20:42 hiç Kocaeli görevi çalışmadı (git'te commit yok; Beyoğlu da durdu). 21.12 akşam üretim döndü (yarın sağanak, Trabzonspor 0-1 Kocaelispor); 22–23.12 tam gün çalıştı (sabah kesinti Reels'i + karusel ~30 dk sonra, gün içi 2 yol/ulaşım Reels'i, saatlik taramalar). 4 kesintide ~16 gün kayıp → projeksiyonun alt bandı (Aralık sonu ~1.450–1.550) daha olası. [VERİ+TAHMİN]
 - Seyir: 15.11 ~107 → 22.11 846 → 02.12 1.122 → 09.12 1.298. Viral gün +90–270; normal aktif gün +30–80; paylaşımsız gün ~0. [VERİ]
 - Düzenli paylaşım ana kaldıraç: 2,1 mn gönderi analizinde haftada 3–5 gönderi 1–2'ye göre takipçi büyüme hızını ~2 kat, 10+ ~5 kat; gönderisiz haftalar hesabın kendi ortalamasının altında büyüyor (korelasyon). [KAYNAK: Buffer 2025]
-- Projeksiyon (TAHMİN, 09.12; 10.12 kontrol: üretim dönünce +27–33/gün, viral yok → alt banda yakın): 18 günde 2 kesinti (9 gün kayıp) → gerçekleşen ort. ~+10/gün. Kesintisiz günde 3–4 Reels + haftada 1 viral gün: ~+40/gün → Aralık sonu ~1.900–2.100, 2.000 ≈ 28.12–05.01. Kesintiler sürerse Aralık sonu ~1.450–1.550. [VERİ+TAHMİN]
+- 28.12: 2.000 takipçi (kullanıcı bildirdi; Windsor kapalı, otomatik doğrulanamadı). 10.12 1.325 → 28.12 2.000 = +675/18 gün ≈ +37/gün, 3. ve 4. kesintiye rağmen → projeksiyonun ÜST bandı gerçekleşti (2.000 ≈ 28.12–05.01 tahmini tuttu). Yeni projeksiyon (TAHMİN): kesintisiz +35–45/gün → 31.01 ~3.100–3.400, 3.000 ≈ 20–28.01; kesintiler sürerse ~2.600–2.800. [VERİ(kullanıcı)+TAHMİN]
 - 22–27.12 üretim KESİNTİSİZ (6 gün, günde 2–4 Reels + kesinti karuseli). 27.12'den itibaren tüm haber Reels'leri 3D sinematik (kullanıcı kararı, state/video-stili.md) → metrik gelince 3D öncesi/sonrası atlama ve erişimi kıyasla. [VERİ]
 - En iyi video: 21.11 08:01 kesinti Reels'i 28,7 bin erişim, 459 paylaşım; 03.12 08:08 kesinti 17,3 bin/388 paylaşım. Hedefler: ilk 3 sn atlama < %40, ort. izlenme ≥ 10 sn, paylaşım+kayıt/erişim ≥ %1. [VERİ]
 
