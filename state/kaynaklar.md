@@ -56,7 +56,6 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 27.12 21:35: okunabildi → fotomac.com.tr (önbellek; 27.12 maç programı), sporx.com (21.12 Trabzonspor-Kocaelispor 11'ler).
 - 27.12 22:35: okunabildi → kocaelitv.com.tr (Erenler ev yangını), bugunkocaeli.com.tr (önbellek), sporx.com.
 - 27.12 23:35: okunabildi → kocaelibarisgazetesi.com (İHA, Erenler ev yangını). Okunamadı (client_error) → seskocaeli.com, istekocaeli.com.
 - 28.12 00:35: Okunamadı (client_error) → seskocaeli.com, kocaelikoz.com.
@@ -71,3 +70,4 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 28.12 15:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 28.12 16:35: okunabildi → dha.com.tr (Darıca patlaması, 2025 arşivi). Okunamadı (client_error) → demokratkocaeli.com.
 - 28.12 18:35: okunabildi → donanimhaber.com (Claude 5.6, 22.12). Diğerleri yalnızca arama sonucu.
+- 28.12 19:35: okunabildi → sabah.com.tr (yalnızca liste sayfası). Okunamadı (client_error) → istekocaeli.com.
