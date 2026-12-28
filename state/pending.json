@@ -409,10 +409,11 @@
      "Kocaeli 28 Aralık 2026 elektrik kesintisi: Dilovası Agah Ateş, Hacı Akif 09.00-17.00; Cumhuriyet, Diliskelesi, Dilovası OSB 09.00-12.00; Diliskelesi, Muallimköy 13.00-16.00. İzmit Yahyakaptan, Yenişehir 11.00-13.00. Kandıra Kırkarmut (Ütük Mevkii) 09.00-17.00.",
      "Kocaeli 28 Aralık 2026 elektrik kesintisi: arıza bildirimi SEDAŞ 186. Gönder, kaydet, Kocaeli Radar'ı takip et."
     ],
-    "story_done": false,
-    "post_done": false,
-    "posted_at": null,
-    "media_id": null
+    "story_done": true,
+    "post_done": true,
+    "posted_at": "2026-12-28T08:51:43+03:00",
+    "media_id": "18235940923334516",
+    "story_media_id": "17963374518275287"
    },
    "note": "Bugün 24 saat içinde doğrulanmış, kayda değer başka yerel haber bulunamadı (yalnızca eski/seviye dışı veya okunamayan sayfalar); sayıyı doldurmak için zayıf haber seçilmedi."
   }
