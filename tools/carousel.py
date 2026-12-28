@@ -154,13 +154,13 @@ def summary_slide(spec, page, total):
     rh = min(118, (1180 - 320) // max(1, n))
     y = 320
     for g in gs:
-        cnt = count_names(g["items"])
+        cnt = g.get("count") or count_names(g["items"])  # "count": OSB/mevki gibi mahalle olmayan adlar sayılmasın
         hours = sorted({h for _, h in g["items"] if h})
         d.rectangle((MARGIN, y, CW - MARGIN, y + rh - 14), fill=PANEL)
         d.rectangle((MARGIN, y, MARGIN + 10, y + rh - 14), fill=YEL)
         cy = y + (rh - 14) / 2
         d.text((MARGIN + 34, cy), tr_upper(g["name"]), font=font(int(min(54, (rh - 14) * 0.62)), 700), fill=YEL, anchor="lm")
-        d.text((CW / 2 - 40, cy), f"{cnt} mahalle", font=font(int(min(42, (rh - 14) * 0.55)), 500), fill=WHITE, anchor="lm")
+        d.text((CW / 2 - 40, cy), g.get("count_label") or f"{cnt} mahalle", font=font(int(min(42, (rh - 14) * 0.55)), 500), fill=WHITE, anchor="lm")
         d.text((CW - MARGIN - 24, cy), span(hours),
                font=font(int(min(42, (rh - 14) * 0.55)), 600), fill=WHITE, anchor="rm")
         y += rh

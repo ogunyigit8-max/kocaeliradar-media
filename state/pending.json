@@ -373,6 +373,46 @@
     "media_id": "17925730323530381",
     "story_media_id": "18103513436392868"
    }
+  },
+  {
+   "date": "2026-12-28",
+   "created_at": "2026-12-28T08:10:18+03:00",
+   "status": "scheduled",
+   "videos": [
+    {
+     "file": "v/2026-12-28-elektrik-kesintisi.mp4",
+     "title": "28 Aralık: Gebze'de 8 mahallede elektrik kesintisi, 5 ilçe, en uzun Tatlıkuyu 8 saat",
+     "caption": "⚡ Kocaeli elektrik kesintisi 28 Aralık: 5 ilçede, Gebze'de 8 mahalle, en uzun Tatlıkuyu 8 saat\nGebze Tatlıkuyu 09.30-17.30, Gaziler 09.00-17.00; Hürriyet, Ulus ve Yavuz Selim 09.00-13.00.\nDilovası Agah Ateş ve Hacı Akif ile Kandıra Kırkarmut 09.00-17.00; Derince'de 8 mahalle 09.00-12.00, İzmit Yahyakaptan ve Yenişehir 11.00-13.00.\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ planlı kesinti listesi (Kocaeli TV, Özgün Kocaeli) · 28 Aralık 2026\n\n#kocaeli #kocaeliradar #gebze #elektrikkesintisi",
+     "voice": "aylin",
+     "sim": true,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
+    }
+   ],
+   "carousel": {
+    "dir": "c/2026-12-28-elektrik",
+    "slides": [
+     "c/2026-12-28-elektrik/01.jpg",
+     "c/2026-12-28-elektrik/02.jpg",
+     "c/2026-12-28-elektrik/03.jpg",
+     "c/2026-12-28-elektrik/04.jpg",
+     "c/2026-12-28-elektrik/05.jpg"
+    ],
+    "caption": "⚡ Kocaeli elektrik kesintisi 28 Aralık: 5 ilçede, en uzun Gebze Tatlıkuyu 8 saat\nMahallen listede mi? Kaydır 👉\nGebze, Derince, Dilovası, İzmit ve Kandıra'da mahalle mahalle saatler.\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ planlı kesinti listesi (Kocaeli TV, Özgün Kocaeli) · 28 Aralık 2026\n\n#kocaeli #kocaeliradar #gebze #elektrikkesintisi",
+    "alt_texts": [
+     "Kocaeli 28 Aralık 2026 elektrik kesintisi: 5 ilçede planlı kesinti; Gebze, Derince, Dilovası, İzmit, Kandıra. Gebze'de 8 mahalle, en uzun Gebze Tatlıkuyu 09.30-17.30.",
+     "Kocaeli 28 Aralık 2026 elektrik kesintisi özeti: Gebze 8 mahalle 09.00-17.30; Derince 8 mahalle 09.00-12.00; Dilovası 5 mahalle ve OSB 09.00-17.00; İzmit 2 mahalle 11.00-13.00; Kandıra 1 mahalle 09.00-17.00.",
+     "Kocaeli 28 Aralık 2026 elektrik kesintisi: Gebze Tatlıkuyu 09.30-17.30; Gaziler 09.00-17.00; Hürriyet, Ulus, Yavuz Selim 09.00-13.00; Sultan Orhan 09.00-12.00; Bağlarbaşı, Beylikbağı, Ulus 13.30-15.00. Derince Bulduk, Çavuşlu, Geredeli, Kaşıkçı, Kaynarca, Süverler, Tahtalı, Terziler 09.00-12.00.",
+     "Kocaeli 28 Aralık 2026 elektrik kesintisi: Dilovası Agah Ateş, Hacı Akif 09.00-17.00; Cumhuriyet, Diliskelesi, Dilovası OSB 09.00-12.00; Diliskelesi, Muallimköy 13.00-16.00. İzmit Yahyakaptan, Yenişehir 11.00-13.00. Kandıra Kırkarmut (Ütük Mevkii) 09.00-17.00.",
+     "Kocaeli 28 Aralık 2026 elektrik kesintisi: arıza bildirimi SEDAŞ 186. Gönder, kaydet, Kocaeli Radar'ı takip et."
+    ],
+    "story_done": false,
+    "post_done": false,
+    "posted_at": null,
+    "media_id": null
+   },
+   "note": "Bugün 24 saat içinde doğrulanmış, kayda değer başka yerel haber bulunamadı (yalnızca eski/seviye dışı veya okunamayan sayfalar); sayıyı doldurmak için zayıf haber seçilmedi."
   }
  ]
 }
