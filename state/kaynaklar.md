@@ -56,7 +56,6 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
-- 27.12 08:35: okunabildi → aa.com.tr, trthaber.com, csgb.gov.tr (asgari ücret PDF), haberturk.com (önbellek).
 - 27.12 09:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 27.12 10:35: okunabildi → ntv.com.tr, cnbce.com (GPT-6.3 Astra, 11-12.12 tarihli), mynet.com (önbellek).
 - 27.12 11:35: okunabildi → shiftdelete.net (Gemini Helium 18.12), donanimhaber.com (19.12), log.com.tr (Nemotron 4, 01.12). Okunamadı (client_error) → seskocaeli.com, collector.com.tr.
@@ -71,3 +70,4 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 27.12 22:35: okunabildi → kocaelitv.com.tr (Erenler ev yangını), bugunkocaeli.com.tr (önbellek), sporx.com.
 - 27.12 23:35: okunabildi → kocaelibarisgazetesi.com (İHA, Erenler ev yangını). Okunamadı (client_error) → seskocaeli.com, istekocaeli.com.
 - 28.12 00:35: Okunamadı (client_error) → seskocaeli.com, kocaelikoz.com.
+- 28.12 04:35: okunabildi → haberler.com, bugunkocaeli.com.tr, kocaelitv.com.tr.
