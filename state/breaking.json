@@ -3543,6 +3543,13 @@
    "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b: bekleyen iş yok; 0c 12:xx slotu: bugünkü batch tamamen paylaşılmış, sıradaki video yok; 0d/0e kapalı; 0f: bugün/yarın özel gün yok; asgari ücret 2027 zaten paylaşıldı; Grup 1-10 + genel/deprem/kaza + spor aramaları; sonuçlarda yalnızca seviye dışı/önceden görülen haberler: Körfez'de kaza 1 yaralı (seskocaeli, seviye dışı), 2027 ulaşım zammı (17.12 meclis kararı, daha önce sabah videosu yapıldı), kocaeligazetesi 'yeni yılda bekleyen zamlar' derlemesi (yeni karar değil), seyir halinde yanan otomobil, Gölcük kayıp araması durduruldu (eski); Kocaeli'de M4+ deprem, okul tatili, turuncu/kırmızı uyarı yok; memur-emekli zammı henüz açıklanmadı; savunmada günlük bülten/eski testler; F adayları (GPT-6.3 Astra, Gemini 4 Neon) 24 saat kuralı dışında; spor: Süper Lig devre arası, takip edilen takımların bugün maçı yok). Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-28",
+   "time": "13:35",
+   "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b/0c (slot dışı)/0d/0e/0f: bekleyen iş yok, bugün/yarın özel gün yok; asgari ücret 2027 zaten paylaşıldı; Grup 1-10 + genel/deprem/kaza/yangın + spor aramaları; sonuçlarda yalnızca seviye dışı/önceden görülen haberler: Kocaelispor Uğur Kaan Yıldız sözleşme uzatma (AA/Sözcü; büyük transfer değil, seviye dışı), Kocaeli'de GS-FB taraftar kavgası (haberler.com, asayiş/kadın basketbol finali), Kandıra tarım müdürü ataması, Körfez kaza 1 yaralı, Erenler ev yangını (önceden görüldü), Van depremi (Kocaeli dışı); memur-emekli zammı (Ocak 2027) henüz açıklanmadı; savunmada günlük bülten/eski testler (ŞAHİN-SOM-B1 önceden); F adayları GPT-Ada/Voyager (21.12), Qwen4-35B-A3B (04.12), Fable, Nemotron 4, GPT-6.3 Astra 24 saat kuralı dışında; spor: Süper Lig devre arası, takip edilen takımların bugün maçı yok). Video yapılmadı",
+   "level": null,
+   "reel_posted_at": null
   }
  ]
 }
