@@ -3626,6 +3626,12 @@
    "time": "23:35",
    "topic": "Tarama: yeni A/C olayı yok (0b: bekleyen iş yok; 0c (23:xx slot dışı); 0d: 2000 takipçi Reels 23:30'da paylaşılmış, bu saat yalnızca A/C; 0e kapalı; 0f: yarın (29.12) özel gün yok; Grup 1-6 + genel/kaza/yangın/deprem + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler (Gebze derbi taraftar olayları, Körfez eski yangınlar, Türkiye Kupası eşleşmeleri); takip edilen takımların bugün futbol maçı yok). Video yapılmadı",
    "level": null
+  },
+  {
+   "date": "2026-12-29",
+   "time": "00:35",
+   "topic": "Tarama: yeni A/C olayı yok (0b: bekleyen iş yok; 0c slot dışı; 0d/0e kapalı; 0f: bugün (29.12) özel gün yok; Grup 1-6 + genel/kaza/yangın/deprem + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler (seyir halinde yanan otomobil, eski lojistik deposu yangını arşivleri, Gebze il olma, Gölcük kayıp araması durduruldu); Kocaeli'de M4+ deprem, okul tatili, turuncu/kırmızı uyarı yok; takip edilen takımların maçı yok (devre arası)). Video yapılmadı",
+   "level": null
   }
  ]
 }
