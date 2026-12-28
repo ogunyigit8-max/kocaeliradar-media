@@ -416,7 +416,7 @@
     "story_media_id": "17963374518275287"
    },
    "note": "Bugün 24 saat içinde doğrulanmış, kayda değer başka yerel haber bulunamadı (yalnızca eski/seviye dışı veya okunamayan sayfalar); sayıyı doldurmak için zayıf haber seçilmedi.",
-   "aksam_note": "Akşam görevi 17:45 yerine 22:56'da başladı; 21:20 sınırı ve 21:31 paylaşım saati geçtiği için akşam videosu üretilmedi ve haber taraması yapılmadı."
+   "aksam_note": "Asıl akşam görevi 17:47'de tetiklendi ama depoya video veya not bırakmadı (nedeni bilinmiyor). 22:56'da oluşturulan ikinci (kopya) akşam görevi, 21:20 sınırı geçtiği için video üretmedi ve haber taraması yapmadı."
   }
  ]
 }
