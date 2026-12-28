@@ -1,13 +1,13 @@
 {
  "target": 2000,
  "file": "v/ozel-2000-takipci.mp4",
- "status": "scheduled",
+ "status": "published",
  "created": "2026-12-28",
  "caption": "🎉 Kocaeli Radar 2000 kişi oldu! Teşekkürler Kocaeli\nİzmit'ten Gebze'ye, Kandıra'dan Karamürsel'e 12 ilçede bizi takip eden herkese teşekkürler. Son dakika, kesintiler, yol durumu ve Kocaelispor: hepsini sizin için takip ediyoruz.\n\nEn çok hangi haberleri görmek istersin? Yorumlara yaz 👇\nBizi bir arkadaşına gönder, 3000'e birlikte gidelim.\n\n#kocaeli #kocaeliradar #kocaelihaber #izmit #gebze",
  "story_done": true,
- "reel_done": false,
- "posted_at": null,
- "note": "2000 bilgisini kullanıcı 28.12.2026'da verdi; Windsor okuması aynı gece açıldı ve 2.009 olarak doğrulandı. Hikâye 28.12 gece, Reels 29.12 10:05'te 28.12 akşam oturumunca paylaşılır; saatlik görev bu kaydı paylaşmaz. Spec: state/kutlama-2000.json.",
+ "reel_done": true,
+ "posted_at": "2026-12-28T23:30:30+03:00",
+ "note": "2000 bilgisini kullanıcı 28.12.2026'da verdi; Windsor okuması aynı gece açıldı ve 2.009 olarak doğrulandı. Hikâye 28.12 gece, Reels kullanıcının isteğiyle 28.12 ~23:30'da paylaşıldı. Spec: state/kutlama-2000.json.",
  "auto_reply": {
   "enabled": false
  },
@@ -24,5 +24,7 @@
  ],
  "story_media_id": "18120175664157894",
  "story_posted_at": "2026-12-28T23:04:40+03:00",
- "followers_at_creation": 2009
+ "followers_at_creation": 2009,
+ "reel_media_id": "18071837984632783",
+ "followers_at_post": 2009
 }
