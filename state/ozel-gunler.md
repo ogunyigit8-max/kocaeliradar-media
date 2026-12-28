@@ -64,3 +64,9 @@
 | 24.12.2027 | Cuma | Miraç Kandili | dini |
 
 Takvim bitmeden (Kasım 2027) sabah görevi 2028 tarihlerini güvenilir kaynaktan ekler.
+
+## Takipçi eşikleri (1000, 2000, 3000 ...)
+Kullanıcı 28.12.2026'da 2000 kutlamasının kaçırıldığını bildirdi; neden: saatlik görevin 0d adımı yalnızca 1000 için yazılmıştı. Bundan sonra:
+- 0d'de sabit "1000" yerine state/milestone.json'daki "target" geçerlidir (bildirim metninde de). Yalnızca status "ready" kaydı paylaşılır; "scheduled" ve "published" kayda dokunulmaz.
+- Paylaşılan her kutlamadan sonra sıradaki hedef target + 1000'dir. Son okunan takipçi sayısı hedefin 150 altına gelince video hazırlanır: tools/celebrate.py + state/kutlama-<hedef>.json (örnek: state/kutlama-2000.json), kalite kontrolü, milestone.json status "ready"; eski kayıt "history" listesine taşınır.
+- Takipçi sayısı okunamıyorsa (Windsor duraklatması) tahminle paylaşma.

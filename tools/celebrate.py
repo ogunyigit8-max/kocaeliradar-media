@@ -10,6 +10,7 @@ kutlama.json:
   "s2": {"wav": "...", "words": [...], "highlight": {"İZMİT": 100, ...}},   # 12 ilçe çipleri
   "s3": {"wav": "...", "words": [...], "cards": [["SON DAKİKA", 100], ...]}, # 4 hizmet kartı (ms)
   "s4": {"wav": "...", "words": [...], "goal_ms": 4800},                     # soru + sıradaki hedef çubuğu
+  "question": ["HANGİ HABERLERİ", "İSTERSİN?"], "question_size": 120,       # isteğe bağlı; yoksa city.WHERE_Q
   "outro_wav": "...",
   "finale": {"wavs": ["emre.wav", "aylin.wav"], "text": "Teşekkürler Kocaeli!"}   # iki spiker AYNI ANDA
 }
@@ -517,7 +518,7 @@ def main(spec):
     bg = make_bg(); rays = make_rays()
     spr = {"num": gold_text(C["number"], 330), "head": gold_text(C.get("headline", "KİŞİYİZ!"), 170),
            "ilce": gold_text(city.DISTRICTS_LABEL, 190), "724": gold_text("7/24", 200),
-           "q1": gold_text(city.WHERE_Q[0], 150), "q2": gold_text(city.WHERE_Q[1], 150), "kr": gold_text(city.BRAND, 110),
+           "q1": gold_text(C.get("question", city.WHERE_Q)[0], C.get("question_size", 150)), "q2": gold_text(C.get("question", city.WHERE_Q)[1], C.get("question_size", 150)), "kr": gold_text(city.BRAND, 110),
            "tes": gold_text("TEŞEKKÜRLER", 175)}
     kf = font(190, 700); kb = kf.getbbox(city.CITY + "!", stroke_width=6)
     ki = Image.new("RGBA", (kb[2] - kb[0] + 40, kb[3] - kb[1] + 40), (0, 0, 0, 0))
