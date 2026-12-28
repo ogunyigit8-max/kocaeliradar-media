@@ -7,7 +7,7 @@
  "story_done": true,
  "reel_done": false,
  "posted_at": null,
- "note": "2000 bilgisini kullanıcı 28.12.2026'da verdi (Windsor okuması kapalı, sayı otomatik doğrulanamadı). Hikâye 28.12 gece, Reels 29.12 10:05'te 28.12 akşam oturumunca paylaşılır; saatlik görev bu kaydı paylaşmaz. Spec: state/kutlama-2000.json.",
+ "note": "2000 bilgisini kullanıcı 28.12.2026'da verdi; Windsor okuması aynı gece açıldı ve 2.009 olarak doğrulandı. Hikâye 28.12 gece, Reels 29.12 10:05'te 28.12 akşam oturumunca paylaşılır; saatlik görev bu kaydı paylaşmaz. Spec: state/kutlama-2000.json.",
  "auto_reply": {
   "enabled": false
  },
@@ -23,5 +23,6 @@
   }
  ],
  "story_media_id": "18120175664157894",
- "story_posted_at": "2026-12-28T23:04:40+03:00"
+ "story_posted_at": "2026-12-28T23:04:40+03:00",
+ "followers_at_creation": 2009
 }
