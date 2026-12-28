@@ -377,7 +377,7 @@
   {
    "date": "2026-12-28",
    "created_at": "2026-12-28T08:10:18+03:00",
-   "status": "published",
+   "status": "publishing",
    "videos": [
     {
      "file": "v/2026-12-28-elektrik-kesintisi.mp4",
@@ -390,6 +390,17 @@
      "posted_at": "2026-12-28T08:19:35+03:00",
      "story_media_id": "18129825506297558",
      "reel_media_id": "18171524173530548"
+    },
+    {
+     "file": "v/2026-12-28-aksam-yagmur-yilbasi.mp4",
+     "title": "Kocaeli'de yarın 06.00'da yağmur, yılbaşı gecesi yağış yok",
+     "caption": "🌧️ Kocaeli'de yarın 06.00'da yağmur başlıyor, yılbaşı gecesi yağış yok\n29 Aralık Salı yağmurun sabah 06.00'dan akşam 18.00'e kadar sürmesi bekleniyor, tam işe ve okula gidiş saatinde. Sıcaklık 5 ile 10 derece arasında.\n31 Aralık ve 1 Ocak'ta yağış öngörülmüyor; 2 Ocak Cumartesi sıcaklık 17 dereceye çıkıyor. Tahminler değişebilir.\nSabah erken yola çıkacak birine gönder.\nGörseller temsilidir.\nKaynak: Meteoroloji Genel Müdürlüğü tahmini (Kocaeli Barış, Çağdaş Kocaeli) · 28 Aralık 2026\n\n#kocaeli #kocaeliradar #izmit #havadurumu #kocaelihavadurumu",
+     "voice": "emre",
+     "sim": true,
+     "slot": "aksam",
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
     }
    ],
    "carousel": {
@@ -416,7 +427,7 @@
     "story_media_id": "17963374518275287"
    },
    "note": "Bugün 24 saat içinde doğrulanmış, kayda değer başka yerel haber bulunamadı (yalnızca eski/seviye dışı veya okunamayan sayfalar); sayıyı doldurmak için zayıf haber seçilmedi.",
-   "aksam_note": "Asıl akşam görevi 17:47'de tetiklendi ama depoya video veya not bırakmadı (nedeni bilinmiyor). 22:56'da oluşturulan ikinci (kopya) akşam görevi, 21:20 sınırı geçtiği için video üretmedi ve haber taraması yapmadı."
+   "aksam_note": "17:47 akşam görevi iz bırakmadan yarıda kaldı; video kullanıcının isteğiyle sohbetten üretildi."
   }
  ]
 }

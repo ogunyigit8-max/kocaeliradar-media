@@ -3608,6 +3608,16 @@
    "time": "22:35",
    "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b: bekleyen iş yok; 0c (22:xx slot dışı)/0d/0e kapalı; 0f: yarın (29.12) özel gün yok; asgari ücret 2027 zaten paylaşıldı; Grup 1-6, 8, 9, 10 + spor aramaları; sonuçlarda yalnızca önceden görülen/seviye dışı haberler: Aksa Enerji santral satışı, seyir halinde yanan otomobil, Gölcük kayıp araması (eski), Gebze derbi taraftar olayları, savunma 2026 yıl değerlendirmeleri, memur-emekli zammı eski toplu sözleşme haberleri, F adayları önceden görüldü; takip edilen takımların bugün futbol maçı yok). Video yapılmadı",
    "level": null
+  },
+  {
+   "date": "2026-12-28",
+   "time": "22:57",
+   "topic": "aksam: 29.12 Salı yağmur 06.00-18.00, 5-10 derece; yılbaşı gecesi yağış yok; 2 Ocak 17 derece (MGM)",
+   "level": "aksam",
+   "voice": "emre",
+   "sim": true,
+   "file": "v/2026-12-28-aksam-yagmur-yilbasi.mp4",
+   "reel_posted_at": null
   }
  ]
 }
