@@ -70,3 +70,7 @@ Kullanıcı 28.12.2026'da 2000 kutlamasının kaçırıldığını bildirdi; ned
 - 0d'de sabit "1000" yerine state/milestone.json'daki "target" geçerlidir (bildirim metninde de). Yalnızca status "ready" kaydı paylaşılır; "scheduled" ve "published" kayda dokunulmaz.
 - Paylaşılan her kutlamadan sonra sıradaki hedef target + 1000'dir. Son okunan takipçi sayısı hedefin 150 altına gelince video hazırlanır: tools/celebrate.py + state/kutlama-<hedef>.json (örnek: state/kutlama-2000.json), kalite kontrolü, milestone.json status "ready"; eski kayıt "history" listesine taşınır.
 - Takipçi sayısı okunamıyorsa (Windsor duraklatması) tahminle paylaşma.
+
+## Yılbaşı özel tarzı (kullanıcı 28.12.2026'da "farklı bir tarz, en profesyonel" istedi)
+- Araç: tools/yilbasi/yilbasi.py (İzmit Saat Kulesi, tek kesintisiz çekim). Yalnızca 30.12 yılbaşı hava videosu ve 01.01.2027 yeni yıl mesajı için; diğer haberler 3D tarzda kalır.
+- 01.01.2027 yeni yıl videosu HAZIR (28.12'de üretildi, kalite kontrolü yapıldı; ozelgun.json "ready"). YENİDEN ÜRETME ve v/ temizliğinde SİLME; 00:00'da önce hikâye, sonra Reels paylaşılır.

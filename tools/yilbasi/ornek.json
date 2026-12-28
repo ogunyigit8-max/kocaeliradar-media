@@ -1,0 +1,61 @@
+{
+ "out": "../work/test/yb.mp4",
+ "source": "Kaynak: MGM tahmini (28 Aralık) · ÖN İZLEME",
+ "fisek_sahne": 3,
+ "scenes": [
+  {
+   "type": "kapak",
+   "title": [
+    "Yılbaşı gecesi",
+    "hava nasıl?"
+   ],
+   "sub": "31 ARALIK · KOCAELİ",
+   "h": 17.4,
+   "yer": "kule",
+   "wav": "/home/claude/work/tts/yb/s1.wav",
+   "narr": "Yılbaşı gecesi Kocaeli'de hava nasıl olacak? Saat saat bakalım."
+  },
+  {
+   "type": "saat",
+   "label": "31 ARALIK · PERŞEMBE",
+   "value": "2–15°",
+   "sub": "Parçalı bulutlu",
+   "note": "Yağış beklenmiyor",
+   "h": 21,
+   "yer": "yan",
+   "cloud": 0.4,
+   "wav": "/home/claude/work/tts/yb/s2.wav",
+   "narr": "Perşembe parçalı bulutlu; sıcaklık 2 ile 15 derece arasında, yağış beklenmiyor."
+  },
+  {
+   "type": "saat",
+   "label": "ZİRVE",
+   "value": "Kartepe",
+   "sub": "ÖRNEK SAHNE",
+   "note": "Tahmin 30 Aralık'ta eklenecek",
+   "h": 22.5,
+   "yer": "kartepe",
+   "snow": 0.8,
+   "cloud": 0.55,
+   "wav": "/home/claude/work/tts/yb/s3.wav",
+   "narr": "Geceyi Kartepe'de geçireceklere zirve tahmini de burada olacak."
+  },
+  {
+   "type": "saat",
+   "label": "GECE YARISI",
+   "value": "00.00",
+   "sub": "Yağış yok, hava soğuk",
+   "note": "Sıkı giyinin",
+   "h": 24,
+   "yer": "kule",
+   "cloud": 0.15,
+   "wav": "/home/claude/work/tts/yb/s4.wav",
+   "narr": "Ve gece yarısı: yeni yıla yağışsız giriyoruz. Ama hava soğuk, sıkı giyinin!"
+  }
+ ],
+ "outro_title": [
+  "Mutlu yıllar",
+  "Kocaeli"
+ ],
+ "outro_wav": "/home/claude/work/tts/yb/cta.wav"
+}

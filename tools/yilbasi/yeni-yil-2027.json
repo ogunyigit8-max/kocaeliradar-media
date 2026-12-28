@@ -1,0 +1,52 @@
+{
+ "out": "v/ozel-2027-01-01-yeni-yil.mp4",
+ "etiket": "1 OCAK 2027",
+ "fisek_sahne": [
+  0,
+  1
+ ],
+ "scenes": [
+  {
+   "type": "kapak",
+   "title": [
+    "Hoş geldin",
+    "2027"
+   ],
+   "sub": "MUTLU YILLAR KOCAELİ",
+   "h": 24,
+   "yer": "kule",
+   "cloud": 0.1,
+   "wav": "/home/claude/work/tts/ny/s1.wav",
+   "narr": "Saatler gece yarısını gösterdi. Hoş geldin 2027!"
+  },
+  {
+   "type": "saat",
+   "label": "12 İLÇE, TEK AİLE",
+   "value": "Kutlu olsun",
+   "sub": "İzmit'ten Gebze'ye",
+   "note": "Kandıra'dan Karamürsel'e",
+   "h": 24.02,
+   "yer": "yan",
+   "cloud": 0.1,
+   "wav": "/home/claude/work/tts/ny/s2.wav",
+   "narr": "İzmit'ten Gebze'ye, Kandıra'dan Karamürsel'e; 12 ilçemizin yeni yılı kutlu olsun."
+  },
+  {
+   "type": "saat",
+   "label": "YENİ YILDA",
+   "value": "Sağlık, huzur",
+   "sub": "Bereket ve güzel haberler",
+   "h": 24.05,
+   "yer": "kartepe",
+   "snow": 0.7,
+   "cloud": 0.3,
+   "wav": "/home/claude/work/tts/ny/s3.wav",
+   "narr": "Yeni yıl evlerinize sağlık, huzur ve bereket; hepimize güzel haberler getirsin."
+  }
+ ],
+ "outro_title": [
+  "Mutlu yıllar",
+  "Kocaeli"
+ ],
+ "outro_wav": "/home/claude/work/tts/ny/cta.wav"
+}
