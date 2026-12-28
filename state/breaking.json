@@ -3596,6 +3596,12 @@
       "time": "20:35",
       "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b: bekleyen iş yok; 0c (20:xx slot dışı)/0d/0e kapalı; 0f: yarın (29.12) özel gün yok; asgari ücret 2027 zaten paylaşıldı; Grup 1-10 + genel/İzmit + spor aramaları; sonuçlarda yalnızca önceden görülen/seviye dışı haberler: Aksa Enerji santral satışı, seyir halinde yanan otomobil, Körfez kaza 1 yaralı, İzmit trafo alev aldı (eski video), Darıca boğulma vakası; Kocaeli'de M4+ deprem, okul tatili, turuncu/kırmızı uyarı yok; memur-emekli zammı henüz açıklanmadı; savunmada yıl sonu bülten/eski testler; F adayları (GPT-6.3 Astra vb.) önceden görüldü; Grup 10 alan adlı aramalar proxy 400 verdi, genel aramayla tarandı; spor: devre arası, takip edilen takımların bugün maçı yok). Video yapılmadı",
       "level": null
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:35",
+      "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b: bekleyen iş yok; 0c 21:xx slotu: bugünkü batch tamamen paylaşılmış; 0d/0e kapalı; 0f: yarın (29.12) özel gün yok; asgari ücret 2027 zaten paylaşıldı; Grup 1-10 + genel/İzmit/okul tatili + spor aramaları; sonuçlarda yalnızca önceden görülen/seviye dışı haberler: Aksa Enerji santral satışı, seyir halinde yanan otomobil, Körfez kaza 1 yaralı, Gölcük kayıp araması durduruldu (eski), İzmit 2026 temizlik bilançosu, Gebze derbi taraftar olayları (asayiş), kar tatili haberleri eski (06.12); Kocaeli'de M4+ deprem, okul tatili, turuncu/kırmızı uyarı yok; memur-emekli zammı (Ocak 2027) henüz açıklanmadı; savunmada günlük bülten/eski testler; F adayları (GPT-6.3 Astra vb.) önceden görüldü; Grup 10 alan adlı arama proxy 400 verdi, genel aramayla tarandı; spor: kadın basketbol GS-FB meşale olayı (kapsam dışı), takip edilen takımların bugün futbol maçı yok). Video yapılmadı",
+      "level": null
     }
   ]
 }
