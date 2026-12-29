@@ -3656,6 +3656,12 @@
    "time": "04:35",
    "topic": "Tarama: yeni A/C olayı yok (0b: bekleyen iş yok; 0c slot dışı; 0d/0e kapalı; 0f: bugün (29.12) özel gün yok; Grup 1-6 + genel/kaza/yangın/deprem + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler (Trabzonspor 0-1 Kocaelispor eski, Kütahya M3.1 ve Akdeniz depremleri Kocaeli dışı); Kocaeli'de M4+ deprem, okul tatili, turuncu/kırmızı uyarı yok; takip edilen takımların futbol maçı yok (devre arası)). Video yapılmadı",
    "level": null
+  },
+  {
+   "date": "2026-12-29",
+   "time": "05:35",
+   "topic": "Tarama: yeni A/C olayı yok (0b: bekleyen iş yok; 0c slot dışı; 0d/0e kapalı; 0f: bugün (29.12) özel gün yok; genel/deprem/kaza/yangın/okul tatili + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler: İzmit doğalgaz kutusu patlaması (13.04.2026, can kaybı yok), Gebze ev yangını (23.12, yaralı yok), eski kar tatili haberleri; Kocaeli'de M4+ deprem, okul tatili, turuncu/kırmızı uyarı yok; takip edilen takımların futbol maçı yok (devre arası)). Video yapılmadı",
+   "level": null
   }
  ]
 }
