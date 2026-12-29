@@ -3780,6 +3780,15 @@
       "file": "v/2026-12-29-aksam-hat-41b.mp4",
       "voice": "emre",
       "sim": false
+    },
+    {
+      "date": "2026-12-29",
+      "time": "18:25",
+      "level": "aksam",
+      "topic": "Akşam videosu (planlı, 21:31): 1 Ocak 2027 taksi ve vapur zammı: taksi kısa mesafe 200→250 TL, açılış ve km 55→65 TL, vapur tam 50,50→60,50 TL; kısa hatırlatma otobüs 50, tramvay 43 TL (Büyükşehir Meclisi 17.12; Nokta ve Bugün Kocaeli 29.12, Özgün Kocaeli 18.12)",
+      "file": "v/2026-12-29-aksam-taksi-vapur-zam.mp4",
+      "voice": "aylin",
+      "sim": false
     }
   ]
 }
