@@ -3830,6 +3830,13 @@
    "topic": "Tarama: yeni A/C olayı yok (0b: bekleyen iş yok; 0c 23:xx slot dışı, 29.12 batch tamamlandı; 0d yayımlandı (sıradaki hedef 3000, takipçi ~2.273), 0e kapalı; 0f: yarın (30.12) özel gün yok, 01.01 yeni yıl videosu ready; 23:00 sonrası olduğundan yalnızca A/C değerlendirildi; genel/İzmit/Gebze/deprem/uyarı/okul tatili + spor aramaları: yalnızca eski/seviye dışı haberler (D-100 İzmit arızalı araç kazası önceden görüldü; İzmit'te ev yangını ve Gebze elektrikli araç yangını, yaralı yok; Kocaelitv 29.12 20:30: 30.12 için Kocaeli'de kar tatili kararı yok); takip edilen takımların bugün maçı yok). Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-30",
+   "time": "00:35",
+   "topic": "Tarama: yeni A/C olayı yok (gece; 0b bekleyen iş yok; 0c slot dışı; 0d yayımlandı, 0e kapalı; 0f: bugün (30.12) özel gün yok, 01.01 yeni yıl videosu ready; genel/deprem/kaza-yangın/okul tatili + spor aramaları: yalnızca eski haberler (Gebze doğal gaz patlaması 1 ölü 7 yaralı - eski DHA haberi; eski kar tatili başlıkları); takip edilen takımların maçı yok (devre arası)). Video yapılmadı",
+   "level": null,
+   "reel_posted_at": null
   }
  ]
 }
