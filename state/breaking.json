@@ -3737,6 +3737,13 @@
    "topic": "Tarama: yeni A/C olayı yok (0b: bekleyen iş yok; 0c: Kocaelikart vize videosu 12:34'te paylaşıldı (hikâye 18002467437105677, Reels 18184712899488336), bu saat yalnızca A ve C sonuç paylaşılabilir; 0d/0e kapalı; 0f: bugün özel gün yok; genel/kaza/yangın/deprem/uyarı + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler: Darıca 4 katlı bina yangını (20.08.2026, yaralı yok), Kayseri ve Ege depremleri (Kocaeli dışı), SEDAŞ kesinti listeleri, Valilik yılbaşı tedbirleri (15:31 slotunda), eski okul tatili haberleri; takip edilen takımların futbol maçı yok (devre arası)). Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:35",
+   "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b: bekleyen iş yok; 0c slot dışı (sıradaki: yılbaşı tedbirleri 15:31); 0d/0e kapalı; 0f: bugün özel gün yok; Grup 1-9 + genel/İzmit/deprem/kaza/yol + spor aramaları; sonuçlarda yalnızca seviye dışı/eski haberler: Çayırova cinayet soruşturması (asayiş), Körfez'de fabrikada çalışanın ölü bulunması (tekil, asayiş), eski D-100 kaza başlıkları, eski kar tatili; M4+ deprem, okul tatili, turuncu/kırmızı uyarı, uzun yol kapanması yok; spor: takip edilen takımların bugün Süper Lig/UEFA maçı yok; savunmada yeni resmi gelişme yok; F adayları (GPT-6.3 Astra 11-12.12, Ling-3.3-Flash) 24 saat/resmî büyük duyuru kuralı dışında; Grup 10 alan adlı arama proxy 400). Video yapılmadı",
+   "level": null,
+   "reel_posted_at": null
   }
  ]
 }
