@@ -3677,12 +3677,13 @@
   },
   {
    "date": "2026-12-29",
-   "time": "08:12",
+   "time": "08:23",
    "level": "sabah",
    "topic": "Sabah: 29.12 SEDAŞ planlı kesinti 4 ilçe (İzmit 19 mahalle 09.00-17.00: Akpınar/Arızlı/Kocatepe/Yeni vb.; Kandıra 13 mahalle 09.00-17.00; Gebze Gaziler 09.00-17.00, Tatlıkuyu 09.30-16.00, Arapçeşme/İnönü 09.00-13.00; Dilovası Hacı Akif/Orhangazi/Turgut Özal/Mimar Sinan) + karusel. Başlık açısı: 'İzmit'te 8 saat' (en uzun + yer)",
    "file": "v/2026-12-29-kesinti.mp4",
    "voice": "aylin",
-   "sim": true
+   "sim": true,
+   "reel_posted_at": "2026-12-29T08:23:29+03:00"
   },
   {
    "date": "2026-12-29",
