@@ -64,6 +64,7 @@ import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
 import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
 import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {konular} from './konular.js';
 await document.fonts.load('700 60px Osw');const SP=window.SPEC;const W=1080,H=1920;
 const R=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true});
 R.setSize(W,H,false);R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.45;
@@ -179,7 +180,7 @@ function lampPost(x,z,side,real,col=0xffa04a){const g=new THREE.Group();const pm
   g.position.set(x,0,z);S.add(g);return g}
 // hava durumu: yağmur / kar (kameraya bağlı)
 let weatherUpd=()=>{};
-function setupWeather(){const w=SP.weather||{};
+function setupWeather(w=SP.weather||{}){weatherUpd=()=>{};
   if(w.rain||w.flood){const RN=9000,rp=new Float32Array(RN*6),rb=[];for(let i=0;i<RN;i++)rb.push([rnd()*90-45,rnd()*50,rnd()*90-45,rnd()]);
     const rg=new THREE.BufferGeometry();rg.setAttribute('position',new THREE.BufferAttribute(rp,3));
     const rmat=new THREE.LineBasicMaterial({color:0xaabbd6,transparent:true,opacity:w.storm?.42:.32,fog:false});const ls=new THREE.LineSegments(rg,rmat);const baseOp=rmat.opacity;ls.frustumCulled=false;S.add(ls);
@@ -470,13 +471,42 @@ function buildStudio(){
   return {update,shots,order:['hero','low','orbit','top']}}
 // ================= ZAMAN ÇİZELGESİ =================
 const setName=SP.set||'city';
-if(setName==='stadium'||setName==='studio'){R.toneMappingExposure=1.15;SP.bloom=SP.bloom||.55}
-const SET=({road:buildRoad,fire:buildFire,city:buildCity,stadium:buildStadium,studio:buildStudio}[setName]||buildCity)();
-setupWeather();
+const SETS={road:buildRoad,fire:buildFire,city:buildCity,stadium:buildStadium,studio:buildStudio};
+// Sahne başına ayrı mekân: scene.gorsel = konular.js'teki konu ya da aşağıdaki eski dünyalardan biri
+const ESKI={kaza:['road',{event:{type:'crash'}}],trafik:['road',{event:{type:'traffic'}}],yolkapali:['road',{event:{type:'closed'}}],yangin:['fire',{}],sehir:['city',{event:{type:'none'}}],stadyum:['stadium',{}],savunma:['studio',{variant:'defense'}],yapayzeka:['studio',{variant:'ai'}],set:[setName,{}]};
+const KT=konular({THREE,std,glow,textTex,vehicle,police,ambulance,firetruck,rnd,ease,clamp,SP,SOFT});
+const GOK={day:[[.80,.88,.95],[.42,.64,.88],[.16,.38,.70],0xcddbe8,.0032],aksam:[[.98,.62,.38],[.50,.42,.60],[.12,.18,.38],0xa98d8c,.0045],firtina:[[.42,.48,.55],[.25,.30,.37],[.12,.15,.20],0x59636f,.014],karli:[[.86,.90,.95],[.62,.72,.84],[.36,.48,.66],0xd3dde8,.007],gece:[[.20,.20,.34],[.06,.09,.20],[.012,.02,.06],0x131a2c,.008]};
+const ISIK={day:[0xe6f0ff,0x8a8474,1.0,0xfff0d6,3.0,.45],aksam:[0xc8b8d8,0x6a5648,.9,0xffb070,2.4,.35],firtina:[0xb4c4d8,0x404448,1.3,0xc4d2e6,.7,.35],karli:[0xeaf2ff,0xb8c4d4,.9,0xfff2e0,1.9,.4],gece:[0x6a80bc,0x22212a,.6,0x9ab0ff,.4,.14],oda:[0xfff4e6,0x8a7a68,.8,0xffe8cc,2.3,.85],ic:[0xc8d0dc,0x5a5248,.7,0xffffff,.25,.25]};
+function buildKonu(tip,o){const w=KT[tip](S,o);const K=KT._k[tip]||1.35;w.shots=w.shots.map(q=>[q[0]*K,q[1]*K,q[7]+(q[2]-q[7])*K,q[7]+(q[3]-q[7])*K,...q.slice(4)].map((v,i)=>(i===2||i===3)?Math.max(v,Math.min(q[i],1)):v));const sk=w.sky||'day',q=GOK[sk],L=ISIK[sk];S.environmentIntensity=L[5];
+  if(q){S.fog=new THREE.FogExp2(q[3],q[4]);S.background=new THREE.Color(q[3]);const v=a=>new THREE.Vector3(...a);
+    const sky=new THREE.Mesh(new THREE.SphereGeometry(1500,32,20),new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,fog:false,uniforms:{a:{value:v(q[0])},b:{value:v(q[1])},c:{value:v(q[2])},k:{value:sk==='gece'?.12:sk==='firtina'?.5:.85},n:{value:sk==='gece'?1:0}},vertexShader:'varying vec3 p;void main(){p=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+     fragmentShader:`varying vec3 p;uniform vec3 a,b,c;uniform float k,n;float h(vec2 q){return fract(sin(dot(q,vec2(127.1,311.7)))*43758.5453);}float ns(vec2 q){vec2 i=floor(q),f=fract(q);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+      void main(){float y=max(p.y,0.);vec3 col=mix(a,b,smoothstep(0.,.25,y));col=mix(col,c,smoothstep(.2,.9,y));vec2 q=p.xz/(y+.18)*1.6;float f=ns(q)*.5+ns(q*2.1)*.25+ns(q*4.3)*.13+ns(q*8.7)*.07;float cl=smoothstep(.48,.78,f)*k*smoothstep(.02,.2,p.y);col=mix(col,mix(a,vec3(1.),.6)*(1.-n*.75),cl);if(n>.5)col+=step(.9985,h(floor(p.xy*420.)))*smoothstep(.1,.4,p.y)*.7;gl_FragColor=vec4(col,1.);}`}));sky.userData.sky=true;S.add(sky)}
+  else{S.fog=new THREE.FogExp2(sk==='ic'?0x14161a:0x2a2622,sk==='ic'?.02:.012);
+    if(sk==='oda'){S.background=new THREE.Color(0x4a423a);const c=document.createElement('canvas');c.width=256;c.height=512;const x=c.getContext('2d');const tn=[['#cfe0ee','#7d95ab','#3d4a5a'],['#f2dcc0','#b08a68','#4c3a30'],['#d6e8da','#7f9f8c','#384a42']][(o.ton||0)%3];const gr=x.createLinearGradient(0,0,0,512);tn.forEach((k,i)=>gr.addColorStop([.05,.5,1][i],k));x.fillStyle=gr;x.fillRect(0,0,256,512);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;const bg=new THREE.Mesh(new THREE.CylinderGeometry(26,26,40,40,1,true),new THREE.MeshBasicMaterial({map:t,side:THREE.BackSide,fog:false,color:0xd0d0d0}));bg.position.y=6;bg.userData.sky=true;S.add(bg);
+      const yer=new THREE.Mesh(new THREE.CircleGeometry(26,40),std(0x57493c,.7,.05));yer.rotation.x=-Math.PI/2;yer.position.y=-.32;S.add(yer)}else S.background=new THREE.Color(0x0c0d10)}
+  S.add(new THREE.HemisphereLight(L[0],L[1],L[2]));const sh=w.shots[(o.v||0)%w.shots.length];const R0=Math.max(...w.shots.map(q=>q[0]));const sun=new THREE.DirectionalLight(L[3],L[4]);const d=Math.min(R0*1.1,60);sun.position.set(-d*.7+sh[6],d*1.35,d*.95+sh[8]);sun.target.position.set(sh[6],0,sh[8]);sun.castShadow=sk!=='ic';sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-d,right:d,top:d,bottom:-d,near:.1,far:d*5});sun.shadow.bias=-.0006;sun.shadow.normalBias=d*.0015;sun.shadow.radius=3;S.add(sun);S.add(sun.target);
+  let wu=()=>{};if(w.weather){const e=weatherUpd;setupWeather({[w.weather]:true,storm:w.weather==='rain'&&!!(SP.weather&&SP.weather.storm)});wu=weatherUpd;weatherUpd=e}
+  return {konu:true,up:w.up,wu,shots:w.shots,golge:true,ofs:KT._ofs[tip],exp:w.exp||{day:1.0,aksam:1.05,firtina:1.05,karli:.92,gece:1.35,oda:1.0,ic:1.25}[sk],bl:w.bl||{gece:[.35,.95],aksam:[.3,.95],ic:[.35,.95]}[sk]||[.1,1]}}
+const DUNYA={};
+function dunya(sc){const tip=KT[sc.gorsel]||ESKI[sc.gorsel]?sc.gorsel:'set';const key=sc.dk||tip;if(DUNYA[key])return DUNYA[key];
+  const g=new THREE.Group();const add=S.add;S.add=(...m)=>{g.add(...m);return S};const e0=S.environmentIntensity;S.fog=null;S.background=null;let d;const sv={event:SP.event,variant:SP.variant};
+  try{if(KT[tip])d=buildKonu(tip,sc.o||{});else{const [st,ek]=ESKI[tip];if(tip!=='set'){if(ek.event)SP.event={...(SP.event||{}),...ek.event};if(ek.variant)SP.variant=ek.variant}
+    const T=(SETS[st]||buildCity)();const e=weatherUpd;setupWeather();const wu=weatherUpd;weatherUpd=e;const st2=st==='stadium'||st==='studio';d={update:T.update,wu,shots:T.shots,order:T.order,exp:st2?1.15:1.45,bl:[SP.bloom||(st2?.55:.8),.8]}}}
+  finally{S.add=add;SP.event=sv.event;SP.variant=sv.variant}
+  Object.assign(d,{g,fog:S.fog,bg:S.background,env:S.environmentIntensity});S.environmentIntensity=e0;
+  if(d.golge)g.traverse(m=>{if(m.isMesh&&!m.userData.sky&&!(m.material.transparent)&&!m.material.isMeshBasicMaterial){m.castShadow=true;m.receiveShadow=true}});
+  g.visible=false;S.add(g);return DUNYA[key]=d}
+R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
+SP.scenes.forEach(s=>{s.D=dunya(s)});let AK=null;
 const SC=SP.scenes;const OUT=SP.outro;
 function camera(t){let i=SC.findIndex(s=>t>=s.t0&&t<s.t1);let sc,u;
-  if(i<0){sc={shot:SC[SC.length-1].shot};const last=SC[SC.length-1];u=1+(t-last.t1)/(OUT.t1-last.t0)}else{sc=SC[i];u=(t-sc.t0)/(sc.t1-sc.t0)}
-  const name=sc.shot||SET.order[(i<0?SC.length-1:i)%SET.order.length];(SET.shots[name]||Object.values(SET.shots)[0])(t,Math.min(u,1.3));cam.updateProjectionMatrix()}
+  if(i<0){sc=SC[SC.length-1];u=1+(t-sc.t1)/(OUT.t1-sc.t0)}else{sc=SC[i];u=(t-sc.t0)/(sc.t1-sc.t0)}
+  const D=sc.D,l=t-sc.t0,si=i<0?SC.length-1:i;if(AK!==D){if(AK)AK.g.visible=false;D.g.visible=true;AK=D;S.fog=D.fog;S.background=D.bg;S.environmentIntensity=D.env;R.toneMappingExposure=D.exp;bloom.threshold=D.bl[1];document.getElementById('c').style.filter=D.konu?'saturate(1.32) contrast(1.06)':'';document.getElementById('vig').style.opacity=D.konu?.5:1}
+  if(D.konu){const q=D.shots[(sc.v||0)%D.shots.length],k=u<1?u*(.55+.45*u*(2-u)/1):1+(u-1)*.4,m=(a,b)=>a+(b-a)*k;const r=m(q[0],q[1]),h=m(q[2],q[3]),a=m(q[4],q[5]);cam.fov=q[9];cam.position.set(q[6]+Math.cos(a)*r,h,q[8]+Math.sin(a)*r);cam.lookAt(q[6],q[7],q[8]);
+    cam.setViewOffset(W,H,0,si===0?210:sc.card?(D.ofs||-190):0,W,H);D.up(l,t)}
+  else{cam.clearViewOffset();const n=sc.shot||D.order[((sc.v||0)+(sc.gorsel?0:si))%D.order.length];(D.shots[n]||Object.values(D.shots)[0])(t,Math.min(u,1.3));D.update(t)}
+  cam.updateProjectionMatrix();D.wu(t)}
 const gc=document.getElementById('grain'),gx=gc.getContext('2d'),gi=gx.createImageData(540,960);
 function grain(t){let s=(t*1000|0)+1;for(let i=0;i<gi.data.length;i+=4){s=(s*16807)%2147483647;const v=s&255;gi.data[i]=gi.data[i+1]=gi.data[i+2]=v;gi.data[i+3]=255}gx.putImageData(gi,0,0)}
 const WORDS=SP.words||[];const CH=[];{let cur=[];WORDS.forEach(w=>{cur.push(w);if(/[.,!?:;]$/.test(w.text)||cur.length>=3){CH.push(cur);cur=[]}});if(cur.length)CH.push(cur)}
@@ -509,7 +539,7 @@ function overlays(t){const s1=SC[1]?SC[1].t0:SC[0].t1;
     let v=c.card.value||'';const m=v.match(/^([^\d]*)([\d.]+(?:,\d+)?)(.*)$/);if(m&&c.card.count!==false){const target=parseFloat(m[2].replace(/\./g,'').replace(',','.'));const dec=(m[2].split(',')[1]||'').length;
       const cur=target*ease(clamp((t-c.t0)/1.2,0,1));v=m[1]+cur.toLocaleString('tr-TR',{minimumFractionDigits:dec,maximumFractionDigits:dec})+m[3]}
     card.querySelector('.cv').textContent=v}else card.style.opacity=0;
-  bloom.strength=t>OUT.t0?.4:(SP.bloom||.8)}
-window.renderAt=(t)=>{camera(t);SET.update(t);weatherUpd(t);grain(t);captions(t);overlays(t);comp.render();return true};
+  bloom.strength=t>OUT.t0?Math.min(.4,AK.bl[0]):AK.bl[0]}
+window.renderAt=(t)=>{camera(t);grain(t);captions(t);overlays(t);comp.render();return true};
 document.fonts.ready.then(()=>{window.ready=true});
 </script></body></html>

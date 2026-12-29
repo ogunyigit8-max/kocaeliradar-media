@@ -31,7 +31,7 @@
 | Savunma (RADAR SAVUNMA) | studio defense | jet silüeti, radar; gerçek ürün görseli YOK |
 | Teknoloji/yapay zekâ (RADAR TEKNOLOJİ) | studio ai | sinir ağı, çip |
 | Ekonomi/devlet kararı (RADAR GÜNDEM, fiyat/zam) | studio economy | yükselen sütunlar, kart |
-| Diğer | city (gündüz 07-17, gece) | |
+| Diğer | konuya özel mekân | aşağıdaki "HER SAHNE HABERİN KONUSUNU GÖSTERİR" bölümü |
 Elle seçmek için spec'e: `"3d": {"set": "road|fire|city|stadium|studio", "event": {"type": "..."}, "weather": {"rain": true}, "variant": "ai|defense|economy|info", "location": "D-100 · İSTANBUL YÖNÜ", "sign": ["İSTANBUL", "GEBZE 18 km"]}`.
 
 ## Kurallar (değişmedi)
@@ -40,3 +40,37 @@ Elle seçmek için spec'e: `"3d": {"set": "road|fire|city|stadium|studio", "even
 - Sayılar seslendirmede bütün okunur (tools/tr_numbers.py), altyazıda rakam kalır.
 - Kalite kontrolü: news3d çıktının sonunda yazdırdığı klasördeki kareleri (0. kare + her sahne + olay anı + kapanış) Read ile incele; ffprobe 1080x1920 + ses.
 - Süre: 25 sn'lik video ≈ 7-9 dk üretim (2 paralel tarayıcı). Komutu `timeout` 600000 ile çalıştır; uzun sürerse arka planda çalıştırıp bekle.
+
+# HER SAHNE HABERİN KONUSUNU GÖSTERİR (kullanıcı 29.12.2026'da açıkça istedi)
+
+"Reels'ler hep aynı kare ile yapılıyor; her haberde konu ne ise görseller ve videolar onun üzerinden yapılsın."
+Bu bölüm yukarıdaki "3D dünyalar" tablosundan ÖNCELİKLİDİR. Gece şehri artık varsayılan arka plan DEĞİL.
+
+- Araç otomatik seçer: `tools/news.py` her sahneye big/sub/narr metnine, "anim" ve "sim" alanına bakıp ayrı bir 3D mekân verir.
+  Çıktının başındaki "GÖRSELLER: 1:kart | 2:otobus | ..." satırını OKU. Habere uymayan varsa sahneye `"gorsel": "<konu>"` yazıp yeniden üret.
+- EN İYİSİ: spec yazarken her sahneye "gorsel" alanını kendin koy (o cümlede anlatılan şey). Bir videoda en az 3 farklı mekân olsun;
+  dünkü/bugünkü diğer videoların kapak mekânını tekrarlama.
+- Tüm haberler için "3d": {"set": ...} yazma: elle set seçmek bu sistemi kapatır, bütün video tek mekânda kalır.
+
+| "gorsel" | Ne görünür |
+|---|---|
+| kart | otobüste kart okutma cihazı, el ve kart |
+| otobus / tramvay / gemi | durakta otobüs / raylarda tramvay / körfezde feribot |
+| tunel / yolcalismasi / insaat | tünel açma makinesi / silindir, kepçe, dubalar / vinç ve yükselen bina |
+| trafik / yolkapali / kaza / yangin | D-100 tarzı yol canlandırmaları / sanayi yangını |
+| akaryakit / market / lokanta / para | pompalar / raflar ve araba / lokanta denetimi / madeni paralar |
+| okul / hastane / polis / resmi | okul bahçesi / acil girişi / kontrol noktası / kamu binası |
+| belge / takvim / telefon / duyuru | mühürlenen karar / tarih yaprağı / bildirimler / megafon |
+| elektrik / su / dogalgaz / ev / baraj | direk ve ekip / musluk / ocak / ışıkları sönen apartman / baraj |
+| yagmur / kar / gunes / ruzgar / deprem | şemsiyeli cadde / Kartepe tarzı kar / sahil / savrulan yapraklar / sismograf |
+| fabrika / liman / tarim / cevre | fabrika / konteyner vinci / traktör / fidan dikimi |
+| adalet / etkinlik / harita | tokmak-terazi / konser sahnesi / ilçesi işaretli 3D Kocaeli haritası |
+| stadyum / savunma / yapayzeka / sehir | eski dünyalar |
+
+- İnce ayar: `"gorsel_ayar": {"gun":"1","ay":"OCAK"}` (takvim), `{"ilce":["Gebze"]}` (harita), `{"deger":"%62"}` (baraj), `{"kesinti":true}` (su/elektrik/dogalgaz/ev: kesilir),
+  `{"muhur":"TATİL"}` (okul), `{"satir":["...","..."]}` (telefon). Değerler KAYNAKTAKİYLE BİREBİR.
+- Can kaybı olan olayda "kaza" kullanma; "yolkapali", "hastane" veya "harita" kullan.
+- TEMSİLİ CANLANDIRMA etiketi her videoda çıkar; caption'a her zaman "Görseller temsilidir." yaz.
+- Kalite kontrolünde sor: "Yazıları kapatsam görüntüden haberin konusu anlaşılır mı?" Hayırsa "gorsel" değiştir.
+- Listede olmayan bir konu sık geliyorsa tools/news3d/konular.js'e yeni sahne eklenebilir (önce NEWS3D_PREVIEW=1 ile dene).
+

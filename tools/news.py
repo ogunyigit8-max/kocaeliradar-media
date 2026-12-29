@@ -5,7 +5,8 @@ Bu betik artık spec'i OTOMATİK olarak 3D SİNEMATİK videoya çevirir (tools/n
 state/video-stili.md). Spec şeması aşağıdakiyle aynıdır; "sim" türleri 3D dünyayı seçer (crash/road -> gece
 yolu + kaza/trafik/kapanma canlandırması, fire -> sanayi yangını, rain/outage -> şehir, football -> stadyum,
 kategori RADAR SAVUNMA/TEKNOLOJİ/GÜNDEM -> stüdyo). İkinci ve sonraki sahnelerin "big"/"sub" yazısı ekranın
-ortasında bilgi kartı olur. Elle ayar için spec'e "3d": {"set": ..., "event": ..., "weather": ..., "location": ...}
+ortasında bilgi kartı olur. KULLANICI KURALI 29.12.2026: her sahnenin görseli O HABERİN KONUSU olur; sahneye
+"gorsel": "kart|otobus|okul|su|harita|..." yaz (liste: state/video-stili.md sonu); yazmazsan metinden otomatik seçilir. Elle ayar için spec'e "3d": {"set": ..., "event": ..., "weather": ..., "location": ...}
 eklenebilir. Üretim 25 sn'lik video için ≈ 4-9 dk sürer: Bash aracını MUTLAKA timeout 600000 ile çağır (varsayılan 2 dk yetmez)
 ya da arka planda çalıştırıp (`nohup ... > log &`) log'da "TAMAM" satırını bekle; iptal etme. 3D hata verirse aşağıdaki
 klasik harita videosu kendiliğinden üretilir. Kalite kontrol kareleri çıktının sonunda yazdırılır.

@@ -39,7 +39,7 @@ Verilmezse set'in sırası kullanılır (road: aerial→ground(olay)→orbit→h
 "card": sayı/skor/saat gibi ana bilgiyi ekranın ortasında cam panelde gösterir; sayılar sıfırdan sayar
 ("count": false ile kapatılır). Skor, saat, tutar gibi değerler KAYNAKTAKİYLE BİREBİR yazılır.
 """
-import json, os, sys, wave, subprocess, shutil, tempfile, socket, time, glob, math
+import json, os, re, sys, wave, subprocess, shutil, tempfile, socket, time, glob, math
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -67,7 +67,8 @@ def build_timeline(S):
     for i, (sc, c) in enumerate(zip(S["scenes"], clips)):
         off = 0.25 if i == 0 else 0.12
         dur = max(3.0, len(c) / SR + off + 0.4)
-        scenes.append({"t0": round(t, 3), "t1": round(t + dur, 3), "shot": sc.get("shot"), "card": sc.get("card"), "voff": t + off})
+        scenes.append({"t0": round(t, 3), "t1": round(t + dur, 3), "shot": sc.get("shot"), "card": sc.get("card"),
+                       **{k: sc[k] for k in ("gorsel", "dk", "v", "o") if sc.get(k) is not None}, "voff": t + off})
         narr = (sc.get("narr") or "").split()
         stt = sc.get("words") or []
         tm = news.word_times(narr, stt) if narr and stt else None
@@ -197,7 +198,7 @@ def main(spec_path, workers=2):
     clips, cta, scenes, words, outro, T = build_timeline(S)
     ev_t = event_time(S, scenes)
     spec = {k: S.get(k) for k in ["set", "event", "weather", "tod", "variant", "studio_label", "bars", "score_board", "celebrate", "sign",
-                                    "category", "headline", "location", "ticker", "ticker_label", "source", "temsili", "live_label", "cover", "bloom"] if S.get(k) is not None}
+                                    "category", "headline", "location", "ticker", "ticker_label", "source", "temsili", "live_label", "cover", "bloom", "ilceler"] if S.get(k) is not None}
     spec.update({"scenes": [{k: v for k, v in s.items() if k != "voff"} for s in scenes], "words": words,
                  "outro": {"t0": outro["t0"], "t1": outro["t1"]}, "event_t": ev_t, "total": T})
     work = tempfile.mkdtemp(prefix="news3d_")
@@ -254,6 +255,202 @@ def main(spec_path, workers=2):
     print(f"Kalite kontrol kareleri (Read ile bak): {qc}")
 
 
+# ---- KONUYA GÖRE GÖRSEL (kullanıcı 29.12.2026: "her haberde konusu ne ise görseli onun üzerinden yap") ----
+# (konu, kelime kökleri). Konular tools/news3d/konular.js içinde. Metin küçük harfe çevrilip kök aranır; başlık 3, anlatım 1 puan.
+KONU = [
+    ("kart", r"kocaelikart|ulaşım kart|vize|kart(ı|ınız)? okut|biniş|abonman|akbil"),
+    ("tunel", r"tünel|\btbm\b|metro|körfezray|kazı(ldı|lıyor)|istasyon inşa"),
+    ("tramvay", r"tramvay|akçaray|raylı|\btren|\byht\b|banliyö"),
+    ("otobus", r"otobüs|\bhat(tı|lar|tın)?\b|sefer|durak|minibüs|dolmuş|toplu taşıma|ulaşımpark|otogar"),
+    ("yolcalismasi", r"yol çalış|asfalt|yol yapım|kaldırım|bakım onarım|şerit daral|kavşak|altyapı çalış|köprülü"),
+    ("gemi", r"feribot|vapur|deniz otobüs|körfez hattı|deniz(de|e|i)?\b|iskele(si|den)?\b|tekne|yat\b"),
+    ("liman", r"\bliman|konteyner|ihracat|ithalat|gümrük"),
+    ("akaryakit", r"akaryakıt|benzin|motorin|mazot|\blpg\b|otogaz"),
+    ("okul", r"okul|öğrenci|öğretmen|eğitim|\bders|sınav|\blgs\b|\byks\b|karne|yarıyıl|üniversite|kreş"),
+    ("hastane", r"hastane|sağlık|ambulans|doktor|hekim|acil servis|hasta(lar)?\b|grip|nöbetçi|randevu"),
+    ("baraj", r"baraj|yuvacık|namazgah|doluluk"),
+    ("su", r"su kesinti|\bisu\b|içme suyu|susuz|sular|su fatura|su arıza|\bmusluk"),
+    ("dogalgaz", r"doğalgaz|izgaz|kombi"),
+    ("elektrik", r"elektrik|sedaş|enerji nakil|trafo"),
+    ("kar", r"\bkar\b|kar yağ|karla|kayak|kartepe'?(de|ye) kar|buzlanma|\bdon\b|tipi"),
+    ("yagmur", r"yağmur|yağış(lı|\b)|sağanak|sel\b|su baskın|gök gürült"),
+    ("ruzgar", r"fırtına|rüzgar|rüzgâr|lodos|poyraz"),
+    ("gunes", r"güneşli|sıcak hava|sıcaklık|hava durumu|yağış yok|açık hava"),
+    ("deprem", r"deprem|\bafad\b|kandilli|artçı|sarsıntı"),
+    ("lokanta", r"lokanta|restoran|kafe|pastane|fırın|sahte içki|içki|hijyen|yemek|ekmek"),
+    ("market", r"market|alışveriş|fahiş|gıda|etiket|pazar(ı|da|yeri)\b|enflasyon|zabıta|ürün"),
+    ("polis", r"polis|emniyet|jandarma|güvenlik|devriye|denetim|asayiş|trafik ekip|ekip artı|tedbir|radar cez|trafik ceza"),
+    ("adalet", r"mahkeme|dava|adliye|yargı|hukuk|ceza kesil"),
+    ("para", r"ücret|maaş|zam(mı|lı|lan)?\b|\btl\b|lira|destek|ödeme|emekli|vergi|harç|prim|bütçe|kredi|altın|dolar|euro|\bfiyat|tarife"),
+    ("telefon", r"uygulama|e-devlet|internet|online|mobil|dolandır|\bsms\b|telefon|başvuru|profil(de|imiz)|çevrim ?içi|\b1(86|12|53|85|87)\b"),
+    ("belge", r"karar|resmî? gazete|yönetmelik|genelge|imza|protokol|ihale|onayla|ruhsat|belge|kayıt|yasak"),
+    ("insaat", r"inşaat|konut|toki|kentsel dönüşüm|bina|temel at|proje|yapım|kira\b"),
+    ("fabrika", r"fabrika|sanayi|\bosb\b|üretim|istihdam|işçi|işveren|personel alım|tesis|yatırım"),
+    ("etkinlik", r"konser|festival|etkinlik|sahne|gösteri|kutlama|tiyatro|sinema|fuar|yılbaşı gece"),
+    ("tarim", r"tarım|çiftçi|hasat|köy|sera\b|üretici|hayvancı|fındık"),
+    ("cevre", r"park\b|ağaç|fidan|çevre|orman|geri dönüşüm|temizlik|\bçöp|yeşil alan|piknik"),
+    ("takvim", r"son (gün|tarih|başvuru)|tarihe kadar|\d+ (ocak|şubat|mart|nisan|mayıs|haziran|temmuz|ağustos|eylül|ekim|kasım|aralık)|tatil|takvim|itibaren"),
+    ("resmi", r"valilik|vali\b|belediye|büyükşehir|bakanlı|kaymakam|meclis|devlet|başkan"),
+    ("ev", r"\bev(ler|de|i)?\b|mahalle|sokak|konutlarda"),
+    ("duyuru", r"duyuru|uyarı|dikkat|açıkla(ndı|ma)"),
+]
+ANIM_KONU = {"fuel": "akaryakit", "price": "market", "coins": "para", "bus": "otobus", "tram": "tramvay", "school": "okul", "water": "su",
+             "football": "stadyum", "cones": "yolcalismasi", "wind": "ruzgar", "snow": "kar", "calendar": "takvim", "megaphone": "duyuru",
+             "quake": "deprem", "house": "insaat", "hospital": "hastane", "factory": "fabrika", "ship": "gemi", "thermo": "gunes"}
+ILCE = ["İzmit", "Gebze", "Darıca", "Çayırova", "Dilovası", "Körfez", "Derince", "Gölcük", "Karamürsel", "Kandıra", "Başiskele", "Kartepe"]
+AY = "OCAK ŞUBAT MART NİSAN MAYIS HAZİRAN TEMMUZ AĞUSTOS EYLÜL EKİM KASIM ARALIK".split()
+ESKI_DUNYA = {"kaza", "trafik", "yolkapali", "yangin", "sehir", "stadyum", "savunma", "yapayzeka"}
+
+
+def kisalt(t, n):  # kelime ortasından kesme
+    return t if len(t) <= n else t[:n + 1].rsplit(" ", 1)[0].rstrip(" ·-,")
+
+
+def kucuk(t):
+    return (t or "").replace("İ", "i").replace("I", "ı").lower().replace("i̇", "i")
+
+
+def konu_puan(bas, narr):
+    import re
+    b, n = kucuk(bas), kucuk(narr)
+    p = {k: 3 * len(re.findall(rx, b)) + len(re.findall(rx, n)) for k, rx in KONU}
+    return {k: v for k, v in p.items() if v}
+
+
+def ilce_bul(t):
+    import re
+    t = " " + kucuk(t)
+    return [i for i in ILCE if re.search(r"\b" + kucuk(i) + (r"(?!ray| hattı| köprü)(?='|\b)" if i == "Körfez" else r"(?='|\b)"), t)]
+
+
+def ilce_geo():
+    fs = json.load(open(os.path.join(TOOLS, "assets", "tr-districts-marmara.json"), encoding="utf-8"))["features"]
+    out = []
+    for f in fs:
+        ad = f["properties"]["name"]
+        if ad not in ILCE:
+            continue
+        g = f["geometry"]
+        ps = [g["coordinates"][0]] if g["type"] == "Polygon" else [c[0] for c in g["coordinates"]]
+        ps = [[[round(a, 4), round(b, 4)] for a, b in r] for r in ps if len(r) > 8]
+        big = max(ps, key=len)
+        x0, x1 = min(a for a, _ in big), max(a for a, _ in big)
+        y0, y1 = min(b for _, b in big), max(b for _, b in big)
+        out.append({"ad": ad, "p": ps, "c": [round((x0 + x1) / 2, 4), round((y0 + y1) / 2, 4)]})
+    return out
+
+
+def gorsel_ata(S, out):
+    """Her sahneye KENDİ konusuna uygun 3D mekân atar. Öncelik: sahnedeki "gorsel" > sim > anim > metindeki konu > haberin genel konusu.
+    Aynı konu art arda gelirse kamera açısı değişir; üst üste 2'den fazla aynı mekân kullanılmaz (yedek konu ya da ilçe haritası)."""
+    import re, zlib
+    sc = S["scenes"]
+    cat = S.get("category") or ""
+    kes = bool(re.search(r"kesinti", kucuk(cat + " " + " ".join((x.get("big") or "") + " " + (x.get("sub") or "") for x in sc))))
+    genel = {}
+    for x in sc:
+        for k, v in konu_puan((x.get("big") or "") + " . " + (x.get("sub") or ""), x.get("narr")).items():
+            genel[k] = genel.get(k, 0) + v
+    for k, v in konu_puan(cat, "").items():
+        genel[k] = genel.get(k, 0) + v
+    tohum = zlib.crc32(str(S.get("out", "")).encode())
+    say, onceki = {}, None
+    ana = out.get("set")
+    for i, (x, d) in enumerate(zip(sc, out["scenes"])):
+        bas = (x.get("big") or "") + " . " + (x.get("sub") or "")
+        tum = bas + " . " + (x.get("narr") or "")
+        o = {}
+        sm = x.get("sim") or []
+        sm = [m for m in (sm if isinstance(sm, list) else [sm]) if isinstance(m, dict)]
+        an = x.get("anim") or []
+        an = [a for a in (an if isinstance(an, list) else [an]) if isinstance(a, dict)]
+        p = konu_puan(bas, x.get("narr"))
+        aday = []
+        if x.get("gorsel"):
+            aday.append(x["gorsel"])
+        for m in sm:
+            t = m.get("type")
+            if t == "crash": aday.append("kaza")
+            elif t == "road": aday.append("yolkapali" if m.get("status") == "closed" else "trafik")
+            elif t == "fire": aday.append("yangin")
+            elif t == "rain": aday.append("yagmur")
+        if ana == "stadium": aday.append("stadyum")
+        if out.get("variant") == "defense": aday.append("savunma")
+        if out.get("variant") == "ai": aday.append("yapayzeka")
+        for a in an:
+            t = a.get("type")
+            k = ANIM_KONU.get(t)
+            # genel simgeler (takvim, megafon, fiyat) başlıkta daha belirgin konu varsa arkada kalır
+            if k and not (t in ("calendar", "megaphone", "price", "coins") and any(v >= 3 and q not in ("takvim", "duyuru", "resmi", "ev") for q, v in p.items())):
+                aday.append(k)
+        genelk = {"takvim": .6, "duyuru": .4, "resmi": .7, "ev": .4, "para": .9, "belge": .8, "telefon": .9}
+        aday += [k for k, v in sorted(p.items(), key=lambda q: -(q[1] + .3 * min(genel.get(q[0], 0), 6)) * genelk.get(q[0], 1))]
+        aday += [k for k, v in sorted(genel.items(), key=lambda q: -q[1] * genelk.get(q[0], 1))][:4]
+        ilc = ilce_bul(tum)
+        if kes and not x.get("gorsel"):  # planlı kesinti: her sahne ayrı mekân
+            tur = "su" if re.search(r"\bsu\b|\bisu\b", kucuk(tum + cat)) else "dogalgaz" if re.search(r"doğalgaz|izgaz", kucuk(tum + cat)) else "elektrik"
+            if re.search(r"profil|liste|arıza|\b1(86|85|87)\b", kucuk(bas)): aday = ["telefon", tur]
+            elif i == 0: aday = [[tur, "ev", "harita"][(tohum // 7) % 3] if tur == "elektrik" else tur, tur]
+            elif ilc: aday = ["harita" if onceki != "harita" else "ev" if tur == "elektrik" else tur, tur, "ev"]
+            else: aday = ["ev" if tur == "elektrik" else tur, tur, "harita"]
+        if ilc and i > 0 and not aday: aday.append("harita")
+        aday += ["harita", "duyuru"]
+        g = aday[0]
+        if not x.get("gorsel") and g not in ESKI_DUNYA:  # mekân tekrarını önle
+            for k in aday:
+                if k != onceki and say.get(k, 0) < 2: g = k; break
+        if g in ("elektrik", "su", "dogalgaz", "ev") and kes: o["kesinti"] = True
+        if g == "ev" and not kes: o["night"] = True
+        if g == "harita": o["ilce"] = ilc or ilce_bul(" ".join((q.get("big") or "") + " " + (q.get("narr") or "") for q in sc))
+        if g == "takvim":
+            m = re.search(r"(\d{1,2}) (ocak|şubat|mart|nisan|mayıs|haziran|temmuz|ağustos|eylül|ekim|kasım|aralık)", kucuk(tum)) or \
+                re.search(r"(\d{1,2}) (ocak|şubat|mart|nisan|mayıs|haziran|temmuz|ağustos|eylül|ekim|kasım|aralık)", kucuk(" ".join((q.get("big") or "") + " " + (q.get("sub") or "") + " " + (q.get("narr") or "") for q in sc)))
+            if m: o["gun"], o["ay"] = m.group(1), AY["ocak şubat mart nisan mayıs haziran temmuz ağustos eylül ekim kasım aralık".split().index(m.group(2))]
+            elif not x.get("gorsel"): g = next((k for k in aday if k != "takvim"), "duyuru")  # tarihsiz takvim yanlış gün gösterir
+        if g == "para":
+            m = re.search(r"%\s?\d+(?:[.,]\d+)?|\d[\d.]*(?:,\d+)?\s?(?:TL|₺|LİRA)", x.get("big") or "")
+            if m: o["deger"] = m.group(0)
+        if g == "baraj":
+            m = re.search(r"%\s?\d+(?:[.,]\d+)?", tum)
+            if m: o["deger"] = m.group(0).replace(" ", "")
+        if g == "akaryakit":
+            m = re.search(r"\d+,\d+", x.get("big") or "")
+            if m: o["deger"] = m.group(0)
+        if g == "telefon": o["baslik"] = "ARIZA HATTI" if kes and "186" in tum else "BİLGİ"
+        if g == "okul" and re.search(r"tatil", kucuk(bas)): o["muhur"] = "TATİL"
+        if g == "belge": o["muhur"] = "DUYURU" if not re.search(r"onayla|imza", kucuk(tum)) else "ONAYLANDI"; o["baslik"] = "RESMÎ KARAR" if "karar" in kucuk(tum) else "DUYURU METNİ"
+        if g == "kart" and "indirim" not in kucuk(" ".join((q.get("narr") or "") for q in sc)): o["kartAd"] = "KOCAELİ"
+        o.update(x.get("gorsel_ayar") or {})
+        o["ton"] = (tohum + i) % 3
+        d["gorsel"], d["o"] = g, o
+        d["v"] = (tohum + say.get(g, 0)) % 3
+        o["v"] = d["v"]
+        d["dk"] = g if g in ESKI_DUNYA else f"{g}:{i}"
+        say[g] = say.get(g, 0) + 1
+        onceki = g
+    if any(d["gorsel"] == "harita" for d in out["scenes"]):
+        out["ilceler"] = ilce_geo()
+    gs = {d["gorsel"] for d in out["scenes"]}
+    if gs & {"yagmur", "kar"}:  # ortam sesi (yağmur / rüzgâr)
+        W = out.setdefault("weather", {})
+        if "yagmur" in gs: W["rain"] = True
+        if "kar" in gs: W["snow"] = True
+    if ana in ("road", "fire"):
+        idx = [i for i, d in enumerate(out["scenes"]) if d["gorsel"] in ("kaza", "trafik", "yolkapali", "yangin")]
+        if idx:  # olay anı, olayın gösterildiği sahnede olsun (önce kapak dışındaki kaza sahnesi)
+            kz = [i for i in idx if out["scenes"][i]["gorsel"] == "kaza"]
+            e = next((i for i in kz if i > 0), kz[0] if kz else next((i for i in idx if i > 0), idx[0]))
+            out["event_scene"] = e
+            if e == 0: out["event_frac"] = 0.5
+            cek = {"kaza": ["ground", "orbit", "high", "side"], "trafik": ["orbit", "ground", "high", "aerial"], "yolkapali": ["orbit", "high", "aerial", "ground"], "yangin": ["orbit", "aerial", "high", "close"]}
+            n = {}
+            for i in [e] + [q for q in idx if q != e]:
+                g = out["scenes"][i]["gorsel"]; out["scenes"][i]["shot"] = cek[g][n.get(g, 0) % 4]; n[g] = n.get(g, 0) + 1
+    # canlandırma etiketi: 3D mekânların tümü temsilidir
+    out["temsili"] = True
+    print("GÖRSELLER:", " | ".join(f"{i + 1}:{d['gorsel']}" for i, d in enumerate(out["scenes"])), flush=True)
+
+
 def from_news_spec(S):
     """tools/news.py şemasındaki bir spec'i 3D spec'e çevirir (sahne big/sub/narr/wav/words/sim/anim/pins)."""
     import datetime
@@ -300,7 +497,7 @@ def from_news_spec(S):
         out["tod"] = "night"
     s0 = sc[0]
     out["cover"] = {"big": s0.get("big", ""), "big_color": s0.get("big_color", "red"), "sub": s0.get("sub", ""), "sub_style": s0.get("sub_style", "yellow")}
-    out["headline"] = (s0.get("sub") or s0.get("big") or "")[:34]
+    out["headline"] = kisalt(s0.get("sub") or s0.get("big") or "", 34)
     pins = [p for x in sc for p in (x.get("pins") or [])]
     if pins:
         out["location"] = str(pins[0][0])
@@ -312,12 +509,14 @@ def from_news_spec(S):
         d = {"wav": x["wav"], "narr": x.get("narr", ""), "words": x.get("words")}
         if i > 0 and (x.get("big") or "").strip():
             d["card"] = {"title": x.get("sub", "") if len(x.get("sub", "")) <= 34 else "", "value": x["big"], "sub": "" if len(x.get("sub", "")) <= 34 else x.get("sub", ""),
-                         "count": any(ch.isdigit() for ch in x["big"]) and not any(c in x["big"] for c in "-:/") and fb is None}
+                         "count": any(ch.isdigit() for ch in x["big"]) and not any(c in x["big"] for c in "-:/") and not re.search(r"(?<![\d.])[0-2]?\d\.[0-5]\d(?![\d.])", x["big"]) and fb is None}
         scenes.append(d)
     out["scenes"] = scenes
     out["ticker"] = "  •  ".join(t for t in [(x.get("big") or "") + (" " + x.get("sub") if x.get("sub") else "") for x in sc] if t.strip())
     if S.get("outro_wav"):
         out["outro_wav"] = S["outro_wav"]
+    if not (S.get("3d") or {}).get("set"):  # elle dünya seçilmediyse her sahne kendi konusunun mekânında
+        gorsel_ata(S, out)
     out.update(S.get("3d") or {})  # isteğe bağlı elle ayar: {"set": "road", "event": {...}, "weather": {...}, "location": "...", ...}
     return out
 
