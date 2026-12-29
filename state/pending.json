@@ -434,7 +434,7 @@
     {
       "date": "2026-12-29",
       "created_at": "2026-12-29T08:12:00+03:00",
-      "status": "published",
+      "status": "scheduled",
       "videos": [
         {
           "file": "v/2026-12-29-kesinti.mp4",
@@ -478,6 +478,17 @@
             "story_media_id": "18089648807355929",
             "not": "kullanıcı kaldırılmasını istedi; API silemiyor, uygulamadan elle silinecek"
           }
+        },
+        {
+          "file": "v/2026-12-29-aksam-hat-41b.mp4",
+          "title": "Gebze, Darıca ve Çayırova'ya yeni hat: 41B 1 Ocak'ta başlıyor",
+          "caption": "🚌 Gebze, Darıca ve Çayırova'ya yeni ulaşım hattı: 41B 1 Ocak'ta başlıyor\nBüyükşehir Belediyesi'nin yeni hattı üç ilçede belirlenen güzergâhta çalışacak. Bölgede toplam yaklaşık 450 araçla hizmet verilecek.\nTanıtım 31 Aralık Perşembe saat 16.00'da Gebze Belediyesi Kapalı Pazar Alanı'nda. Durak ve sefer saatleri için resmi duyuruyu takip et.\n41B sence hangi mahalleden geçmeli?\nGörseller temsilidir.\nKaynak: Darıca Gazetesi, Özgün Kocaeli · 29 Aralık 2026\n\n#kocaeli #kocaeliradar #gebze #kocaelibüyükşehir #kocaelihaber",
+          "voice": "emre",
+          "sim": false,
+          "slot": "aksam",
+          "story_done": false,
+          "reel_done": false,
+          "posted_at": null
         }
       ],
       "carousel": {

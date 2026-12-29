@@ -3771,6 +3771,15 @@
       "time": "17:35",
       "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b: bekleyen iş yok; 0c 17:xx slot dışı, bugünkü batch tamamlandı; 0d/0e kapalı; 0f: bugün özel gün yok, yarın (30.12) için 20:00 sonrası; Grup 1-9 + genel/İzmit/deprem/kaza/yangın + spor aramaları: yalnızca eski/seviye dışı haberler (kayıp ilanı, Körfez'de 1 yaralı kaza, seyir hâlinde otomobil yangını, savunma yıl değerlendirmeleri, memur/emekli zammı tahmin tabloları); M4+ deprem, okul tatili, turuncu/kırmızı uyarı yok; spor: takip edilen takımların bugün futbol maçı yok (Fenerbahçe yalnızca basketbol); Grup 10: GPT-6.3 Astra 14.12 (24 saatten eski), yeni resmi duyuru yok). Video yapılmadı",
       "level": null
+    },
+    {
+      "date": "2026-12-29",
+      "time": "18:08",
+      "level": "aksam",
+      "topic": "Akşam videosu (planlı, 18:31): Gebze, Darıca, Çayırova'ya yeni ulaşım hattı 41B 1 Ocak 2027'de başlıyor; bölgede toplam yaklaşık 450 araç; tanıtım 31 Aralık Perşembe 16.00 Gebze Belediyesi Kapalı Pazar Alanı (Özgün Kocaeli, Darıca Gazetesi 29.12). Durak/saat listesi henüz yok, yayımlanırsa yeni gelişme olarak verilebilir",
+      "file": "v/2026-12-29-aksam-hat-41b.mp4",
+      "voice": "emre",
+      "sim": false
     }
   ]
 }
