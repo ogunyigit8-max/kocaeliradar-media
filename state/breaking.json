@@ -3674,6 +3674,24 @@
    "time": "07:35",
    "topic": "Tarama: yeni A/C olayı yok (0b: bekleyen iş yok; 0c slot dışı; 0d/0e kapalı (2000 yayımlandı, 3000 hazır değil; auto_reply kapalı); 0f: bugün/yarın özel gün yok; genel/kaza/yangın/deprem/okul tatili + spor aramaları; sonuçlarda yalnızca eski/seviye dışı haberler: İzmit SEKA Tüneli kaza (yaralı, A eşiği altı), Van'a deprem heyeti (Kocaeli olayı değil), eski kar tatili ve otoyol kazası arşivleri; 29.12 yağmur sürüyor, uyarı yok; takip edilen takımların futbol maçı yok (devre arası); 08:00 öncesi B/D/E/F penceresi kapalı). Video yapılmadı",
    "level": null
+  },
+  {
+   "date": "2026-12-29",
+   "time": "08:12",
+   "level": "sabah",
+   "topic": "Sabah: 29.12 SEDAŞ planlı kesinti 4 ilçe (İzmit 19 mahalle 09.00-17.00: Akpınar/Arızlı/Kocatepe/Yeni vb.; Kandıra 13 mahalle 09.00-17.00; Gebze Gaziler 09.00-17.00, Tatlıkuyu 09.30-16.00, Arapçeşme/İnönü 09.00-13.00; Dilovası Hacı Akif/Orhangazi/Turgut Özal/Mimar Sinan) + karusel. Başlık açısı: 'İzmit'te 8 saat' (en uzun + yer)",
+   "file": "v/2026-12-29-kesinti.mp4",
+   "voice": "aylin",
+   "sim": true
+  },
+  {
+   "date": "2026-12-29",
+   "time": "08:12",
+   "level": "sabah",
+   "topic": "Sabah videosu (planlı, 12:31): indirimli Kocaelikart (öğrenci, öğretmen, 60 yaş üstü) vize son tarihi 1 Ocak 2027; cihaza bir kez okutmak yeterli; vizesiz karta 1 Ocak'tan itibaren tam ücret (Büyükşehir duyurusu, 07-08.12)",
+   "file": "v/2026-12-29-kocaelikart-vize.mp4",
+   "voice": "emre",
+   "sim": false
   }
  ]
 }
