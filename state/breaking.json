@@ -3844,6 +3844,12 @@
    "topic": "Tarama: yeni A/C olayı yok (gece; 0b bekleyen iş yok; 0c slot dışı; 0d yayımlandı, 0e kapalı; 0f: bugün (30.12) özel gün yok, 01.01 yeni yıl videosu ready; Grup 1, 3, 5 + deprem/kaza/yangın/okul tatili + spor aramaları: yalnızca eski haberler (eski kar tatili ve patlama başlıkları; 30.12 için kar tatili kararı yok); takip edilen takımların maçı yok (devre arası)). Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-30",
+   "time": "02:35",
+   "topic": "Tarama: yeni A/C olayı yok (gece; 0b bekleyen iş yok; 0c slot dışı; 0d yayımlandı, 0e kapalı; 0f: bugün (30.12) özel gün yok, 01.01 yeni yıl videosu ready; Grup 1-6 + genel/Gebze/İzmit/deprem/kaza/yangın/uyarı + spor aramaları; sonuçlarda yalnızca önceden görülen/eski haberler, takip edilen takımların bu gece maçı yok)",
+   "level": null
   }
  ]
 }
