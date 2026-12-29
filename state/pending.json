@@ -461,7 +461,7 @@
           "reel_media_id": "18184712899488336"
         },
         {
-          "file": "v/2026-12-29-oglen-yilbasi-tedbirleri.mp4",
+          "file": "v/2026-12-29-yilbasi-tedbirleri-yeni.mp4",
           "title": "Kocaeli'de yılbaşı gecesi denetim artıyor: Valilikten 11 maddelik tedbir",
           "caption": "📢 Kocaeli'de yılbaşı gecesi denetim artıyor: Valilikten 11 maddelik tedbir\nAlışveriş yerleri, otogar, istasyon, liman ile otobüs ve tramvay duraklarında güvenlik en üst düzeye çıkarılacak; devriye ve trafik ekipleri artırılacak.\nSahte ve kaçak içki denetimi yılbaşı gecesi de sürecek; lokanta, pastane ve fırınlarda hijyen ve fahiş fiyat kontrol edilecek. Hastaneler nöbetçi, elektrik ve doğalgaz arıza ekipleri hazır olacak.\nYılbaşı gecesi dışarı çıkacak birine gönder.\nGörseller temsilidir.\nKaynak: Kocaeli Valiliği (Nokta Gazetesi, Özgün Kocaeli) · 29 Aralık 2026\n\n#kocaeli #kocaeliradar #izmit #yılbaşı #kocaelihaber",
           "voice": "aylin",
@@ -469,9 +469,15 @@
           "slot": "oglen",
           "story_done": true,
           "reel_done": true,
-          "posted_at": "2026-12-29T15:34:32+03:00",
-          "story_media_id": "18089648807355929",
-          "reel_media_id": "18035101799692554"
+          "posted_at": "2026-12-29T15:49:30+03:00",
+          "story_media_id": "18091541663338671",
+          "reel_media_id": "18163917817510969",
+          "eski_video": {
+            "dosya": "v/2026-12-29-oglen-yilbasi-tedbirleri.mp4",
+            "reel_media_id": "18035101799692554",
+            "story_media_id": "18089648807355929",
+            "not": "kullanıcı kaldırılmasını istedi; API silemiyor, uygulamadan elle silinecek"
+          }
         }
       ],
       "carousel": {
