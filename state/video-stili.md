@@ -55,7 +55,7 @@ Bu bölüm yukarıdaki "3D dünyalar" tablosundan ÖNCELİKLİDİR. Gece şehri 
 | "gorsel" | Ne görünür |
 |---|---|
 | kart | otobüste kart okutma cihazı, el ve kart |
-| otobus / tramvay / gemi | durakta otobüs / raylarda tramvay / körfezde feribot |
+| taksi / otobus / tramvay / gemi | durakta sarı taksi / durakta otobüs / raylarda tramvay / körfezde feribot |
 | tunel / yolcalismasi / insaat | tünel açma makinesi / silindir, kepçe, dubalar / vinç ve yükselen bina |
 | trafik / yolkapali / kaza / yangin | D-100 tarzı yol canlandırmaları / sanayi yangını |
 | akaryakit / market / lokanta / para | pompalar / raflar ve araba / lokanta denetimi / madeni paralar |
