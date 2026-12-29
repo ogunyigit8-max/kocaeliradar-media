@@ -406,3 +406,18 @@
 - Kod değişikliği yok (veri yok → destekleyen sinyal yok).
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/
 **Bildirilen:** 2.000 eşiği projeksiyonla kıyas + Windsor duraklaması (13. gün) + günde 2 Reels örüntüsü.
+
+## 2026-12-29 (Sal, ~23:40 TSİ) — günlük analiz
+**Hesap:** Windsor.ai okumaları YENİDEN AÇILDI (16–28.12 duraklamıştı). 29.12: 2.273 takipçi. Günlük yeni: 23.12 +91 · 24 +11 · 25 +15 · 26 +5 · 27 +109 · 28 +234 (rekor). Erişim 28.12 29,1 bin (takip etmeyen %97), 29.12 13,4 bin. 23–28.12 ≈ +78/gün; 10→29.12 ≈ +50/gün.
+- En iyi: 28.12 kesinti Reels'i (3D, Aylin, "Gebze'de 8 mahallede") 30,6 bin erişim, 514 paylaşım, atlama %39,7 → hesap rekoru. 23.12 kesinti 22,0 bin/440; 22.12 19,2 bin/204; 29.12 yılbaşı tedbirleri 8,0 bin/204 paylaşım.
+- En kötü: 25.12 KAAN 256 (atlama %70,5), 25.12 Derince çökme 306 (%72,8; Kartepe A ile 10 dk ara), 28.12 2.000 kutlaması 316 (%74), 29.12 21:35 taksi zammı 329, 24.12 kesinti ("Arızlı, Yeşilova, Hatipköy") 509.
+- 3D etkisi (27–29.12, kesinti dışı n=8 vs 16–26.12 n=14): medyan atlama %47 vs %61, ort. izlenme 9,4 vs 5,8 sn, medyan erişim ~1,5 vs ~0,65 bin → olumlu.
+- Kesinti Reels'i: ekrandaki başlıkta bilinen ilçe (Gebze/İzmit/Darıca) 19–31 bin; köy/küçük yer önde 0,5–0,7 bin (n=8, zayıf). Viral günün ertesi düşük.
+- Karusel (10 adet, 17–29.12): 281–627 erişim, toplam 1 takip → hizmet. Hikâyeler 38–152 erişim, 1 paylaşım.
+- Yorumlar (11): kesinti öfkesi/"gitmedi" (7), 41B güzergâh sorusu (2), 1 spam.
+- Ses: kesinti Aylin medyan 2,9 bin (n=5) vs Emre 2,0 bin (n=3); 3D diğerlerinde net fark yok → dağılım sürsün.
+- Algoritma: keywordseverywhere (güncelleme 26.12, "No confirmed ranking change rolling out"): 19.12 sonrası yeni tarihli giriş yok. @kocaeligundem için herkese açık rakam yine yok.
+- growth.md: Durum (2.273, yeni projeksiyon 3.000 ≈ 08–15.01 TAHMİN), kesinti başlığında bilinen ilçe kuralı, 3D etkisi, karusel/hikâye/yorum verisi, yılbaşı/41B/KAAN/kutlama bulguları; eski kesinti satırları birleştirildi.
+- Kod değişikliği yok (3D üretim news3d'de, kapsam dışı; news.py/carousel.py için veriye dayalı küçük değişiklik ihtiyacı yok).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/
+**Bildirilen:** Windsor açıldı + rekor gün/3D etkisi + kesinti başlığında ilçe adı önerisi.
