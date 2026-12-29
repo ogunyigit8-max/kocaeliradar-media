@@ -1,6 +1,7 @@
 """Kocaeli Radar günlük hikâye görselleri.
 
-Kullanım:  python3 tools/stories.py data/YYYY-MM-DD.json
+Kullanım:  python3 tools/stories.py data/YYYY-MM-DD.json [--tek]
+           --tek: hava+altın+dolar+euro tek hikâye → s/YYYY-MM-DD-gunluk.mp4 (bölüm eksikse atlanır)
 Çıktı:     s/YYYY-MM-DD-hava.jpg, -altin.jpg, -dolar.jpg, -euro.jpg  (1080x1920)
 
 data JSON örneği:
@@ -176,6 +177,95 @@ def story_price(D, key, tag, title, out):
     footer(d, p.get("source", ""), p.get("time"))
     im.convert("RGB").save(out, quality=92)
 
+def mini_badge(d, xr, cy, cur, prev):
+    if not prev: return
+    ch = (cur - prev) / prev * 100
+    col = GRN if ch > 0.005 else RED if ch < -0.005 else GREY
+    s = f"{'+' if ch > 0 else ''}{tr_num(ch, 2)}%"
+    f = font(30, 600); tw = f.getlength(s) + 64
+    d.rounded_rectangle([xr - tw, cy - 28, xr, cy + 28], 28, fill=col + (60,), outline=col, width=3)
+    x = xr - tw + 22
+    if ch > 0.005: d.polygon([(x, cy + 8), (x + 16, cy + 8), (x + 8, cy - 8)], fill=col)
+    elif ch < -0.005: d.polygon([(x, cy - 8), (x + 16, cy - 8), (x + 8, cy + 8)], fill=col)
+    else: d.rectangle([x + 1, cy - 7, x + 15, cy + 7], fill=col)
+    text(d, (x + 26, cy), s, 30, WHITE, 600, "lm")
+
+def _trend(cur, prev):
+    if not prev: return None
+    ch = (cur - prev) / prev * 100
+    return "yatay" if abs(ch) < 0.1 else ("yükselişte" if ch > 0 else "düşüşte")
+
+def daily_headline(D):
+    parts = []
+    w = D.get("weather")
+    if w: parts.append(f"Bugün {w['condition'].lower()}, {round(w['high'])}°")
+    g = D.get("gold"); u = D.get("usd")
+    if g and _trend(g["gram_sell"], g.get("prev_gram_sell")): parts.append(f"altın {_trend(g['gram_sell'], g.get('prev_gram_sell'))}")
+    if u and _trend(u["sell"], u.get("prev_sell")): parts.append(f"dolar {_trend(u['sell'], u.get('prev_sell'))}")
+    return " · ".join(parts)
+
+def story_daily(D, out):
+    """Hava + gram/çeyrek altın + dolar + euro tek hikâyede. Bölümlerden biri yoksa atlanır.
+    Okunabilirlik: içerik Instagram güvenli alanında (y 300–1600), koyu opak kartlar, büyük rakamlar."""
+    im, d = base("GÜNLÜK BÜLTEN", D["date"])
+    hl = daily_headline(D)
+    y = 450
+    if hl:
+        size = 44
+        while font(size, 600).getlength(hl) > W - 168 and size > 30: size -= 2
+        tw = font(size, 600).getlength(hl)
+        d.rounded_rectangle([64, y - 24, 64 + tw + 40, y + 44], 16, fill=(10, 11, 14, 235))
+        text(d, (84, y + 10), hl, size, WHITE, 600, "lm")
+        y += 60
+    srcs = []; CARD = (10, 11, 14, 242)
+    w = D.get("weather")
+    if w:
+        d = card(im, (64, y, W - 64, y + 430), fill=CARD)
+        text(d, (110, y + 48), w.get("location", city.CITY).upper(), 32, YEL, 600, "lm", 5)
+        text(d, (W - 110, y + 48), "HAVA", 30, GREY, 600, "rm", 4)
+        weather_icon(d, w.get("icon", "partly"), 205, y + 170, 115)
+        text(d, (345, y + 165), f"{round(w['high'])}°", 150, WHITE, 700, "lm")
+        text(d, (W - 110, y + 115), w["condition"].upper(), 46, WHITE, 700, "rm", 2)
+        text(d, (W - 110, y + 172), f"En düşük {round(w['low'])}°", 36, GREY, 600, "rm", 1)
+        if w.get("rain") is not None:
+            text(d, (W - 110, y + 225), f"Yağış ihtimali %{round(w['rain'])}", 34, (120, 190, 255), 600, "rm", 1)
+        nx = w.get("next", [])[:3]
+        if nx:
+            d.line([(110, y + 290), (W - 110, y + 290)], fill=(60, 62, 68), width=2)
+            cw = (W - 128) / len(nx)
+            for i, n in enumerate(nx):
+                cx = 64 + cw * (i + 0.5)
+                text(d, (cx, y + 328), n["day"].upper(), 28, YEL, 600, "mm", 2)
+                weather_icon(d, n.get("icon", "partly"), cx - 72, y + 383, 40)
+                text(d, (cx - 14, y + 385), f"{round(n['high'])}° / {round(n['low'])}°", 38, WHITE, 700, "lm")
+        srcs.append(w.get("source", "Hava tahmini"))
+        y += 460
+    rows = []
+    g = D.get("gold")
+    if g:
+        rows.append(("GRAM ALTIN", g["gram_sell"], g["gram_buy"], g.get("prev_gram_sell"), 2))
+        if g.get("quarter_sell"): rows.append(("ÇEYREK ALTIN", g["quarter_sell"], g.get("quarter_buy"), None, 0))
+    if D.get("usd"): u = D["usd"]; rows.append(("DOLAR", u["sell"], u["buy"], u.get("prev_sell"), 4))
+    if D.get("eur"): e = D["eur"]; rows.append(("EURO", e["sell"], e["buy"], e.get("prev_sell"), 4))
+    if rows:
+        rh = 118; top = y; d = card(im, (64, top, W - 64, top + 84 + rh * len(rows)), fill=CARD, outline=YEL)
+        tm = next((D[k].get("time") for k in ("gold", "usd", "eur") if D.get(k)), "")
+        text(d, (110, top + 46), "PİYASALAR · SATIŞ (TL)", 32, YEL, 600, "lm", 4)
+        if tm: text(d, (W - 110, top + 46), f"SAAT {tm}", 30, GREY, 600, "rm", 2)
+        for i, (lab, sell, buy, prev, dec) in enumerate(rows):
+            cy = top + 84 + rh * i + rh / 2
+            if i: d.line([(110, cy - rh / 2), (W - 110, cy - rh / 2)], fill=(55, 57, 63), width=2)
+            text(d, (110, cy - 16), lab, 40, WHITE, 700, "lm", 2)
+            if buy is not None: text(d, (112, cy + 30), f"Alış {tr_num(buy, dec)}", 27, GREY, 500, "lm", 1)
+            text(d, (W - 290, cy), tr_num(sell, dec), 66, WHITE, 700, "rm")
+            mini_badge(d, W - 110, cy, sell, prev)
+        y = top + 84 + rh * len(rows)
+        text(d, (W / 2, y + 45), "Değişimler düne göredir · Yatırım tavsiyesi değildir.", 28, GREY, 400, "mm", 1)
+        srcs.append(next(D[k].get("source", "") for k in ("gold", "usd", "eur") if D.get(k)))
+        y += 45
+    text(d, (W / 2, y + 45), "Kaynak: " + " · ".join(s for s in srcs if s), 26, GREY, 400, "mm", 1)
+    im.convert("RGB").save(out, quality=92)
+
 def to_video(jpg, wav, mp4, T=8.0, fps=30):
     """Görselden sesli, hafif yakınlaşan kısa hikâye videosu üretir."""
     import subprocess, numpy as np
@@ -202,7 +292,25 @@ def to_video(jpg, wav, mp4, T=8.0, fps=30):
 def is_rainy(w):
     return w.get("icon") in ("rain", "storm") or (w.get("rain") or 0) >= 50
 
-if __name__ == "__main__":
+if __name__ == "__main__" and "--tek" in sys.argv:
+    # Tek birleşik hikâye: s/YYYY-MM-DD-gunluk.mp4
+    import sounds
+    D = json.load(open([a for a in sys.argv[1:] if a != "--tek"][0]))
+    root = os.path.join(os.path.dirname(HERE), city.DIR); os.makedirs(os.path.join(root, "s"), exist_ok=True)
+    pre = os.path.join(root, "s", D["date"] + "-gunluk"); T = 10.0
+    story_daily(D, pre + ".jpg")
+    w = D.get("weather")
+    if w and is_rainy(w):
+        snd = sounds.rain(T, heavy=(w.get("rain") or 0) >= 75 or w.get("icon") == "storm", thunder=w.get("icon") == "storm")
+    elif w:
+        snd = sounds.wind(T)
+    else:
+        snd = sounds.market(T, 0, 3)
+    sounds.save(snd, pre + ".wav")
+    to_video(pre + ".jpg", pre + ".wav", pre + ".mp4", T)
+    os.remove(pre + ".wav")
+    print("ok", pre + ".mp4")
+elif __name__ == "__main__":
     import sounds
     D = json.load(open(sys.argv[1]))
     root = os.path.join(os.path.dirname(HERE), city.DIR); os.makedirs(os.path.join(root, "s"), exist_ok=True)
