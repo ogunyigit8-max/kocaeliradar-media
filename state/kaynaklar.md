@@ -56,6 +56,7 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
+- 30.12 10:35: okunabildi → sondakika.com (AA/DHA haber sayfaları), bugunkocaeli.com.tr (son dakika listesi).
 - 30.12 08:35: okunabildi → aa.com.tr, savunmasanayist.com, ssbulten.com.tr (TAYFUN Blok-3).
 - 28.12 19:35: okunabildi → sabah.com.tr (yalnızca liste sayfası). Okunamadı (client_error) → istekocaeli.com.
 - 28.12 21:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 10 allowed_domains araması proxy 400.
@@ -70,4 +71,3 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 29.12 15:35: yalnızca arama sonuçları kullanıldı (yeni A/C olayı yok, sayfa okunmadı).
 - 29.12 17:35: yalnızca arama sonuçları kullanıldı (yeni olay yok); Grup 10 allowed_domains araması yine proxy 400, alan kısıtsız arama çalıştı.
 - 29.12 21:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
-- 30.12 08:00 (sabah): okunabildi → bugunkocaeli.com.tr, noktagazetesi.com.tr (haber sayfası), ozgunkocaeli.com.tr (ana sayfa + SEDAŞ listesi), 41havadis.com, kocaelimeydan.com, takvim.com.tr, haber.tr, kocaelibarisgazetesi.com, milliyet/trthaber (AA), posta.com.tr, sozcu.com.tr, iha.com.tr. Okunamadı → kocaeligazetesi.com.tr, kocaelidenge.com, cagdaskocaeli.com.tr, noktagazetesi liste sayfası (client_error); kocaeli.bel.tr (Request Rejected); haberturk.com, gebzehaber.net (PROVENANCE).
