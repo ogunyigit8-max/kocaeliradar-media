@@ -3895,6 +3895,24 @@
    "voice": "emre",
    "sim": true,
    "reel_posted_at": "2026-12-30T08:14:50+03:00"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "08:35",
+   "level": "sabah",
+   "topic": "Sabah videosu (planlı, 12:31): 1 Ocak 2027 Cuma 5 raylı hat ücretsiz (Marmaray, Başkentray, İZBAN, Sirkeci-Kazlıçeşme, Gayrettepe-İstanbul Havalimanı-Halkalı), Cumhurbaşkanı Kararı 12173, Resmî Gazete 30.12.2026 sayı 33476; 31 Aralık ve belediye otobüs/tramvay kapsam dışı (Takvim, Haber TR 30.12)",
+   "file": "v/2026-12-30-marmaray-1-ocak-ucretsiz.mp4",
+   "voice": "aylin",
+   "sim": false
+  },
+  {
+   "date": "2026-12-30",
+   "time": "08:35",
+   "level": "sabah",
+   "topic": "Sabah videosu (planlı, 15:31): 1 Ocak 2027 ilçeler-İzmit otobüs tarifesi: Gebze-Darıca-Çayırova-İzmit 118,50→141 TL, aylık 5.214→6.204 TL; Dilovası 84→100, Körfez/Gölcük/Başiskele 58,75→70, Kartepe 54→64,25, Kandıra 96→114,25, Karamürsel 93→110,75 TL (Büyükşehir Meclisi 17.12; Bugün Kocaeli 29.12, Kocaeli Barış 11.12)",
+   "file": "v/2026-12-30-ilceler-izmit-otobus-zam.mp4",
+   "voice": "emre",
+   "sim": false
   }
  ]
 }
