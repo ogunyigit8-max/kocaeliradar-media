@@ -1,0 +1,15 @@
+{
+ "target": 3000,
+ "file": "v/ozel-3000-takipci.mp4",
+ "status": "ready",
+ "created": "2026-12-30",
+ "approved": "Kullanıcı 30.12.2026'da örneği görüp 'Kur' dedi: 3000'e ulaşınca saat fark etmeksizin önce hikâye, sonra Reels.",
+ "caption": "💛 3000 kişi olduk! Teşekkürler Kocaeli\nBu haritadaki her ışık, sizden biri. İyi ki varsınız.\n\nSiz hangi ilçedensiniz? Yorumlara yazın 👇\n\nGörüntüler üç boyutlu animasyondur.\n\n#kocaeli #kocaeliradar #kocaelihaber #izmit #gebze",
+ "story_done": false,
+ "reel_done": false,
+ "posted_at": null,
+ "followers_at_post": null,
+ "story_media_id": null,
+ "reel_media_id": null,
+ "note": "Paylaşımı yalnızca 'Kocaeli Radar 3000 takipçi kutlaması' görevi yapar. state/milestone.json'a 'ready' yazılmaz: saatlik görevin 0d adımı eşiği 1000 sayıp hemen paylaşır."
+}
