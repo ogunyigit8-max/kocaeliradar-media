@@ -56,6 +56,7 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
+- 30.12 23:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 30.12 22:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 30.12 20:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 1-10 alan adlı aramalar çalıştı.
 - 30.12 19:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 10 alan adlı arama proxy 400.
@@ -70,4 +71,3 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 29.12 07:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 29.12 08:00 (sabah): okunabildi → ozgunkocaeli.com.tr (SEDAŞ listesi, Kocaelikart vize), bugunkocaeli.com.tr, mavikocaeli.com.tr (ana sayfa), 41havadis.com, kocaelikentgazetesi.com, gazetevatan.com, noktagazetesi.com.tr, gazetebirlik.com, bolgehaber.com.tr, mersinhaber.com. Okunamadı → kocaelitv.com.tr, gebzeyenigun.com, daricagazetesi.com.tr (PROVENANCE), kocaelidenge.com, cagdaskocaeli.com.tr, mavimarmaragazetesi.com (client_error).
 - 29.12 10:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 10 alan adlı arama proxy 400.
-- 29.12 11:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
