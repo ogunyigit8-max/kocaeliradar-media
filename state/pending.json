@@ -543,9 +543,11 @@
      "caption": "⚡ Kocaeli elektrik kesintisi 30 Aralık: 5 ilçede, en uzun Gebze Tatlıkuyu 8 saat\nGebze'de 11 mahalle listede; Tatlıkuyu 09.30-17.30, Gaziler 09.00-17.00, Arapçeşme 09.00-13.00.\nİzmit'te 11, Kandıra'da 9 mahallede 09.00-17.00; Çayırova ve Dilovası da listede.\n\nTüm mahalle listesi profilimizde (kaydırmalı liste).\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nGörseller temsilidir.\nKaynak: SEDAŞ (Bugün Kocaeli, Nokta Gazetesi, Özgün Kocaeli) · 30 Aralık 2026\n\n#kocaeli #kocaeliradar #gebze #elektrikkesintisi",
      "voice": "emre",
      "sim": true,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-30T08:14:50+03:00",
+     "story_media_id": "18145124419728262",
+     "reel_media_id": "18057300899829346"
     }
    ],
    "carousel": null

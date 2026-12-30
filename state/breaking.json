@@ -3885,6 +3885,16 @@
    "topic": "Tarama: yeni A/C olayı yok (08:00 öncesi; 0b bekleyen iş yok; 0c slot dışı; 0d yayımlandı, 0e kapalı; 0f: bugün (30.12) ve yarın (31.12) takvimde özel gün yok, 01.01 yeni yıl videosu ready; genel/deprem/kaza-yangın-patlama/okul tatili + spor aramaları: yalnızca eski/planlı haberler (30.12 elektrik kesintisi listeleri, eski lojistik deposu yangını 7-8.12, eski kar tatili başlıkları); takip edilen takımların maçı yok (devre arası)). Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-30",
+   "time": "08:14",
+   "level": "sabah",
+   "topic": "Sabah: 30.12 SEDAŞ planlı kesinti 5 ilçe (Gebze 11 mahalle: Tatlıkuyu 09.30-17.30, Gaziler 09.00-17.00, Arapçeşme 09.00-13.00, Güzeller, Adem Yavuz/Bayramoğlu/Özgürlük/Pelitli kısa, gece Barış/İstasyon/Kazımkarabekir 01.00-04.00; İzmit 11 mahalle 09.00-17.00; Kandıra 9 mahalle 09.00-17.00; Çayırova Cumhuriyet/Adem Yavuz/İnönü/Özgürlük; Dilovası Hacı Akif) + karusel. Başlık açısı: 'Gebze'de 11 mahalle' (en kalabalık ilçe+mahalle sayısı)",
+   "file": "v/2026-12-30-kesinti.mp4",
+   "voice": "emre",
+   "sim": true,
+   "reel_posted_at": "2026-12-30T08:14:50+03:00"
   }
  ]
 }
