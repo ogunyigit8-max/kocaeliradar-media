@@ -4031,6 +4031,17 @@
    "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b bekleyen iş yok; 0c 20:xx slot dışı (kalan: yarın okul var mı 21:31); 0d/0e kapalı; 0f: yarın (31.12) özel gün yok, 01.01 yeni yıl videosu ready). Grup 1-10 + deprem + spor: Derince kaldırım çökmesi (önceden A verildi) takip haberleri, Körfez otomobil yangını ve eski fabrika yangınları; memur/emekli Ocak 2027 zammı henüz açıklanmadı; savunmada yalnızca yıl özetleri/bültenler; F: Gemini Helium, GPT-6.3 Astra vb. eski; spor: yalnızca transfer söylentileri, takip edilen takımların maçı yok (devre arası). Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-30",
+   "time": "21:25",
+   "topic": "KULLANICI İSTEĞİ (30.12 21:00): 1 Ocak 2027 İstanbul Galata Köprüsü Filistin yürüyüşü videosu (Türkiye + Filistin bayraklı; 08.30 başlangıç, 5 camide sabah namazı, Kocaeli'den 150 otobüs (TÜGVA Kocaeli), 04.00-12.00 deniz trafiği kapalı; Sözcü, Yeni Şafak, Milli Gazete, Sabah Kocaeli). Paylaşım 01.01 00:15'te, yeni yıl videosundan SONRA (bu oturumdan planlandı; saatlik görev TEKRAR ÜRETMESİN/PAYLAŞMASIN)",
+   "level": "E",
+   "voice": "emre",
+   "sim": true,
+   "file": "v/2027-01-01-gundem-galata-yuruyusu.mp4",
+   "reel_posted_at": null,
+   "scheduled_at": "2027-01-01T00:15:00+03:00"
   }
  ]
 }
