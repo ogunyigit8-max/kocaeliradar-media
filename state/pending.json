@@ -570,7 +570,31 @@
      "posted_at": null
     }
    ],
-   "carousel": null
+   "carousel": {
+    "dir": "c/2026-12-30-elektrik",
+    "slides": [
+     "c/2026-12-30-elektrik/01.jpg",
+     "c/2026-12-30-elektrik/02.jpg",
+     "c/2026-12-30-elektrik/03.jpg",
+     "c/2026-12-30-elektrik/04.jpg",
+     "c/2026-12-30-elektrik/05.jpg",
+     "c/2026-12-30-elektrik/06.jpg"
+    ],
+    "caption": "⚡ Kocaeli elektrik kesintisi 30 Aralık: 5 ilçede, en uzun Gebze Tatlıkuyu 8 saat\nMahallen listede mi? Kaydır 👉\nGebze, İzmit, Kandıra, Çayırova ve Dilovası'nda planlı çalışma var; İzmit'te 11, Kandıra'da 9 mahalle 09.00-17.00.\nListede mahallesi olan birine gönder.\nPlanlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ (Bugün Kocaeli, Nokta Gazetesi, Özgün Kocaeli) · 30 Aralık 2026\n\n#kocaeli #kocaeliradar #gebze #elektrikkesintisi",
+    "alt_texts": [
+     "Kocaeli 30 Aralık 2026 elektrik kesintisi: 5 ilçe (Gebze, İzmit, Kandıra, Çayırova, Dilovası). En uzun kesinti Gebze Tatlıkuyu 09.30-17.30.",
+     "Kocaeli 30 Aralık elektrik kesintisi özeti: Gebze 11 mahalle 01.00-17.30, İzmit 11 mahalle 09.00-17.00, Kandıra 9 mahalle 09.00-17.00, Çayırova 4 mahalle 10.00-12.00, Dilovası 1 mahalle 09.00-17.00.",
+     "Kocaeli 30 Aralık elektrik kesintisi Gebze: Tatlıkuyu 09.30-17.30; Gaziler 09.00-17.00; Arapçeşme 09.00-13.00; Güzeller 15.00-17.00; Adem Yavuz 09.30-10.00; Adem Yavuz, Bayramoğlu, Özgürlük, Pelitli 10.00-10.30; Barış, İstasyon 01.00-04.00.",
+     "Kocaeli 30 Aralık elektrik kesintisi: Gebze Kazımkarabekir, Tatlıkuyu 01.00-04.00. İzmit Ağaçağıl, Bulduk, Çağırgan, Çakmaklar, Çalca, Çavuşlu, Fethiye, Kulmahmut, Tahtalı, Tatarahmet, Terziler 09.00-17.00. Kandıra Akçaova, Akıncı, Avdan, Yağcılar, Döngelli, Kırkarmut 09.00-17.00.",
+     "Kocaeli 30 Aralık elektrik kesintisi: Kandıra Sinanlıbilallı, Sucuali, Yusufça 09.00-17.00. Çayırova Cumhuriyet 10.00-12.00; Adem Yavuz, İnönü, Özgürlük 10.30-11.00. Dilovası Hacı Akif 09.00-17.00.",
+     "Kocaeli Radar: kesinti listesini kaydet, mahallesi listede olan birine gönder, takip et. Arıza bildirimi SEDAŞ 186."
+    ],
+    "story_done": true,
+    "post_done": true,
+    "posted_at": "2026-12-30T08:46:43+03:00",
+    "media_id": "17993573645882582",
+    "story_media_id": "17965277100256916"
+   }
   }
  ]
 }
