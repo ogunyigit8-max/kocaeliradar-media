@@ -56,6 +56,7 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
+- 30.12 13:35: okunabildi → fanatik.com.tr (Uğur Kaan Yıldız sözleşme uzatma, eski).
 - 30.12 12:35: okunabildi → haberturk.com (maç programı, önbellek 09:50). Okunamadı → kocaeligazetesi.com.tr (client_error), sondakika.com/kocaeli (izin zaman aşımı).
 - 30.12 11:35: okunabildi → sondakika.com/kocaeli-izmit (canlı); bugunkocaeli.com.tr son dakika sayfası yalnızca önbellek (07:55) geldi.
 - 30.12 10:35: okunabildi → sondakika.com (AA/DHA haber sayfaları), bugunkocaeli.com.tr (son dakika listesi).
