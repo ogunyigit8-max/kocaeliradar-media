@@ -579,6 +579,12 @@ def main(spec):
     p.stdin.close(); p.wait()
     os.replace(tmp, out); os.remove(wavp)
     print("OK", out, round(T, 1), "sn")
+    try:  # KULLANICI İSTEĞİ 31.12.2026: Reels sonuna 3D kapanış animasyonu
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import outro_append
+        outro_append.safe_append(out)
+    except Exception as e:
+        print("UYARI: kapanış animasyonu:", repr(e))
 
 
 if __name__ == "__main__":

@@ -15,6 +15,7 @@
 - Kelime kelime sarıya dönen altyazı (Speko transcribe "words"), altta kayan haber şeridi, kaynak satırı.
 - 2. ve sonraki sahnelerin big/sub yazısı ortada cam BİLGİ KARTI olur (sayılar sıfırdan sayar).
 - Kapanış: logo + "KOCAELİ RADAR'I TAKİP ET" + @kocaeliradar41.
+- 3D KAPANIŞ ANİMASYONU (kullanıcı 31.12.2026'da istedi): her Reels'in sonuna 3.2 sn'lik 3D Radar Pin animasyonu (tools/assets/outro3d.mp4) OTOMATİK eklenir (news.py, ozelgun.py, celebrate.py → tools/outro_append.py). Elle: `python3 tools/outro_append.py <mp4>`; iki kez eklemez. Kalite kontrolünde son kare bu animasyondur.
 - Olay canlandırılıyorsa "TEMSİLİ CANLANDIRMA" etiketi; caption'a "Görseller temsilidir."
 
 ## 3D dünyalar (spec'teki "sim"/"anim"/kategoriye göre otomatik)

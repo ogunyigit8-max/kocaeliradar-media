@@ -661,6 +661,7 @@ def main(spec_path):
             json.dump(sp3, open(p3, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
             print("3D sinematik üretim (tools/news3d):", p3, flush=True)
             _n3.main(p3)
+            _append_outro(S0)
             return
         except BaseException as e:  # noqa: BLE001 (SystemExit dahil)
             if isinstance(e, KeyboardInterrupt):
@@ -750,6 +751,17 @@ def main(spec_path):
     p.stdin.close(); p.wait()
     os.replace(tmp, out); os.remove(wavp)
     print("OK", out, round(T, 1), "sn")
+    _append_outro(S)
+
+
+def _append_outro(S):
+    # KULLANICI İSTEĞİ 31.12.2026: her Reels'in sonuna 3D kapanış animasyonu (tools/outro_append.py)
+    if os.environ.get("RADAR_CITY", "kocaeli") != "kocaeli":
+        return
+    sys.path.insert(0, HERE)
+    import outro_append
+    out = S["out"] if os.path.isabs(S["out"]) else os.path.join(os.path.dirname(HERE), S["out"])
+    outro_append.safe_append(out)
 
 
 if __name__ == "__main__":
