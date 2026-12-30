@@ -3913,6 +3913,16 @@
    "file": "v/2026-12-30-ilceler-izmit-otobus-zam.mp4",
    "voice": "emre",
    "sim": false
+  },
+  {
+   "date": "2026-12-30",
+   "time": "08:35",
+   "topic": "ROKETSAN TAYFUN Blok-3 balistik füzesi kafile kabul testlerini 28.12'de tamamlayıp TSK envanterine girdi; teslim töreni MSB ve TSK komuta kademesinin katılımıyla (AA 28.12, SSBülten 29.12, SavunmaSanayiST 29.12)",
+   "level": "D",
+   "voice": "aylin",
+   "sim": false,
+   "file": "v/2026-12-30-savunma-tayfun-blok3.mp4",
+   "reel_posted_at": null
   }
  ]
 }
