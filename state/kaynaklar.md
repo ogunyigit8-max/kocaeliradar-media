@@ -61,7 +61,6 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 30.12 11:35: okunabildi → sondakika.com/kocaeli-izmit (canlı); bugunkocaeli.com.tr son dakika sayfası yalnızca önbellek (07:55) geldi.
 - 30.12 10:35: okunabildi → sondakika.com (AA/DHA haber sayfaları), bugunkocaeli.com.tr (son dakika listesi).
 - 30.12 08:35: okunabildi → aa.com.tr, savunmasanayist.com, ssbulten.com.tr (TAYFUN Blok-3).
-- 28.12 21:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 10 allowed_domains araması proxy 400.
 - 29.12 00:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 29.12 01:35: Okunamadı (client_error) → ozgurkocaeli.com.tr, istekocaeli.com.
 - 29.12 07:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
