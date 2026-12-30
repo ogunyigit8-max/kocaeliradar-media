@@ -3979,6 +3979,16 @@
    "topic": "Tarama: yeni A/C olayı yok (16:07 3000 kutlama Reels sonrası 60 dk dolmadı, bu saat yalnızca A/C; 0b bekleyen iş yok; 0c 16:xx slot dışı, 30.12 sabah serisi tamamlandı; 0d yayımlandı, 0e kapalı; 0f: bugün/yarın (31.12) özel gün yok, 01.01 yeni yıl videosu ready; genel/deprem/kaza-yangın-patlama/uyarı-okul tatili + spor aramaları: yalnızca eski/seviye dışı haberler (eski doğal gaz patlaması ve parfüm deposu yangını başlıkları, Derince metro çalışmaları durduruldu - A değil, 31.12 tam gün ders); takip edilen takımların maçı yok (devre arası)). Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:35",
+   "topic": "Derince Sırrıpaşa Mah. Denizciler Caddesi'nde aynı kaldırım 4. kez çöktü (30.12 ~15:00), çukura düşen 65 yaşındaki kişi hastanede hayatını kaybetti; Ulaştırma Bakanlığı metro çalışmalarını durdurdu (Büyükakın açıklaması); neden teknik incelemeyle belirlenecek (İHA/Hürriyet, Sondakika, NTV, Kocaeli TV)",
+   "level": "A",
+   "voice": "emre",
+   "sim": false,
+   "file": "v/2026-12-30-sondakika-derince-cokme.mp4",
+   "reel_posted_at": null
   }
  ]
 }
