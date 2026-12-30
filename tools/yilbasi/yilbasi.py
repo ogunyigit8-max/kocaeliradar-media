@@ -12,6 +12,7 @@ spec: {"out": "v/2026-12-30-aksam-yilbasi-hava.mp4", "source": "Kaynak: ...", "e
    "h":18.0,"yer":"kule"},              # h: kulenin gösterdiği saat (24 = gece yarısı, 32 = ertesi sabah 08); ARTAN sırada
   {"type":"saat","label":"31 ARALIK · 21.00","value":"4°","sub":"Parçalı bulutlu","note":"Yağış yok","h":21,"yer":"yan",
    "rain":0,"snow":0,"cloud":0.3, ...}],# rain/snow/cloud 0-1: YALNIZCA kaynaktaki tahmine göre
+ "fisek_kapanis": true (can kaybı olan günde false),
  "outro_title":["Mutlu yıllar","Kocaeli"], "outro_wav":".."}
 yer: kule (ortada yakın) | yan (kule sağda, yazı solda) | kartepe (karlı zirve) | genis (şehir + körfez) | son (kapanış)
 value'da "/" KULLANMA; aralığı "2–15°" yaz. Son bilgi sahnesi gece yarısı (h 24) olsun: kapanış havai fişekle geceye bağlanır.
@@ -47,7 +48,7 @@ def main(sp, kare=False):
     T = C["T"] = round(t, 3); rng = np.random.default_rng(3); fs = []
     cols = ["255,210,110", "255,120,150", "120,200,255", "170,255,190", "230,170,255"]
     fz = C.get("fisek_sahne"); fz = [] if fz is None else fz if isinstance(fz, list) else [fz]
-    for si in sorted(set(fz) | {len(sc) - 1}):
+    for si in sorted(set(fz) | ({len(sc) - 1} if C.get("fisek_kapanis", True) else set())):
         a, d = sc[si]["t0"] + (-.4 if si == 0 else .7), sc[si]["dur"]; q = a
         while q < a + d - 1.0:
             fs.append([round(q, 2), int(rng.uniform(150, 930)), int(rng.uniform(560, 960)), int(rng.uniform(190, 330)), cols[int(rng.integers(5))], int(rng.integers(1e6))]); q += rng.uniform(.28, .6)

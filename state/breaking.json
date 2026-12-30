@@ -3991,6 +3991,16 @@
    "reel_posted_at": "2026-12-30T17:48:32+03:00",
    "story_media_id": "17939487894430533",
    "reel_media_id": "18011171307009680"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:58",
+   "topic": "aksam-ozel: yılbaşı hava tahmini 31.12 5-14 derece yağışsız, Kartepe ilçesi 3-14, 1 Ocak 6-16; kar yok (MGM; Kocaeli TV, Özgün Kocaeli)",
+   "level": "aksam",
+   "voice": "aylin",
+   "sim": true,
+   "file": "v/2026-12-30-aksam-yilbasi-hava.mp4",
+   "reel_posted_at": null
   }
  ]
 }
