@@ -580,9 +580,11 @@
      "voice": "aylin",
      "sim": true,
      "slot": "aksam-ozel",
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-30T18:51:32+03:00",
+     "story_media_id": "18121152722149132",
+     "reel_media_id": "18605935969070033"
     },
     {
      "file": "v/2026-12-30-aksam-yarin-okul-31-aralik.mp4",
