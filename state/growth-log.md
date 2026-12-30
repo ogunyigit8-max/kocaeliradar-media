@@ -421,3 +421,16 @@
 - Kod değişikliği yok (3D üretim news3d'de, kapsam dışı; news.py/carousel.py için veriye dayalı küçük değişiklik ihtiyacı yok).
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/
 **Bildirilen:** Windsor açıldı + rekor gün/3D etkisi + kesinti başlığında ilçe adı önerisi.
+
+## 2026-12-30 (Çar, ~23:45 TSİ) — günlük analiz
+**Hesap:** 3.492 takipçi (29.12 run'da 2.273) → 3.000 eşiği 30.12'de aşıldı; 29.12 tahmini "3.000 ≈ 08–15.01" idi (9 gün erken). Günlük yeni: 28.12 +234 · 29.12 +668 (rekor). Erişim/gün 29.12 30,0 bin · 30.12 65,4 bin (rekor; takip etmeyen %97; 1.767 paylaşım, 193 kayıt). 23–29.12 ≈ +162/gün; 10→30.12 ≈ +108/gün. Yeni projeksiyon (TAHMİN): 5.000 ≈ 10–15.01.
+- En iyi: 30.12 12:35 Marmaray 1 Ocak ücretsiz (Gebze açısı) 52,5 bin / 1.003 paylaşım / 115 kayıt, atlama %40,8 (hesap rekoru); 29.12 15:48 yılbaşı tedbirleri 20,4 bin / 839 payl. (%4,3); 29.12 18:36 41B hattı 16,1 bin / 394 payl. / 92 kayıt / 28 yorum, atlama %31,1, ort. 18,0 sn; 30.12 kesinti 7,8 bin.
+- En kötü: 30.12 16:06 3.000 kutlaması 243 (%79,3; otobüs Reels'inden 29 dk sonra), 30.12 09:17 TAYFUN Blok-3 (savunma) 316 (%55,6), 30.12 18:51 "yılbaşında kar var mı" 324 (%58,6; Derince A'dan 63 dk sonra), 28.12 2.000 kutlaması 463 (%72,9).
+- Bulgular: "1 Ocak'ta ne değişiyor" — ücretsiz/yeni hizmet >> zam (otobüs 2,3 bin, Kocaelikart 1,5 bin, taksi 846); "değişiklik yok" cevaplı haber zayıf (kar yok 324; "yarın tam gün ders" 1,9 bin/0 payl.); kutlama Reels'i 3/3 başarısız; savunma Reels'i 2/2 ~300 erişim, 0 paylaşım; 30.12 7 Reels, 2 aralık ihlali (29 dk, 63 dk + zayıf konu).
+- Karusel (28–30.12, 3): 440–572 erişim, 0 takip. Hikâyeler (30.12, 9): 43–377 erişim (29.12: 38–152), 4 paylaşım.
+- Yorumlar (~40): 41B'ye 28 yorum (güzergâh/mahalle talepleri, otobüs kalabalığı) → durak listesi/tanıtım takip haberi önerisi; Marmaray'da 2 siyasi polemik (cevapsız), Derince'de taziye/sorumluluk; 1 iş ilanı spam'i.
+- Algoritma: keywordseverywhere (güncelleme 26.12): 19.12 sonrası platform değişikliği yok (yalnız 18.12 Mosseri girdisine "link in bio" video notu, genç hesap kronolojik akış ilk faz, Meta v. Bonta duruşma notları). SocialPilot (2027 başlıklı): Trial Reels 1.000+ takipçili herkese açık hesaplarda — artık uygunuz (growth.md "Deneme Reels" kararı zaten var).
+- growth.md: Durum/projeksiyon, en iyi videolar, Yorumlar (41B), Paylaşım aralığı ihlali, "1 Ocak değişiklikleri", "değişiklik yok" haberi, savunma n=2, kutlama 3/3, hikâye/karusel, saat verisi güncellendi; 3 eski satır budandı (136 satır).
+- Kod değişikliği yok (Reels üretimi news3d'de, kapsam dışı; bulgular içerik/zamanlama kaynaklı, news.py/carousel.py'de veriye dayalı ayar ihtiyacı yok).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://www.socialpilot.co/blog/instagram-reels-algorithm
+**Bildirilen:** 3.000 eşiği/rekor erişim + kutlama Reels'ini hikâyeye alma ve savunma Reels'ini azaltma önerisi (yeni) + 41B takip haberi + 21:3x/aralık ihlali.
