@@ -1,35 +1,36 @@
 [
- {
-  "date": "2026-11-24",
-  "name": "Öğretmenler Günü",
-  "type": "kutlama",
-  "file": "v/ozel-2026-11-24-ogretmenler-gunu.mp4",
-  "title": "24 Kasım Öğretmenler Günümüz kutlu olsun",
-  "caption": "🍎 24 Kasım Öğretmenler Günümüz kutlu olsun!\nİzmit'ten Gebze'ye, Kandıra'dan Karamürsel'e; 12 ilçemizde sınıfları sabırla, emekle ve sevgiyle aydınlatan tüm öğretmenlerimize teşekkürler.\nBize harfleri, sayıları ve hayal kurmayı öğreten herkesin günü kutlu olsun.\n\nUnutamadığın öğretmenini yorumlarda etiketle 👇\n\n#kocaeli #kocaeliradar #öğretmenlergünü #24kasım #öğretmen",
-  "voice": "emre",
-  "status": "ready",
-  "posted_at": null
- },
- {
-  "date": "2026-12-10",
-  "name": "Regaip Kandili",
-  "type": "dini",
-  "file": "v/ozel-2026-12-10-regaip-kandili.mp4",
-  "title": "Regaip Kandiliniz mübarek olsun",
-  "caption": "🌙 Regaip Kandiliniz mübarek olsun!\nİzmit'ten Gebze'ye, Kandıra'dan Karamürsel'e 12 ilçemizin tüm hanelerine huzur, sağlık ve bereket dileriz.\nBu mübarek gecede dualarınız kabul olsun.\n\nKandil mesajını yorumlara yaz 👇\n\n#kocaeli #kocaeliradar #regaipkandili #kandil #hayırlıkandiller",
-  "voice": "emre",
-  "status": "published",
-  "posted_at": "2026-12-10T07:55:00+03:00"
- },
- {
-  "date": "2027-01-01",
-  "name": "Yeni yıl",
-  "type": "kutlama",
-  "file": "v/ozel-2027-01-01-yeni-yil.mp4",
-  "title": "Hoş geldin 2027, mutlu yıllar Kocaeli",
-  "caption": "🎉 Mutlu yıllar Kocaeli! Hoş geldin 2027\nİzmit'ten Gebze'ye, Kandıra'dan Karamürsel'e 12 ilçemizin yeni yılı kutlu olsun.\nYeni yıl evlerinize sağlık, huzur ve bereket; hepimize güzel haberler getirsin.\n\nYeni yıl dileğini yorumlara yaz 👇\n\n#kocaeli #kocaeliradar #yeniyıl #2027 #mutluyıllar",
-  "voice": "emre",
-  "status": "ready",
-  "posted_at": null
- }
+  {
+    "date": "2026-11-24",
+    "name": "Öğretmenler Günü",
+    "type": "kutlama",
+    "file": "v/ozel-2026-11-24-ogretmenler-gunu.mp4",
+    "title": "24 Kasım Öğretmenler Günümüz kutlu olsun",
+    "caption": "🍎 24 Kasım Öğretmenler Günümüz kutlu olsun!\nİzmit'ten Gebze'ye, Kandıra'dan Karamürsel'e; 12 ilçemizde sınıfları sabırla, emekle ve sevgiyle aydınlatan tüm öğretmenlerimize teşekkürler.\nBize harfleri, sayıları ve hayal kurmayı öğreten herkesin günü kutlu olsun.\n\nUnutamadığın öğretmenini yorumlarda etiketle 👇\n\n#kocaeli #kocaeliradar #öğretmenlergünü #24kasım #öğretmen",
+    "voice": "emre",
+    "status": "ready",
+    "posted_at": null
+  },
+  {
+    "date": "2026-12-10",
+    "name": "Regaip Kandili",
+    "type": "dini",
+    "file": "v/ozel-2026-12-10-regaip-kandili.mp4",
+    "title": "Regaip Kandiliniz mübarek olsun",
+    "caption": "🌙 Regaip Kandiliniz mübarek olsun!\nİzmit'ten Gebze'ye, Kandıra'dan Karamürsel'e 12 ilçemizin tüm hanelerine huzur, sağlık ve bereket dileriz.\nBu mübarek gecede dualarınız kabul olsun.\n\nKandil mesajını yorumlara yaz 👇\n\n#kocaeli #kocaeliradar #regaipkandili #kandil #hayırlıkandiller",
+    "voice": "emre",
+    "status": "published",
+    "posted_at": "2026-12-10T07:55:00+03:00"
+  },
+  {
+    "date": "2027-01-01",
+    "name": "Yeni yıl",
+    "type": "kutlama",
+    "file": "v/ozel-2027-01-01-yeni-yil-3d.mp4",
+    "title": "Hoş geldin 2027, mutlu yıllar Kocaeli",
+    "caption": "🎉 Mutlu yıllar Kocaeli! Hoş geldin 2027\nDerince'den Kandıra'ya, Çayırova'dan Kartepe'ye 12 ilçemize selam olsun. Sofrasının başında olanlara da, bu gece nöbette olanlara da.\nYeni yıl evlerinize sağlık, huzur ve bereket getirsin; haberlerimiz hep güzel olsun.\n\nİlçeni ve yeni yıl dileğini yorumlara yaz 👇\nGörseller temsilidir.\n\n#kocaeli #kocaeliradar #yeniyıl #2027 #mutluyıllar",
+    "voice": "emre",
+    "status": "ready",
+    "posted_at": null,
+    "note": "Kullanıcı 31.12 17:14'te eski yeni-yil.mp4'ü beğenmedi, 3D sürüm istedi; eskisi PAYLAŞILMAYACAK, YENİDEN ÜRETME."
+  }
 ]
