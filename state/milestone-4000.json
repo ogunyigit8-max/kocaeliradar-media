@@ -1,12 +1,14 @@
 {
  "target": 4000,
  "file": "v/ozel-4000-takipci.mp4",
- "status": "publishing",
+ "status": "published",
  "created": "2026-12-31",
  "approved": "Kullanıcı 31.12.2026 09:38'de örneği kontrol edip '4000 olmuşsa paylaş' dedi.",
  "caption": "💛 4000 kişi olduk! Teşekkürler Kocaeli\nŞafakta körfez, öğlen liman, akşam Kartepe ve tribünler, gece şehrin ışıkları... Günün her saatinde sizin için buradayız. İyi ki varsınız.\n\nBu videoyu bir Kocaeliliye gönderin 👇\nSizce Kocaeli'nin en güzel saati hangisi? Yorumlara yazın.\n\nGörüntüler üç boyutlu temsilî canlandırmadır.\n\n#kocaeli #kocaeliradar #kocaelihaber #izmit #gebze",
- "story_done": false,
- "reel_done": false,
- "posted_at": null,
- "followers_at_post": 4014
+ "story_done": true,
+ "reel_done": true,
+ "posted_at": "2026-12-31T09:42:19+03:00",
+ "followers_at_post": 4014,
+ "story_media_id": "18200117338396406",
+ "reel_media_id": "17965445502256983"
 }
