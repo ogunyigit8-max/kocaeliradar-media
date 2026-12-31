@@ -675,14 +675,16 @@
      "caption": "✨ Kocaeli'nin 2026'sı ve 2027'ye ilk adım\nSevindik, üzüldük, yan yana durduk. Yitirdiğimiz tüm canları saygıyla anıyoruz.\nHer geçen gün biraz daha kalabalığız. İyi ki varsınız, iyi ki birlikteyiz 💛\n\nSen 2026'dan en çok neyi unutmayacaksın? Yorumlara yaz 👇\nBu yılı birlikte yaşadığın bir Kocaeliliye gönder.\nGörseller temsilidir.\nKaynak: Nokta Gazetesi, NTV, Habertürk, Yeni Şafak, Gazete Vatan, Çağdaş Kocaeli\n\n#kocaeli #kocaeliradar #izmit #2027 #kocaelispor",
      "voice": "aylin",
      "sim": true,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null,
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2026-12-31T18:38:14+03:00",
      "note": "DİKKAT (18:31): Reels 89 sn, Instagram hikâyesi en fazla 60 sn kabul eder. create_story için 'story_file' adresini, create_video_post için 'file' adresini kullan. 18:31'de hikâye + Reels. Kullanıcı 31.12 17:09 onayladı; eski 'kocaelinin-2026si.mp4' yerine geçti, eskisi PAYLAŞILMAYACAK. Akşam görevi 21:31 için 1 video üretebilir.",
      "file": "v/2026-12-31-aksam-kocaelinin-2026si-12-ay.mp4",
      "title": "Kocaeli'nin 2026'sı ve 2027'ye ilk adım",
      "slot": "ozel",
-     "story_file": "v/2026-12-31-aksam-kocaelinin-2026si-hikaye.mp4"
+     "story_file": "v/2026-12-31-aksam-kocaelinin-2026si-hikaye.mp4",
+     "story_media_id": "18082493021465177",
+     "reel_media_id": "18085279100754397"
     },
     {
      "file": "v/2026-12-31-aksam-yilbasi-ek-sefer.mp4",
