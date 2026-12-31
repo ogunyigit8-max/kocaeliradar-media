@@ -4152,6 +4152,13 @@
    "topic": "Tarama: yeni A/C olayı yok (09:42 4000 kutlama Reels sonrası 60 dk dolmadı, bu saat yalnızca A/C; 0b bekleyen iş yok; 0c 10:xx slot dışı (sıradaki motorin 12:31); 0d yayımlandı, 0e kapalı; 0f: bugün özel gün yok, 01.01 yeni yıl videosu ready, 00:00 sonrası paylaşılacak). Grup 1-6 + genel/deprem/kaza-yangın/valilik + spor aramaları: yalnızca eski/seviye dışı haberler (Valilik yılbaşı tedbirleri - rutin, eski doğal gaz patlaması başlıkları, elektrikli araç yangını müdahalesi, yılbaşı kesinti yok haberi; Kocaeli'de hissedilen yeni deprem yok); takip edilen takımların maçı yok (devre arası, Süper Kupa haberleri). Video yapılmadı",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2026-12-31",
+   "time": "11:40",
+   "topic": "Öğlen özel videosu (kullanıcı isteği, planlı 15:31): 1 Ocak'ta neler değişiyor derlemesi (asgari ücret net 36.521 TL; taksi 250, vapur 60,50 TL; Gebze 41B, 480A/525/560 kalkıyor; indirimli Kocaelikart vize son gün 1 Ocak; 1 Ocak Marmaray ücretsiz; akaryakıtta Ocak-Haziran ÖTV artışı yok)",
+   "level": "oglen",
+   "reel_posted_at": null
   }
  ]
 }
