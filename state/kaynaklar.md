@@ -56,6 +56,7 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
+- 31.12 11:35: okunabildi → ntv.com.tr (deprem listesi), afyonturkeligazetesi.com, iscihaber.net. Okunamadı (client_error) → kocaelihalkgazetesi.com; Grup 10 alan adlı arama proxy 400.
 - 31.12 10:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 31.12 09:35: ozgurkocaeli.com.tr client_error (okunamadı); bugunkocaeli.com.tr okundu; Grup 10 alan adlı arama proxy 400.
 - 31.12 08:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 10 alan adlı arama proxy 400.
@@ -70,4 +71,3 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 30.12 13:35: okunabildi → fanatik.com.tr (Uğur Kaan Yıldız sözleşme uzatma, eski).
 - 30.12 12:35: okunabildi → haberturk.com (maç programı, önbellek 09:50). Okunamadı → kocaeligazetesi.com.tr (client_error), sondakika.com/kocaeli (izin zaman aşımı).
 - 30.12 11:35: okunabildi → sondakika.com/kocaeli-izmit (canlı); bugunkocaeli.com.tr son dakika sayfası yalnızca önbellek (07:55) geldi.
-- 30.12 10:35: okunabildi → sondakika.com (AA/DHA haber sayfaları), bugunkocaeli.com.tr (son dakika listesi).
