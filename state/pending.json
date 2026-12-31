@@ -674,22 +674,10 @@
      "story_done": false,
      "reel_done": false,
      "posted_at": null,
-     "note": "üretimde (kullanıcı 31.12 10:55 onayladı); dosya hazır değilse paylaşma",
-     "file": "v/2026-12-31-aksam-yilbasi-yol-rehberi.mp4",
-     "title": "Yılbaşı gecesi yol ve ulaşım rehberi",
-     "slot": "aksam"
-    },
-    {
-     "caption": "",
-     "voice": null,
-     "sim": false,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null,
-     "note": "üretimde (kullanıcı 31.12 10:55 onayladı); dosya hazır değilse paylaşma",
+     "note": "üretimde (kullanıcı 31.12 10:55 onayladı); dosya hazır değilse paylaşma (18:31; akşam görevi 21:31 için 1 video üretir)",
      "file": "v/2026-12-31-aksam-kocaelinin-2026si.mp4",
      "title": "Kocaeli'nin 2026'sı",
-     "slot": "aksam"
+     "slot": "ozel"
     }
    ],
    "carousel": null
