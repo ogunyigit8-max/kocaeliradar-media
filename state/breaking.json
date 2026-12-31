@@ -4101,6 +4101,12 @@
       "time": "05:35",
       "topic": "Tarama: yeni A/C olayı yok (gece, yalnızca A/C; 0b bekleyen iş yok; 0c slot dışı; 0d yayımlandı, 0e kapalı; 0f: yeni yıl videosu ready, 01.01 00:00 sonrası paylaşılacak). Genel/deprem/kaza-yangın/valilik uyarı aramalarında yalnızca eski veya seviye dışı haberler (Derince kaldırım çökmesi önceden verildi; yılbaşı elektrik kesintisi yok, akaryakıt indirimi, hava durumu); takip edilen takımların maçı yok (devre arası). Video yapılmadı",
       "level": null
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:35",
+      "topic": "Tarama: yeni A/C olayı yok (gece, yalnızca A/C; 0b bekleyen iş yok; 0c slot dışı; 0d yayımlandı, 0e kapalı; 0f: yeni yıl videosu ready, 01.01 00:00 sonrası paylaşılacak). Genel/deprem/kaza-yangın-patlama/valilik uyarı aramalarında yalnızca eski haberler (Derince kaldırım çökmesi önceden verildi, eski doğal gaz patlaması, 6-7 Aralık kar tatili); takip edilen takımların maçı yok (devre arası). Video yapılmadı",
+      "level": null
     }
   ]
 }
