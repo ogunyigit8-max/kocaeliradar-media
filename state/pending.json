@@ -683,9 +683,22 @@
      "title": "Kocaeli'nin 2026'sı ve 2027'ye ilk adım",
      "slot": "ozel",
      "story_file": "v/2026-12-31-aksam-kocaelinin-2026si-hikaye.mp4"
+    },
+    {
+     "file": "v/2026-12-31-aksam-yilbasi-ek-sefer.mp4",
+     "title": "Kocaeli'de bu gece 02.45'e kadar otobüs ve tramvaya ek sefer",
+     "caption": "🚋 Kocaeli'de bu gece 02.45'e kadar otobüs ve tramvaya ek sefer\n31 Aralık'ı 1 Ocak'a bağlayan gece 8 otobüs hattına (11, 33, 100, 135, 145, 490, 500, 510B) ve T2-T3 tramvayına ek sefer var.\nTramvayda Kuruçeşme'den son kalkış Şehir Hastanesi yönüne 02.30, Kartepe yönüne 02.45. Gebze-Darıca'da son ek seferler 02.00: 490 Fatih Tren İstasyonu, 500 Darıca, 510B Kentönü.\nSaatler kalkış noktasına göredir; yola çıkmadan e-Komobil'den kontrol et.\n\nBu gece eve toplu taşımayla dönecek birine gönder.\nGörseller temsilidir.\nKaynak: Kocaeli Büyükşehir (Bugün Kocaeli, RayHaber, Kocaeli TV) · 31 Aralık 2026\n\n#kocaeli #kocaeliradar #gebze #kocaelibüyükşehir #kocaelihaber",
+     "voice": "aylin",
+     "sim": true,
+     "slot": "aksam",
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null,
+     "note": "21:31'de paylaşılacak. Yalnızca 31.12 gecesi için geçerli: 1 Ocak'a kalırsa PAYLAŞMA."
     }
    ],
-   "carousel": null
+   "carousel": null,
+   "aksam_note": "Akşam görevi 1 video üretti (yılbaşı gecesi ek seferler, 21:31). 18:31 için onaylı yıl özeti zaten sırada olduğundan 2 sınırı doldu. Elenenler: 2027 köprü/otoyol ücretleri (resmi tarife yok, hesaplama/tahmin), Körfez Burcu Sokak kapanması (küçük ölçek), 1 Ocak zamları ve 41B (önceden verildi), hava (uyarı yok)."
   }
  ]
 }

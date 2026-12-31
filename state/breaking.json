@@ -4210,6 +4210,13 @@
    "time": "17:35",
    "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b bekleyen iş yok; 0c 17:xx slot dışı (sıradaki yıl özeti 18:31; 60 dk kuralı korunsun diye rutin haber videoya çevrilmedi); 0d yayımlandı, 0e kapalı; 0f: 01.01 yeni yıl videosu ready, 00:00 sonrası paylaşılacak). Grup 1-9 + genel/deprem/spor aramaları: yalnızca eski/seviye dışı haberler (Derince göçük kurbanı defnedildi - olay önceden A verildi; yılbaşı otobüs/tramvay saatleri, kuyumcu saatleri, altın, vefat listesi rutin; Kocaelispor Muharrem Cinan ayrılığı ve 4 futbolcu sakatlık açıklaması - büyük transfer/ciddi sakatlık değil; memur/emekli Ocak 2027 zammı henüz açıklanmadı; savunmada yeni ilk test yok; GPT-6.3 Astra eski); takip edilen takımların futbol maçı yok (devre arası). Grup 10 alan adlı arama proxy 400. Video yapılmadı.",
    "level": null
+  },
+  {
+   "date": "2026-12-31",
+   "time": "18:06",
+   "topic": "Akşam videosu (planlı 21:31): yılbaşı gecesi 8 otobüs hattı ve T2/T3 tramvaya ek sefer (son tramvay Kuruçeşme 02.45; Gebze-Darıca 490/500/510B son 02.00)",
+   "level": "aksam",
+   "reel_posted_at": null
   }
  ]
 }
