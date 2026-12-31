@@ -626,6 +626,35 @@
     "story_media_id": "17965277100256916"
    },
    "aksam_note": "Akşam görevi 1 video üretti (yarın okul var mı). Aynı anda başka oturum yılbaşı hava videosunu (aksam-ozel) sıraya koyduğu için 2 sınırı doldu, ikinci üretilmedi. Bakılıp elenenler: motorin 3,26 TL indirim (resmi teyit yok, sektör beklentisi), 41B hattı (29.12'de verildi), 2,2 milyarlık yatırım özeti (tanıtım niteliğinde), Derince çökmesi (son dakika olarak verildi)."
+  },
+  {
+   "date": "2026-12-31",
+   "created_at": "2026-12-31T08:13:20+03:00",
+   "status": "scheduled",
+   "note": "31.12: SEDAŞ planlı kesinti yok (Kocaeli Gazetesi başlığı: yılın son günü elektrik kesilmeyecek; sayfa okunamadı) → kesinti Reels'i/karusel yok. Yeterli doğrulanmış haber bulunamadığı için 2 video (motorin videosu üretimde).",
+   "videos": [
+    {
+     "file": "v/2026-12-31-gebze-3-hat-kalkiyor-41b.mp4",
+     "title": "Gebze'de 1 Ocak'ta 3 hat kalkıyor: 41B dönemi başlıyor",
+     "caption": "🚌 Gebze'de 1 Ocak'ta 3 hat kalkıyor: 41B dönemi başlıyor\n1 Ocak 2027'de Gebze, Darıca, Çayırova ve Dilovası'nda 41B ortak havuz sistemi başlıyor. 480A (Kirazpınar–Mutlukent), 525 (Kentönü–Nenehatun–Gebze) ve 560 (Fatih Tren İstasyonu–Çayırova–Adliye–Gebze Otogar) hatları iptal ediliyor.\n552 otogar bölgesine kadar uzatılıyor, 431'in güzergâhı yeniden düzenleniyor. Sistemde 439 araç ve 69 hat olacak; 41B hattı 77 km.\n\nBu hatları kullanan birine gönder.\n\nGörseller temsilidir.\nKaynak: Kocaeli TV, Darıca Gazetesi\n\n#kocaeli #kocaeliradar #gebze #kocaelibüyükşehir #kocaelihaber",
+     "voice": "aylin",
+     "sim": true,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
+    },
+    {
+     "file": "v/2026-12-31-motorin-indirim-otv.mp4",
+     "title": "Motorine 3,26 TL indirim: Ocak–Haziran'da ÖTV zammı da yok",
+     "caption": "⛽ Motorine 3,26 TL indirim: Ocak–Haziran'da ÖTV zammı da yok\nMotorinin litresine 31 Aralık'tan geçerli 3 lira 26 kuruş indirim geldi; 50 litrelik depoda yaklaşık 163 TL tasarruf. Benzin ve LPG'de indirim yok.\n31 Aralık 2026 tarihli Resmî Gazete'deki kararla benzin, motorin ve LPG'de 2027'nin ilk 6 ayında otomatik ÖTV artışı yapılmayacak; karar 4 Ocak'ta yürürlüğe giriyor. Pompa fiyatları petrol ve kura göre yine değişebilir.\n\nDepoyu bugün dolduracak birine gönder.\n\nGörseller temsilidir.\nKaynak: Enerji Günlüğü, GDH, İHA (Sondakika.com), Ensonhaber\n\n#kocaeli #kocaeliradar #izmit #ekonomi #motorin",
+     "voice": "emre",
+     "sim": true,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null
+    }
+   ],
+   "carousel": null
   }
  ]
 }
