@@ -434,3 +434,16 @@
 - Kod değişikliği yok (Reels üretimi news3d'de, kapsam dışı; bulgular içerik/zamanlama kaynaklı, news.py/carousel.py'de veriye dayalı ayar ihtiyacı yok).
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://www.socialpilot.co/blog/instagram-reels-algorithm
 **Bildirilen:** 3.000 eşiği/rekor erişim + kutlama Reels'ini hikâyeye alma ve savunma Reels'ini azaltma önerisi (yeni) + 41B takip haberi + 21:3x/aralık ihlali.
+
+## 2026-12-31 (Per, ~23:30 TSİ) — günlük analiz
+**Hesap:** 5.793 takipçi (30.12 run: 3.492; 31.12 09:42: 4.014) → 4.000 ve 5.000 eşikleri 31.12'de aşıldı; 30.12 tahmini "5.000 ≈ 10–15.01" idi (~10 gün erken). Günlük yeni: 29.12 +668 · 30.12 +1.619 (rekor) · 31.12 ~+1.800 (gün bitmeden). Erişim/gün 30.12 124,2 bin (rekor; takip etmeyen %98; 3.204 paylaşım, 445 kayıt) · 31.12 70,5 bin. 24–30.12 ≈ +380/gün. Yeni projeksiyon (TAHMİN): viral sürerse 10.000 ≈ 12–25.01; yoksa Şubat sonu–Mart.
+- En iyi: 30.12 Marmaray ücretsiz 112,9 bin / 2.084 paylaşım / 210 kayıt (52,5 binden büyüdü, hesap rekoru); 31.12 08:16 "Gebze'de 1 Ocak'ta 3 hat kalkıyor: 41B" (41B takip haberi — önerilen seri) 73,9 bin / 2.305 paylaşım / 449 kayıt / 127 yorum, atlama %31,8, ort. 17,1 sn; 29.12 yılbaşı tedbirleri 21,1 bin / 842; 29.12 41B 19,0 bin / 497.
+- En kötü: 31.12 motorin 557 (%58,9), yıl özeti 573 (%65,8), 30.12 TAYFUN 615 (%57), 30.12 kar yok 909, 31.12 ek sefer 939 (erken). Viral sabahın ardından 4 Reels'in hepsi <1,4 bin.
+- Ses: iki viral (Marmaray, 3 hat) Aylin; Emre: otobüs 141 TL 5,6 bin, 41B 19,0 bin → konu baskın, dağılım sürsün.
+- Karusel (29–30.12): 581–781 erişim, 0 takip. 4.000 kutlama Reels'i (17965445502256983) Windsor medya listesinde yok → kontrol önerisi.
+- Yorumlar (~160): 3 hat Reels'inde 480A/525/560 iptal öfkesi (öğrenci, engelli, bebek arabası, 77 km, sefer sıklığı) + takipçilerden doğruluk itirazı ("kaldırılmıyor, 41B'ye dönüşüyor, 15 dk'da bir"; "belediye sitesine baktınız mı"). Marmaray'da siyasi polemik (cevapsız), Derince'de taziye. Cevaplar 153'e yönlendirdi ✓.
+- Algoritma: keywordseverywhere (26.12 güncelleme) yeni ürün değişikliği yok (yalnız Mosseri "link in bio" notu ve AB 1709 dava notu); SocialPilot (son güncelleme 18.12) Kas/Ara girdileri zaten growth.md'de. @kocaeligundem için herkese açık rakam yine bulunamadı.
+- growth.md: Durum/projeksiyon, en iyi videolar, Yorumlar (hat değişikliği başlık/doğruluk kuralı + 41B ilk gün serisi), 31.12 zayıf öğleden sonra bulgusu, karusel, 4.000 kutlama notu.
+- Kod değişikliği yok (Reels üretimi news3d'de, kapsam dışı; bulgular içerik/başlık kaynaklı).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://www.socialpilot.co/blog/instagram-reels-algorithm · https://metricool.com/instagram-news/
+**Bildirilen:** 5.000 eşiği + hat değişikliği haberinde "kalkıyor" yerine "dönüşüyor" başlık/doğruluk önerisi (yeni) + 4 Ocak 41B ilk gün takip haberi (yeni) + 4.000 Reels'inin listede görünmemesi.
