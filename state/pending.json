@@ -678,10 +678,11 @@
      "story_done": false,
      "reel_done": false,
      "posted_at": null,
-     "note": "18:31'de hikâye + Reels. Kullanıcı 31.12 17:09 onayladı; eski 'kocaelinin-2026si.mp4' yerine geçti, eskisi PAYLAŞILMAYACAK. Akşam görevi 21:31 için 1 video üretebilir.",
+     "note": "DİKKAT (18:31): Reels 89 sn, Instagram hikâyesi en fazla 60 sn kabul eder. create_story için 'story_file' adresini, create_video_post için 'file' adresini kullan. 18:31'de hikâye + Reels. Kullanıcı 31.12 17:09 onayladı; eski 'kocaelinin-2026si.mp4' yerine geçti, eskisi PAYLAŞILMAYACAK. Akşam görevi 21:31 için 1 video üretebilir.",
      "file": "v/2026-12-31-aksam-kocaelinin-2026si-12-ay.mp4",
      "title": "Kocaeli'nin 2026'sı ve 2027'ye ilk adım",
-     "slot": "ozel"
+     "slot": "ozel",
+     "story_file": "v/2026-12-31-aksam-kocaelinin-2026si-hikaye.mp4"
     }
    ],
    "carousel": null
