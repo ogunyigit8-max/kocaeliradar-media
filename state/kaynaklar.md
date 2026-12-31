@@ -50,5 +50,24 @@ resmigazete.gov.tr, csgb.gov.tr, sgk.gov.tr, hmb.gov.tr, gib.gov.tr, meb.gov.tr,
 
 ## Grup 10: Yapay zekâ ve yeni teknolojiler (kullanıcı 27.12.2026'da açıkça istedi: "yapay zekâ ile ilgili yeni teknolojileri sürekli takip et, haber yap; yeni yapay zekâları anlatalım")
 openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai, x.ai, nvidia.com, apple.com/newsroom, microsoft.com, theverge.com, techcrunch.com, arstechnica.com, reuters.com/technology, aa.com.tr (bilim-teknoloji), trthaber.com, webtekno.com, shiftdelete.net, donanimhaber.com, btk.gov.tr, tubitak.gov.tr
+- KURAL (F seviyesi): yeni yapay zekâ modeli/ürünü çıkışı (büyük şirketlerin resmi duyurusu), herkesin kullanabileceği yeni özellik (telefon, WhatsApp, Instagram, Google vb.), Türkiye'den yerli yapay zekâ gelişmesi (TÜBİTAK, ASELSAN, Türk girişimleri; Kocaeli bağlantısı varsa öne çıkar), Türkiye'yi etkileyen yapay zekâ düzenlemesi, büyük teknoloji lansmanları. Video "bu ne, ne işe yarar, sen nasıl kullanırsın" diye SADE anlatır.
+- Yalnızca şirketin resmi duyurusu veya en az 2 güvenilir kaynak; söylenti/sızıntı/"iddia"/benchmark abartısı yok; fiyat ve tarih kaynaktaki gibi. Reklam gibi görünmesin; zararlı/sahte içerik (deepfake vb.) için uyarı tonu.
+- Zamanlama: 08:00-23:00, günde en fazla 2 F Reels, 60 dk kuralı geçerli; Kocaeli haberleri (A, B, sabah videoları, maç) ve E her zaman önce gelir; B/D sınırlarına sayılmaz. breaking.json "level":"F".
+- Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
+- 31.12 10:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
+- 31.12 09:35: ozgurkocaeli.com.tr client_error (okunamadı); bugunkocaeli.com.tr okundu; Grup 10 alan adlı arama proxy 400.
+- 31.12 08:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 10 alan adlı arama proxy 400.
+- 31.12 08:10 (sabah): okunabildi → kocaelitv.com.tr, sondakika.com, daricagazetesi.com.tr, ensonhaber.com, gdhdijital.com, enerjigunlugu.net, sanayigazetesi.com.tr, gzt.com, fiyatinedir.net. Okunamadı (client_error) → ozgurkocaeli.com.tr, kocaeligazetesi.com.tr, cagdaskocaeli.com.tr, seskocaeli.com, yeniankara.com.tr; kocaeli.bel.tr proxy 'Request Rejected'.
+- 31.12 07:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
+- 31.12 04:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
+- 30.12 23:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
+- 30.12 22:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
+- 30.12 20:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 1-10 alan adlı aramalar çalıştı.
+- 30.12 19:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 10 alan adlı arama proxy 400.
+- 30.12 17:35: okunabildi → ntv.com.tr, sondakika.com, hurriyet.com.tr, kocaelitv.com.tr (Derince çökme). Okunamadı (client_error) → seskocaeli.com, yenigolcuk.com.
+- 30.12 13:35: okunabildi → fanatik.com.tr (Uğur Kaan Yıldız sözleşme uzatma, eski).
+- 30.12 12:35: okunabildi → haberturk.com (maç programı, önbellek 09:50). Okunamadı → kocaeligazetesi.com.tr (client_error), sondakika.com/kocaeli (izin zaman aşımı).
+- 30.12 11:35: okunabildi → sondakika.com/kocaeli-izmit (canlı); bugunkocaeli.com.tr son dakika sayfası yalnızca önbellek (07:55) geldi.
+- 30.12 10:35: okunabildi → sondakika.com (AA/DHA haber sayfaları), bugunkocaeli.com.tr (son dakika listesi).
