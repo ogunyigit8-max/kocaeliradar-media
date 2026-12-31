@@ -4083,6 +4083,12 @@
    "time": "02:35",
    "topic": "Tarama: yeni A/C olayı yok (gece, yalnızca A/C; 0b bekleyen iş yok; 0c slot dışı; 0d yayımlandı, 0e kapalı; 0f: yeni yıl videosu ready, 01.01 00:00 sonrası paylaşılacak; genel/deprem/kaza/yangın aramalarında yalnızca eski haberler (Derince kaldırım çökmesi zaten paylaşıldı); takip edilen takımların futbol maçı yok (devre arası)). Video yapılmadı",
    "level": null
+  },
+  {
+   "date": "2026-12-31",
+   "time": "03:35",
+   "topic": "Tarama: yeni A/C olayı yok (gece, yalnızca A/C; 0b bekleyen iş yok; 0c slot dışı; 0d yayımlandı, 0e kapalı; 0f: yeni yıl videosu ready, 01.01 00:00 sonrası paylaşılacak). Genel/deprem/kaza-yangın aramalarında yalnızca eski haberler ve yılbaşı hizmet haberleri; Marmara'da kayda değer deprem yok; takip edilen takımların maçı yok (devre arası). Video yapılmadı",
+   "level": null
   }
  ]
 }
