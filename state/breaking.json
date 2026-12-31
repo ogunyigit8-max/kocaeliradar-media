@@ -4192,6 +4192,12 @@
    "time": "14:35",
    "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b bekleyen iş yok; 0c 14:xx slot dışı (sıradaki 1 Ocak derlemesi 15:31, 60 dk kuralı korunsun diye rutin haber videoya çevrilmedi); 0d yayımlandı, 0e kapalı; 0f: bugün özel gün yok, 01.01 yeni yıl videosu ready, 00:00 sonrası paylaşılacak). Grup 1-9 + genel/deprem/spor aramaları: yalnızca eski/seviye dışı haberler (Derince kaldırım çökmesi/metro durdurma önceden A verildi; yılbaşı ulaşım ek seferleri, kuyumcu saatleri, akaryakıt indirimi, Derince su kesintisi rutin; memur/emekli Ocak 2027 zammı henüz açıklanmadı; savunmada yıl özetleri); takip edilen takımların futbol maçı yok (devre arası). Grup 10 alan adlı arama proxy 400. Video yapılmadı.",
    "level": null
+  },
+  {
+   "date": "2026-12-31",
+   "time": "15:42",
+   "topic": "Tarama: 0c '1 Ocak'ta neler değişiyor' videosu 15:3x'te paylaşıldı (hikâye 17883962859650731, Reels 17939849139147502); bu saat yalnızca A/C. Genel/deprem/kaza-yangın/valilik + spor aramaları: yalnızca eski/seviye dışı haberler (doğal gaz patlaması eski, 'Gebze orman yangını valilik uyarısı' 23.08.2026 tarihli, Kocaeli'de hissedilen yeni deprem yok); takip edilen takımların maçı yok (devre arası). 0f: 01.01 yeni yıl videosu ready, 00:00 sonrası paylaşılacak. Video yapılmadı.",
+   "level": null
   }
  ]
 }
