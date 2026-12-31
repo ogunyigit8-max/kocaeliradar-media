@@ -654,6 +654,42 @@
      "story_done": false,
      "reel_done": false,
      "posted_at": null
+    },
+    {
+     "caption": "",
+     "voice": null,
+     "sim": false,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null,
+     "note": "üretimde (kullanıcı 31.12 10:55 onayladı); dosya hazır değilse paylaşma",
+     "file": "v/2026-12-31-oglen-1-ocak-neler-degisiyor.mp4",
+     "title": "1 Ocak'tan itibaren Kocaeli'de neler değişiyor?",
+     "slot": "oglen"
+    },
+    {
+     "caption": "",
+     "voice": null,
+     "sim": false,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null,
+     "note": "üretimde (kullanıcı 31.12 10:55 onayladı); dosya hazır değilse paylaşma",
+     "file": "v/2026-12-31-aksam-yilbasi-yol-rehberi.mp4",
+     "title": "Yılbaşı gecesi yol ve ulaşım rehberi",
+     "slot": "aksam"
+    },
+    {
+     "caption": "",
+     "voice": null,
+     "sim": false,
+     "story_done": false,
+     "reel_done": false,
+     "posted_at": null,
+     "note": "üretimde (kullanıcı 31.12 10:55 onayladı); dosya hazır değilse paylaşma",
+     "file": "v/2026-12-31-aksam-kocaelinin-2026si.mp4",
+     "title": "Kocaeli'nin 2026'sı",
+     "slot": "aksam"
     }
    ],
    "carousel": null
