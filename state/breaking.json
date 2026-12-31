@@ -4113,6 +4113,25 @@
    "time": "07:35",
    "topic": "Tarama: yeni A/C olayı yok (08:00 öncesi, yalnızca A/C; 0b bekleyen iş yok; 0c slot dışı; 0d yayımlandı, 0e kapalı; 0f: bugün özel gün yok, 01.01 yeni yıl videosu ready, 00:00 sonrası paylaşılacak). Genel/deprem/kaza-yangın + spor aramaları: yalnızca eski veya seviye dışı haberler (Derince kaldırım çökmesi önceden verildi, Gebze D-100 zincirleme kaza eski, yılbaşı hava/akaryakıt/kesinti yok haberleri); takip edilen takımların maçı yok (devre arası). Video yapılmadı",
    "level": null
+  },
+  {
+   "date": "2026-12-31",
+   "time": "08:16",
+   "level": "sabah",
+   "topic": "Sabah 1. video: 41B ortak havuz sistemi 1 Ocak 2027'de başlıyor; 480A (Kirazpınar-Mutlukent), 525 (Kentönü-Nenehatun-Gebze), 560 (Fatih Tren İst.-Çayırova-Adliye-Gebze Otogar) iptal; 552 otogara uzuyor, 431 yeniden düzenleniyor; 439 araç/69 hat; 41B 77 km (Kocaeli TV 29.12, Darıca Gazetesi 30.12)",
+   "voice": "aylin",
+   "sim": true,
+   "file": "v/2026-12-31-gebze-3-hat-kalkiyor-41b.mp4",
+   "reel_posted_at": "2026-12-31T08:16:30+03:00"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "08:16",
+   "level": "sabah",
+   "topic": "Sabah videosu (planlı, 12:31): motorine 31.12'den geçerli 3,26 TL indirim (Enerji Günlüğü, GDH, Sanayi Gazetesi; fiyatinedir 3,24); 31.12.2026 Resmî Gazete: benzin/motorin/LPG'de Ocak-Haziran 2027 otomatik ÖTV artışı yok, 4 Ocak'ta yürürlükte (Sondakika/İHA, Ensonhaber); 31.12 SEDAŞ planlı kesinti yok",
+   "voice": "emre",
+   "sim": true,
+   "file": "v/2026-12-31-motorin-indirim-otv.mp4"
   }
  ]
 }

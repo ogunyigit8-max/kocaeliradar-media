@@ -56,6 +56,7 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
+- 31.12 08:10 (sabah): okunabildi → kocaelitv.com.tr, sondakika.com, daricagazetesi.com.tr, ensonhaber.com, gdhdijital.com, enerjigunlugu.net, sanayigazetesi.com.tr, gzt.com, fiyatinedir.net. Okunamadı (client_error) → ozgurkocaeli.com.tr, kocaeligazetesi.com.tr, cagdaskocaeli.com.tr, seskocaeli.com, yeniankara.com.tr; kocaeli.bel.tr proxy 'Request Rejected'.
 - 31.12 07:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 31.12 04:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 30.12 23:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
@@ -70,4 +71,3 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 30.12 08:35: okunabildi → aa.com.tr, savunmasanayist.com, ssbulten.com.tr (TAYFUN Blok-3).
 - 29.12 00:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 29.12 01:35: Okunamadı (client_error) → ozgurkocaeli.com.tr, istekocaeli.com.
-- 29.12 07:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
