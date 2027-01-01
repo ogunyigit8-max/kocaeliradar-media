@@ -4483,6 +4483,12 @@
       "topic": "Tarama: yeni A/C olayı yok (23:xx: yalnızca A/C-sonuç serbest; 0b/0c/0d/0e/0f işi yok, 02.01 takvimde özel gün yok). Genel/kaza/deprem/uyarı aramaları: yalnızca bilinen/eski haberler (Kirazdere kazası seviye dışı, okul tatili haberleri Aralık tarihli, Gebze-Orhangazi otoyolu araç yangını seviye dışı; Kocaeli'de hissedilen yeni M4+ yok); takip edilen takımların maçı yok (devre arası). Video yapılmadı.",
       "level": null,
       "reel_posted_at": null
+    },
+    {
+      "date": "2027-01-02",
+      "time": "00:35",
+      "topic": "Tarama: yeni A/C olayı yok (00:xx: yalnızca A/C-sonuç serbest; 0b/0c/0d/0e/0f işi yok, 02.01 ve 03.01 takvimde özel gün yok, Miraç Kandili 04.01). Grup 1-6 + genel/kaza/yangın/deprem/valilik/spor aramaları: yalnızca eski/bilinen haberler (kocaelitv asayiş listesi Aralık tarihli: Derince göçük, Karabulutspor kazası tarihsiz/Kocaeli bağlantısı doğrulanmadı; 2 Ocak planlı elektrik kesintisi ve hava durumu seviye dışı); Kocaeli'de hissedilen yeni M4+ yok; takip edilen takımların Süper Lig/UEFA maçı yok (devre arası). Video yapılmadı.",
+      "level": null
     }
   ]
 }
