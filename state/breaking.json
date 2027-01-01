@@ -4294,6 +4294,13 @@
       "time": "04:35",
       "topic": "Tarama: yeni A/C olayı yok (04:xx: B/D/E/F yok; 0b bekleyen iş yok; 0c slot dışı; 0d yayımlandı, 0e kapalı; 0f: yeni yıl videosu 00:03'te paylaşıldı; Süper Lig devre arası, takip edilen maç yok; Marmara'da M4+ deprem yok)",
       "level": null
+    },
+    {
+      "date": "2027-01-01",
+      "time": "05:35",
+      "topic": "Tarama: yeni A/C olayı yok (05:xx: B/D/E/F yok; 0b bekleyen iş yok; 0c slot dışı; 0d yayımlandı, 0e kapalı; 0f: yeni yıl videosu 00:03'te paylaşıldı). Genel/deprem/kaza aramaları: yalnızca eski/seviye dışı haberler (Gebze D-100 3 araçlı kaza 30.12, maddi hasar; otoyol araç yangını önceden not edildi; Marmara'da yeni M4+ yok); takip edilen takımların maçı yok (devre arası). Video yapılmadı.",
+      "level": null,
+      "reel_posted_at": null
     }
   ]
 }
