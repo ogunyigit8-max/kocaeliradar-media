@@ -56,6 +56,7 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
+- 01.01 10:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 1-9 alan adlı aramalar çalıştı, Grup 7 ve 10 alansız arandı.
 - 01.01 09:35: okunabildi → haberturk.com (ekonomi, bilgi), cnnturk.com (video haber). Grup 10 WebSearch allowed_domains ile 2 kez proxy HTTP 400 verdi; alan kısıtsız arama çalıştı.
 - 01.01 08:35: okunabildi (canlı) → kocaelitv.com.tr/sondakika-haberleri. haberler.com/kocaeli ve sondakika.com/kocaeli-izmit eski önbellek (Ekim 2026) döndü. Okunamadı (client_error) → kocaelikoz.com, kocaeligazetesi.com.tr.
 - 01.01 08:10 (sabah): okunabildi → kocaelitv.com.tr, ozgunkocaeli.com.tr, kocaelimeydan.com, sondakika.com, daricagazetesi.com.tr (önbellek), ntv.com.tr/hava-durumu. Okunamadı (client_error) → enkocaeli.com, kocaeligazetesi.com.tr, cagdaskocaeli.com.tr, ozgurkocaeli.com.tr, demokratkocaeli.com; kocaeli.bel.tr 'Request Rejected'.
@@ -70,4 +71,3 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 31.12 09:35: ozgurkocaeli.com.tr client_error (okunamadı); bugunkocaeli.com.tr okundu; Grup 10 alan adlı arama proxy 400.
 - 31.12 08:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 10 alan adlı arama proxy 400.
 - 31.12 08:10 (sabah): okunabildi → kocaelitv.com.tr, sondakika.com, daricagazetesi.com.tr, ensonhaber.com, gdhdijital.com, enerjigunlugu.net, sanayigazetesi.com.tr, gzt.com, fiyatinedir.net. Okunamadı (client_error) → ozgurkocaeli.com.tr, kocaeligazetesi.com.tr, cagdaskocaeli.com.tr, seskocaeli.com, yeniankara.com.tr; kocaeli.bel.tr proxy 'Request Rejected'.
-- 31.12 07:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
