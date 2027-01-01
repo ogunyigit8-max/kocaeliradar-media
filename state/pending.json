@@ -707,7 +707,7 @@
     {
       "date": "2027-01-01",
       "created_at": "2027-01-01T08:12:41+03:00",
-      "status": "scheduled",
+      "status": "published",
       "note": "Özel gün (yeni yıl): özel gün videosu 00:03'te paylaşıldı; bugün 3 haber videosu. Planlı kesinti yok (resmi tatil).",
       "videos": [
         {
@@ -751,9 +751,11 @@
           "caption": "🌤️ Kocaeli hava durumu: hafta sonu 17 derece, Salı sağanak\nYeni yılın ilk hafta sonu Kocaeli'de bahar havası var: Cumartesi İzmit'te en yüksek 17 derece; Cumartesi ve Pazar parçalı bulutlu, kar ve yağmur beklenmiyor.\nPazartesi ilk iş gününde de yağış yok (İzmit 8-14 derece). Salı ise sağanak bekleniyor, İzmit'te en yüksek 13 derece.\n\nSalı sabahı işe ya da okula gidecek birine gönder. Hafta sonu planın ne?\nGörseller temsilidir.\nKaynak: MGM (Kocaeli TV, NTV)\n\n#kocaeli #kocaeliradar #izmit #havadurumu #kocaelihavadurumu",
           "voice": "emre",
           "sim": true,
-          "story_done": false,
-          "reel_done": false,
-          "posted_at": null
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2027-01-01T15:48:38+03:00",
+          "story_media_id": "18136382527696716",
+          "reel_media_id": "17919884559571368"
         }
       ],
       "carousel": null
