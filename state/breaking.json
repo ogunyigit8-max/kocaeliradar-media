@@ -4325,6 +4325,26 @@
    "voice": "emre",
    "sim": false,
    "reel_posted_at": "2027-01-01T08:15:44+03:00"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "08:23",
+   "level": "sabah",
+   "topic": "Sabah videosu (planlı 12:31): Kocaeli'de 2027'nin ilk bebeği Baran, Kocaeli Şehir Hastanesi, yeni yılın ilk dakikaları, 3 kilo 170 gram, 50 cm, Pınar-Osman Aydın çifti (İHA; Kocaeli Meydan, Son Dakika)",
+   "file": "v/2027-01-01-yilin-ilk-bebegi-baran.mp4",
+   "voice": "aylin",
+   "sim": false,
+   "reel_posted_at": null
+  },
+  {
+   "date": "2027-01-01",
+   "time": "08:23",
+   "level": "sabah",
+   "topic": "Sabah videosu (planlı 15:31): hava 2-5 Ocak: Cumartesi İzmit 9/17, Pazar 8/16 parçalı bulutlu, kar/yağmur yok; Pazartesi İzmit 8-14 yağışsız; Salı 5 Ocak sağanak, İzmit en yüksek 13 (MGM; Kocaeli TV 01.01 07:46, NTV hava)",
+   "file": "v/2027-01-01-hafta-sonu-17-derece-sali-saganak.mp4",
+   "voice": "emre",
+   "sim": true,
+   "reel_posted_at": null
   }
  ]
 }
