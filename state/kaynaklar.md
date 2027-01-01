@@ -71,4 +71,3 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 31.12 11:35: okunabildi → ntv.com.tr (deprem listesi), afyonturkeligazetesi.com, iscihaber.net. Okunamadı (client_error) → kocaelihalkgazetesi.com; Grup 10 alan adlı arama proxy 400.
 - 31.12 10:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı).
 - 31.12 09:35: ozgurkocaeli.com.tr client_error (okunamadı); bugunkocaeli.com.tr okundu; Grup 10 alan adlı arama proxy 400.
-- 31.12 08:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 10 alan adlı arama proxy 400.
