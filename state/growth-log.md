@@ -447,3 +447,17 @@
 - Kod değişikliği yok (Reels üretimi news3d'de, kapsam dışı; bulgular içerik/başlık kaynaklı).
 **Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://www.socialpilot.co/blog/instagram-reels-algorithm · https://metricool.com/instagram-news/
 **Bildirilen:** 5.000 eşiği + hat değişikliği haberinde "kalkıyor" yerine "dönüşüyor" başlık/doğruluk önerisi (yeni) + 4 Ocak 41B ilk gün takip haberi (yeni) + 4.000 Reels'inin listede görünmemesi.
+
+## 2027-01-01 (Cum, ~23:40 TSİ) — günlük analiz
+**Hesap:** 7.794 takipçi (31.12 gece 5.793). Günlük yeni: 30.12 +1.619 · 31.12 +2.261 (REKOR) · 01.01 ~+2.000. Erişim/gün: 31.12 102,5 bin (takip etmeyen %96; 2.705 paylaşım, 599 kayıt) · 01.01 38,2 bin (gün bitmeden; 889 paylaşım, 276 kayıt). Yeni projeksiyon (TAHMİN): 41B serisi sürerse 10.000 ≈ 04–08.01; sönerse Ocak sonu–Şubat.
+- En iyi: 31.12 "3 hat kalkıyor" 91,8 bin / 2.783 paylaşım / 551 kayıt / 200 yorum (hesap rekoru; 73,9 binden büyüdü); 01.01 08:15 "Gebze 41B bugün başladı" 47,4 bin / 940 / 359 / 74 yorum, atlama %33,4, ort. 18,3 sn → 41B serisi 3/3 (19,0 → 91,8 → 47,4 bin).
+- Zayıf: 01.01'in diğer 6 Reels'i 420–1.382 (Başiskele kazası 1.382/0 payl., Kandıra traktör A 948, hava 1.292, ilk bebek 1.191, su zammı 1.202 ama 24 payl. %2,0, Kuzuyayla 21:34 420); 31.12 gece mutlu yıllar 714 (%66,5), Filistin yürüyüşü 1.018. 31.12 ek sefer 4,6 bine çıktı.
+- Aralık ihlali: 01.01 18:34 su zammı → 18:47 Kandıra A (13 dk).
+- Bulgu: tek kişilik kaza haberleri artık 0–2 paylaşım/~1 bin → "kaza = en yüksek erişim" kuralı zayıfladı; erişim hizmet/etki haberinde.
+- Yorumlar (01.01, 73 satır, çoğu 41B): durak/güzergâh soruları (Darıca, Farabi, Bayramoğlu, Mutlukent; e-Komobil'de güzergâh görünmüyor), 560/525 geri gelsin, 552 küçük araç (bebek arabası/engelli/valiz), 22.00 sonrası sefer yok, 414/423/550 bekleme; 1 siyasi. Cevaplar 153'e yönlendirdi ✓.
+- Karusel: 31.12–01.01 karusel yok (tatil). Rakip: yeni herkese açık rakam bulunmadı.
+- Algoritma: keywordseverywhere (güncelleme 26.12, "No confirmed ranking change rolling out"): 20.12 sonrası yeni tarihli giriş yok; Social Media Today etiket sayfasında da yok.
+- growth.md: Durum/projeksiyon, en iyi videolar, 41B serisi doğrulaması + yorum temaları (durak karuseli önerisi), 01.01 zayıf Reels/kaza bulgusu, aralık ihlali, 21:3x slotu.
+- Kod değişikliği yok (Reels üretimi news3d'de, kapsam dışı; bulgular içerik/zamanlama kaynaklı).
+**Kaynaklar:** https://keywordseverywhere.com/news/instagram-algorithm-updates/ · https://www.socialmediatoday.com/tags/instagram-algorithm/
+**Bildirilen:** 7.794 takipçi + 41B serisi 3/3 + öneriler (yeni): viral 3 hat ve 41B Reels'ini profilde sabitle; resmi durak listesi çıkınca 41B durak karuseli.
