@@ -4419,6 +4419,15 @@
    "time": "17:35",
    "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b bekleyen iş yok; 0c 17:xx slot dışı; 0d yayımlandı, 0e kapalı; 0f: bugün yeni yıl videosu 00:03'te paylaşıldı, yarın (02.01) takvimde özel gün yok). Grup 1-10 + genel/deprem/kaza-yangın aramaları: yalnızca eski/seviye dışı haberler (Kartepe Kuzuyayla kızak keyfi 12:25 rutin, Çayırova lojistik deposu yangını 07.12 eski, Başiskele motosiklet kazası 14:44'te verildi; 'miras için aile cinayeti' İzmir, Kocaeli dışı). sondakika.com 17:03 kopyasında 14:00 sonrası Kocaeli haberi yok. Takip edilen takımların bugün maçı bulunamadı. D/E/F: yeni resmi duyuru yok (MTV, memur düzenlemesi, asgari ücret tebliği önceden).",
    "level": null
+  },
+  {
+   "date": "2027-01-01",
+   "time": "18:20",
+   "topic": "Akşam videosu (planlı, 18:31): su zammı 1 Ocak'ta yürürlüğe girdi, %25; 0-12 m3 38,49→48,11 TL, 13-20 m3 87,79 TL, 21+ m3 137,50 TL (Özgün Kocaeli 01.01, Kocaeli Barış 26.11); karar 27.11'de verilmişti, bu yürürlük haberi",
+   "level": "aksam",
+   "voice": "emre",
+   "file": "v/2027-01-01-aksam-su-zammi-48-lira.mp4",
+   "reel_posted_at": null
   }
  ]
 }

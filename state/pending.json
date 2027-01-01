@@ -707,7 +707,7 @@
     {
       "date": "2027-01-01",
       "created_at": "2027-01-01T08:12:41+03:00",
-      "status": "published",
+      "status": "scheduled",
       "note": "Özel gün (yeni yıl): özel gün videosu 00:03'te paylaşıldı; bugün 3 haber videosu. Planlı kesinti yok (resmi tatil).",
       "videos": [
         {
@@ -756,6 +756,17 @@
           "posted_at": "2027-01-01T15:48:38+03:00",
           "story_media_id": "18136382527696716",
           "reel_media_id": "17919884559571368"
+        },
+        {
+          "file": "v/2027-01-01-aksam-su-zammi-48-lira.mp4",
+          "title": "Kocaeli'de suya %25 zam başladı: metreküp 48,11 TL",
+          "caption": "💧 Kocaeli'de suya %25 zam başladı: metreküp 48,11 TL\nYeni su tarifesi 1 Ocak 2027'de yürürlüğe girdi. Ayda ilk 12 metreküpte fiyat 38,49 TL'den 48,11 TL'ye çıktı.\n13-20 metreküp arası 87,79 TL, 21 metreküp ve üzeri 137,50 TL oldu. Ayda 10 metreküp kullanan bir ev, birim fiyata göre yaklaşık 96 TL fazla ödeyecek (38,49 ve 48,11 TL üzerinden hesabımız; faturadaki diğer kalemler hariç).\n\nSizin eve ayda kaç metreküp su faturası geliyor?\nGörseller temsilidir.\nKaynak: İSU Genel Kurulu kararı (Özgün Kocaeli, Kocaeli Barış) · 1 Ocak 2027\n\n#kocaeli #kocaeliradar #izmit #isu #sufaturası",
+          "voice": "emre",
+          "sim": true,
+          "slot": "aksam",
+          "story_done": false,
+          "reel_done": false,
+          "posted_at": null
         }
       ],
       "carousel": null
