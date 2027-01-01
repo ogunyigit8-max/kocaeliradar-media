@@ -57,6 +57,7 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
 - 01.01 20:35: okunabildi → sporx.com (Süper Kupa programı); Grup 1-9 alan adlı aramalar çalıştı, Grup 10 alansız arandı.
+- 01.01 22:35: okunabildi → kocaelitv.com.tr, haberler.com/kocaeli, ensondakika.com.tr; bugunkocaeli sondakika yalnızca eski kopya (11:32).
 - 01.01 18:50: okunabildi → bugunkocaeli.com.tr (traktör haberi güncel), gazetearena.com (maç programı); bugunkocaeli asayiş listesi tarihsiz.
 - 01.01 17:35: okunabildi → sondakika.com (17:03 kopyası güncel), kocaelimeydan.com; bugunkocaeli.com.tr eski önbellek (11:32). Okunamadı (client_error) → kocaeligundem.com.
 - 01.01 15:35: okunabildi → bugunkocaeli.com.tr (son dakika listesi önbellek 11:32), sondakika.com. Okunamadı (client_error) → ozgurkocaeli.com.tr, medyabar.com.
