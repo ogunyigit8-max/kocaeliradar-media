@@ -4476,6 +4476,13 @@
       "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b bekleyen iş yok; 0c 22:xx slot dışı, bugünkü batch tamamlandı; 0d yayımlandı, 0e kapalı; 0f: 02.01 takvimde özel gün yok). Genel/kaza/deprem/uyarı aramaları: İzmit Ömer Türkçakal Bulvarı Kirazdere kazası 19:29 (kocaelitv, UYM paylaşımı; yaralı/ölü bilgisi yok → seviye dışı); Gebze D-100 zincirleme kaza 30.12 eski; Kandıra traktör ve Başiskele motosiklet kazaları önceden verildi; Marmara'da M3+ deprem yok; valilikte yeni uyarı yok. Memur/emekli Ocak 2027 zammı henüz açıklanmadı; yapay zekâda yeni resmi duyuru yok; takip edilen takımların maçı yok (devre arası). Video yapılmadı.",
       "level": null,
       "reel_posted_at": null
+    },
+    {
+      "date": "2027-01-01",
+      "time": "23:35",
+      "topic": "Tarama: yeni A/C olayı yok (23:xx: yalnızca A/C-sonuç serbest; 0b/0c/0d/0e/0f işi yok, 02.01 takvimde özel gün yok). Genel/kaza/deprem/uyarı aramaları: yalnızca bilinen/eski haberler (Kirazdere kazası seviye dışı, okul tatili haberleri Aralık tarihli, Gebze-Orhangazi otoyolu araç yangını seviye dışı; Kocaeli'de hissedilen yeni M4+ yok); takip edilen takımların maçı yok (devre arası). Video yapılmadı.",
+      "level": null,
+      "reel_posted_at": null
     }
   ]
 }
