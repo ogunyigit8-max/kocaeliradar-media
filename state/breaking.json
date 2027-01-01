@@ -4495,6 +4495,13 @@
       "time": "01:38",
       "topic": "Tarama: yeni A/C olayı yok (01:xx: yalnızca A/C-sonuç serbest; 0b/0c/0d/0e/0f işi yok, 02.01 takvimde özel gün yok). Genel/kaza/yangın/deprem aramaları: yalnızca eski/seviye dışı haberler (Derince kapatılan kaldırım tartışması 23:47 seviye dışı; Sözcü Başiskele çatı yangını Mart 2026 eski; Marmara'da hissedilen yeni M4+ yok); takip edilen takımların maçı yok (devre arası). Video yapılmadı.",
       "level": null
+    },
+    {
+      "date": "2027-01-02",
+      "time": "02:35",
+      "topic": "Tarama: yeni A/C olayı yok (02:xx: yalnızca A/C-sonuç serbest; 0b/0c/0d/0e/0f işi yok, 02.01 ve 03.01 takvimde özel gün yok). Genel/kaza/yangın/deprem aramaları: yalnızca eski/bilinen haberler (haberler.com/kocaeli 23:47 güncelleme: 02.01 haberi yok, Derince kapatılan yol tartışması seviye dışı; Uçakpark yangını 05.09.2026 eski; Derince kaldırım çökmesi 30.12 eski); Marmara'da hissedilen yeni M4+ yok; takip edilen takımların maçı yok (devre arası). Video yapılmadı.",
+      "level": null,
+      "reel_posted_at": null
     }
   ]
 }
