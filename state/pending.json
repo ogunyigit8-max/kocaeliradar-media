@@ -727,9 +727,11 @@
      "caption": "🚌 Gebze 41B bugün başladı: hafta içi ilk sefer 06.00, son sefer 22.00\nGebze, Çayırova ve Darıca'yı bağlayan 41B hattı 1 Ocak'ta seferlere başladı. Hafta içi 06.00-09.00 ve 13.00-17.00 arası 15 dakikada bir, diğer saatlerde 20-30 dakikada bir sefer var.\n77 km'lik hat (gidiş 136, dönüş 149 durak) 480A, 525 ve 560'ın yerini aldı; 552 hattı Gebze Otogar'a uzatıldı.\nBugün resmi tatil; tatil ve hafta sonu saatleri farklı olabilir, güncel bilgiyi Büyükşehir ve UlaşımPark duyurularından kontrol edin.\n\n41B'yi kullanacak birine gönder. Senin durağın güzergâhta mı?\nGörseller temsilidir.\nKaynak: Kocaeli TV, Darıca Gazetesi\n\n#kocaeli #kocaeliradar #gebze #kocaelibüyükşehir #kocaelihaber",
      "voice": "emre",
      "sim": false,
-     "story_done": false,
-     "reel_done": false,
-     "posted_at": null
+     "story_done": true,
+     "reel_done": true,
+     "posted_at": "2027-01-01T08:15:44+03:00",
+     "story_media_id": "18087646790361064",
+     "reel_media_id": "18137403679883190"
     }
    ],
    "carousel": null
