@@ -789,7 +789,7 @@
     {
       "date": "2027-01-02",
       "created_at": "2027-01-02T08:10:05+03:00",
-      "status": "published",
+      "status": "scheduled",
       "note": "Planlı kesinti küçük (3 ilçe; Gebze'de yalnızca Arapçeşme/Güzeller, en uzun 8 saat Kandıra/Karamürsel köyleri) → growth.md kuralı gereği kesinti Reels'i yapılmadı, yalnızca karusel. Cumartesi + tatil sonrası yeterli doğrulanmış kayda değer haber yok: 1 haber videosu (sayıyı doldurmak için zayıf haber seçilmedi).",
       "videos": [
         {
@@ -803,6 +803,17 @@
           "posted_at": "2027-01-02T08:12:25+03:00",
           "story_media_id": "18040158044911578",
           "reel_media_id": "17987222730137176"
+        },
+        {
+          "file": "v/2027-01-02-oglen-derince-12-otobus-hatti.mp4",
+          "title": "Derince'de Denizciler Caddesi 5 Ocak'a kadar kapalı: 12 otobüs hattı değişti",
+          "caption": "🚌 Derince'de Denizciler Caddesi 5 Ocak'a kadar kapalı: 12 otobüs hattı değişti\nCaddenin Çenedağ Mahallesi'ndeki bölümü, altyapı çalışması için 1 Ocak 06.00'da araç trafiğine kapatıldı. Yolun 5 Ocak Salı 09.00'da açılması planlanıyor.\nDeğişen hatlar: 100, 103, 105, 114, 115, 118, 124, 126, 133, 134, 135 ve SH8. Otobüsler geçici olarak Dere Sokak ve D-100 üzerinden gidiyor.\n\nBu hatları kullanan birine gönder.\nGörseller temsilidir.\nKaynak: Kocaeli Büyükşehir duyurusu (Kocaeli Barış, Nokta Gazetesi, Özgün Kocaeli, Mavi Kocaeli) · 1-2 Ocak 2027\n\n#kocaeli #kocaeliradar #derince #kocaelibüyükşehir #kocaelitrafik",
+          "voice": "emre",
+          "sim": true,
+          "slot": "oglen",
+          "story_done": false,
+          "reel_done": false,
+          "posted_at": null
         }
       ],
       "carousel": {

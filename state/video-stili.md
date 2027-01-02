@@ -58,6 +58,7 @@ Bu bölüm yukarıdaki "3D dünyalar" tablosundan ÖNCELİKLİDİR. Gece şehri 
 |---|---|
 | kart | otobüste kart okutma cihazı, el ve kart |
 | taksi / otobus / tramvay / gemi | durakta sarı taksi / durakta otobüs / raylarda tramvay / körfezde feribot |
+| kopru | körfez üstünde asma köprü ve akan araçlar (02.01.2027 eklendi; otomatik seçilmez, elle yaz) |
 | tunel / yolcalismasi / insaat | tünel açma makinesi / silindir, kepçe, dubalar / vinç ve yükselen bina |
 | trafik / yolkapali / kaza / yangin | D-100 tarzı yol canlandırmaları / sanayi yangını |
 | akaryakit / market / lokanta / para | pompalar / raflar ve araba / lokanta denetimi / madeni paralar |

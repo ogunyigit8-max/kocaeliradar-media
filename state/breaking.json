@@ -4577,6 +4577,11 @@
    "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b bekleyen iş yok; 0c 12:xx slotu: bugünkü batch tamamlandı (tek video 08:12), paylaşılacak video yok; 0d yayımlandı (2000), 0e kapalı; 0f: 02.01 ve 03.01 takvimde özel gün yok, Miraç Kandili 04.01). Grup 1-10 + genel/kaza/yangın/deprem/valilik aramaları: yalnızca eski/bilinen haberler (kocaelimeydan Çayırova lojistik deposu yangını 07.12 ve Körfez soba yangını 07.12 eski; Başiskele otomobil-motosiklet kazası 01.01 zaten paylaşıldı); valilik/AFAD'da yeni uyarı yok; savunmada yeni ilk test/teslimat yok (ssbulten 31.12 bülteni eski); memur/emekli Ocak zammı henüz açıklanmadı; yapay zekâda yeni resmi duyuru yok; takip edilen takımların futbol maçı yok (Süper Kupa 5 Ocak). Video yapılmadı.",
    "level": null,
    "reel_posted_at": null
+  },
+  {
+   "date": "2027-01-02",
+   "time": "13:25",
+   "topic": "Öğlen videosu (planlı, 15:31): Derince Denizciler Caddesi'nin Çenedağ bölümü altyapı çalışması için 1 Ocak 06.00'dan 5 Ocak Salı 09.00'a kadar kapalı; 12 otobüs hattı (100, 103, 105, 114, 115, 118, 124, 126, 133, 134, 135, SH8) Dere Sokak ve D-100'den gidiyor (Büyükşehir duyurusu; Kocaeli Barış, Nokta, Özgün, Mavi Kocaeli)."
   }
  ]
 }
