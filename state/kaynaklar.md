@@ -56,6 +56,7 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
+- 02.01 12:35: okunabildi → kocaelimeydan.com (haber sayfaları, 07.12 ve 01.01 tarihli). Okunamadı (client_error) → kocaeligundem.com.
 - 02.01 11:35: okunabildi → gercekkocaeli.com.tr, iha.com.tr/kocaeli (02.01 06:33 kopyası); haberler.com/kocaeli ve ntv.com.tr/deprem/kocaeli eski önbellek (27.10 / 15.12). Okunamadı (client_error) → ozgurkocaeli.com.tr (ana sayfa + haber), collector.com.tr, sondakika.beyazgazete.com; kocaelimeydan.com izin zaman aşımı.
 - 02.01 10:35: okunabildi → kocaelimeydan.com (son dakika, canlı), fotomac.com.tr; bugunkocaeli.com.tr 01.01 önbelleği, haberler.com/KOCAELi-KAZA 28.12 son. Okunamadı (client_error) → enkocaeli.com. Grup 10 allowed_domains araması proxy HTTP 400; alansız arama çalıştı.
 - 02.01 09:35: okunabildi → sondakika.com, iha.com.tr/kocaeli (tarihsiz liste), bugunkocaeli.com.tr (eski önbellek kopyası); okunamadı → istekocaeli.com (client_error). Grup 1-10 aramaları çalıştı.
@@ -70,4 +71,3 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 01.01 15:35: okunabildi → bugunkocaeli.com.tr (son dakika listesi önbellek 11:32), sondakika.com. Okunamadı (client_error) → ozgurkocaeli.com.tr, medyabar.com.
 - 01.01 12:36: okunabildi → marmarabolge.com (AFAD/Kandilli listesi), bugunkocaeli.com.tr/gebze-haberleri (tarihsiz). Okunamadı (client_error) → kocaeligazetesi.com.tr, ozgurkocaeli.com.tr, kocaelidenge.com, sonkocaeli.com.
 - 01.01 11:35: okunabildi → golcukpostasi.com, kocaelimeydan.com, bugunkocaeli.com.tr (son dakika listesi). Okunamadı (client_error) → enkocaeli.com.
-- 01.01 10:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 1-9 alan adlı aramalar çalıştı, Grup 7 ve 10 alansız arandı.
