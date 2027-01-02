@@ -785,6 +785,44 @@
         }
       ],
       "carousel": null
+    },
+    {
+      "date": "2027-01-02",
+      "created_at": "2027-01-02T08:10:05+03:00",
+      "status": "scheduled",
+      "note": "Planlı kesinti küçük (3 ilçe; Gebze'de yalnızca Arapçeşme/Güzeller, en uzun 8 saat Kandıra/Karamürsel köyleri) → growth.md kuralı gereği kesinti Reels'i yapılmadı, yalnızca karusel. Cumartesi + tatil sonrası yeterli doğrulanmış kayda değer haber yok: 1 haber videosu (sayıyı doldurmak için zayıf haber seçilmedi).",
+      "videos": [
+        {
+          "file": "v/2027-01-02-gebze-darica-metro-bahar.mp4",
+          "title": "Gebze-Darıca metrosu için hedef bahar: 55 bin araç trafikten çekilecek",
+          "caption": "🚇 Gebze-Darıca metrosu için hedef bahar: 55 bin araç trafikten çekilecek\nKocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, 31 Aralık'taki 41B tanıtımında Gebze-Darıca metro hattının ilkbaharda açılmasının hedeflendiğini söyledi.\n15,4 km'lik hat Gebze OSB ile Darıca sahili arasında 11 istasyondan oluşuyor; metroyla yaklaşık 55 bin aracın trafikten çekilmesi bekleniyor.\nKesin açılış günü ve sefer saatleri henüz açıklanmadı.\n\nMetro açılınca hangi istasyonu kullanacaksın? Gebze-Darıca arasında gidip gelen birine gönder.\nGörseller temsilidir.\nKaynak: Darıca Gazetesi, Sözcü, Gebze Haber\n\n#kocaeli #kocaeliradar #gebze #darıca #kocaelibüyükşehir",
+          "voice": "aylin",
+          "sim": false,
+          "story_done": false,
+          "reel_done": false,
+          "posted_at": null
+        }
+      ],
+      "carousel": {
+        "dir": "c/2027-01-02-elektrik",
+        "slides": [
+          "c/2027-01-02-elektrik/01.jpg",
+          "c/2027-01-02-elektrik/02.jpg",
+          "c/2027-01-02-elektrik/03.jpg",
+          "c/2027-01-02-elektrik/04.jpg"
+        ],
+        "caption": "⚡ Kocaeli elektrik kesintisi 2 Ocak: 3 ilçede, en uzun Kandıra 8 saat\nMahallen listede mi? Kaydır 👉\nKandıra'da Bağırganlı, Bolu, Çalköy ve Orhan 09.00-17.00; Gebze'de Arapçeşme ve Güzeller'de 09.00'dan itibaren 13.00, 15.00 ve 16.00'ya kadar; Karamürsel'de İnebeyli 09.00-17.00, Pazarköy 09.00-16.00.\nListede mahallesi olan birine gönder.\nKesinti mahallenin tamamını kapsamayabilir. Planlı çalışmalar iptal edilebilir veya saatler kayabilir; net bilgi SEDAŞ 186.\nKaynak: SEDAŞ (Özgün Kocaeli, Kocaeli TV, Bugün Kocaeli) · 2 Ocak 2027\n\n#kocaeli #kocaeliradar #kandıra #gebze #elektrikkesintisi",
+        "alt_texts": [
+          "Kocaeli 2 Ocak 2027 elektrik kesintisi: 3 ilçe (Kandıra, Gebze, Karamürsel). En uzun kesinti Kandıra'da 4 mahallede 09.00-17.00.",
+          "Kocaeli 2 Ocak elektrik kesintisi özeti: Kandıra 4 mahalle 09.00-17.00, Gebze 2 mahalle 09.00-16.00, Karamürsel 2 mahalle 09.00-17.00.",
+          "Kocaeli 2 Ocak elektrik kesintisi: Kandıra Bağırganlı, Bolu, Çalköy, Orhan 09.00-17.00. Gebze Arapçeşme, Güzeller 09.00-13.00; Güzeller 09.00-15.00; Arapçeşme, Güzeller 09.00-16.00. Karamürsel İnebeyli 09.00-17.00; Pazarköy 09.00-16.00.",
+          "Kocaeli Radar: kesinti listesini kaydet, mahallesi listede olan birine gönder, takip et. Arıza bildirimi SEDAŞ 186."
+        ],
+        "story_done": false,
+        "post_done": false,
+        "posted_at": null,
+        "media_id": null
+      }
     }
   ]
 }
