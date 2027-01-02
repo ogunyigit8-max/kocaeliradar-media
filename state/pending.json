@@ -789,7 +789,7 @@
     {
       "date": "2027-01-02",
       "created_at": "2027-01-02T08:10:05+03:00",
-      "status": "scheduled",
+      "status": "published",
       "note": "Planlı kesinti küçük (3 ilçe; Gebze'de yalnızca Arapçeşme/Güzeller, en uzun 8 saat Kandıra/Karamürsel köyleri) → growth.md kuralı gereği kesinti Reels'i yapılmadı, yalnızca karusel. Cumartesi + tatil sonrası yeterli doğrulanmış kayda değer haber yok: 1 haber videosu (sayıyı doldurmak için zayıf haber seçilmedi).",
       "videos": [
         {
@@ -798,9 +798,11 @@
           "caption": "🚇 Gebze-Darıca metrosu için hedef bahar: 55 bin araç trafikten çekilecek\nKocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, 31 Aralık'taki 41B tanıtımında Gebze-Darıca metro hattının ilkbaharda açılmasının hedeflendiğini söyledi.\n15,4 km'lik hat Gebze OSB ile Darıca sahili arasında 11 istasyondan oluşuyor; metroyla yaklaşık 55 bin aracın trafikten çekilmesi bekleniyor.\nKesin açılış günü ve sefer saatleri henüz açıklanmadı.\n\nMetro açılınca hangi istasyonu kullanacaksın? Gebze-Darıca arasında gidip gelen birine gönder.\nGörseller temsilidir.\nKaynak: Darıca Gazetesi, Sözcü, Gebze Haber\n\n#kocaeli #kocaeliradar #gebze #darıca #kocaelibüyükşehir",
           "voice": "aylin",
           "sim": false,
-          "story_done": false,
-          "reel_done": false,
-          "posted_at": null
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2027-01-02T08:12:25+03:00",
+          "story_media_id": "18040158044911578",
+          "reel_media_id": "17987222730137176"
         }
       ],
       "carousel": {
