@@ -811,9 +811,11 @@
           "voice": "emre",
           "sim": true,
           "slot": "oglen",
-          "story_done": false,
-          "reel_done": false,
-          "posted_at": null
+          "story_done": true,
+          "reel_done": true,
+          "posted_at": "2027-01-02T15:35:10+03:00",
+          "story_media_id": "18122437997017310",
+          "reel_media_id": "18139490998668671"
         },
         {
           "file": "v/2027-01-02-oglen-osmangazi-koprusu-1290-tl.mp4",
