@@ -56,6 +56,7 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - Video: tools/news.py, category "RADAR TEKNOLOJİ" (ekranda "KOCAELİ RADAR TEKNOLOJİ"); gerçek logo/ürün fotoğrafı/ekran görüntüsü yok; anim megaphone, calendar, gauge (yüzde), factory; kapak big = kısa başlık (ör. "YENİ YAPAY ZEKÂ ÇIKTI"), sub = ürün adı. Caption ilk satır "🤖 " + başlık; sonda "Kullanmayı dener misin? Yorumlara yaz"; hashtag (en fazla 5): #kocaeliradar #yapayzeka #teknoloji + konu (#chatgpt #gemini #claude vb.) + #kocaeli. Dosya adı v/YYYY-MM-DD-teknoloji-<slug>.mp4.
 
 ## Okunabilirlik (tarihli notlar; görevler ekler)
+- 02.01 10:35: okunabildi → kocaelimeydan.com (son dakika, canlı), fotomac.com.tr; bugunkocaeli.com.tr 01.01 önbelleği, haberler.com/KOCAELi-KAZA 28.12 son. Okunamadı (client_error) → enkocaeli.com. Grup 10 allowed_domains araması proxy HTTP 400; alansız arama çalıştı.
 - 02.01 09:35: okunabildi → sondakika.com, iha.com.tr/kocaeli (tarihsiz liste), bugunkocaeli.com.tr (eski önbellek kopyası); okunamadı → istekocaeli.com (client_error). Grup 1-10 aramaları çalıştı.
 - 02.01 08:10 (sabah): okunabildi → ozgunkocaeli.com.tr, kocaelitv.com.tr, bugunkocaeli.com.tr, kocaelibarisgazetesi.com, daricagazetesi.com.tr, gebzehaber.net, sozcu.com.tr, golcukpostasi.com, sondakika.com. Okunamadı (client_error) → cagdaskocaeli.com.tr, yenigolcuk.com, kocaelidenge.com, seskocaeli.com; haberturk yerel yönlendirmesi izin bekledi.
 - 02.01 07:35: okunamadı (client_error) → ozgurkocaeli.com.tr (yine); yalnızca arama sonuçları kullanıldı.
@@ -69,5 +70,3 @@ openai.com, anthropic.com, deepmind.google, blog.google, ai.meta.com, mistral.ai
 - 01.01 12:36: okunabildi → marmarabolge.com (AFAD/Kandilli listesi), bugunkocaeli.com.tr/gebze-haberleri (tarihsiz). Okunamadı (client_error) → kocaeligazetesi.com.tr, ozgurkocaeli.com.tr, kocaelidenge.com, sonkocaeli.com.
 - 01.01 11:35: okunabildi → golcukpostasi.com, kocaelimeydan.com, bugunkocaeli.com.tr (son dakika listesi). Okunamadı (client_error) → enkocaeli.com.
 - 01.01 10:35: yalnızca arama sonuçları kullanıldı (yeni olay yok, sayfa okunmadı); Grup 1-9 alan adlı aramalar çalıştı, Grup 7 ve 10 alansız arandı.
-- 01.01 09:35: okunabildi → haberturk.com (ekonomi, bilgi), cnnturk.com (video haber). Grup 10 WebSearch allowed_domains ile 2 kez proxy HTTP 400 verdi; alan kısıtsız arama çalıştı.
-- 01.01 08:35: okunabildi (canlı) → kocaelitv.com.tr/sondakika-haberleri. haberler.com/kocaeli ve sondakika.com/kocaeli-izmit eski önbellek (Ekim 2026) döndü. Okunamadı (client_error) → kocaelikoz.com, kocaeligazetesi.com.tr.

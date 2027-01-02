@@ -4557,6 +4557,12 @@
    "time": "09:35",
    "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b bekleyen iş yok; 0c 09:xx slot dışı; 0d yayımlandı, 0e kapalı; 0f: 02.01 takvimde özel gün yok, Miraç Kandili 04.01). Grup 1-10 + genel/kaza/yangın/deprem/valilik aramaları: yalnızca seviye dışı/eski haberler (Derince Denizciler Cad. bariyerle kapatılan çökme alanında polis-vatandaş gerginliği, 01.01 22:08; Kandıra traktör ve Başiskele kazaları zaten paylaşıldı; denize atlayan kaptan yaralandı); Marmara'da yeni M4+ yok; savunmada yeni ilk test/teslimat yok; memur/emekli Ocak zammı henüz açıklanmadı; yapay zekâda yeni resmi duyuru yok (GPT-6.3 Astra eski); takip edilen takımların futbol maçı yok (devre arası, Süper Kupa 5 Ocak). Video yapılmadı.",
    "level": null
+  },
+  {
+   "date": "2027-01-02",
+   "time": "10:35",
+   "topic": "Tarama: yeni A/B/C/D/E/F olayı yok (0b bekleyen iş yok; 0c 10:xx slot dışı, sıradaki 12:xx; 0d yayımlandı, 0e kapalı; 0f: 02.01 takvimde özel gün yok, Miraç Kandili 04.01). Grup 1-10 + genel/kaza/yangın/deprem/valilik aramaları: yalnızca seviye dışı/eski haberler (kocaelimeydan 02.01 10:19 Gönül Bahçem Davet Evi, 10:13 Kuruçeşme Camii inşaatı; Kandıra traktör ve Başiskele kazaları zaten paylaşıldı; haberler.com kaza listesi 28.12 son); valilik/AFAD'da yeni uyarı yok; savunmada yeni ilk test/teslimat yok; memur/emekli Ocak zammı henüz açıklanmadı; yapay zekâda yeni resmi duyuru yok; takip edilen takımların maçı yok (Beşiktaş bugün 12.00 antrenman, ilk resmi maç 14 Ocak; Süper Kupa 5 Ocak). Video yapılmadı.",
+   "level": null
   }
  ]
 }
